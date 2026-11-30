@@ -331,7 +331,6 @@ _EXACT_FABRIC = {
     'engine-room-dry-fit-tee': "93% polyester, 7% elastane, 7.08 oz, regular fit.",
     'hyrx-archive-tee': "100% ring-spun cotton, 6.1 oz, relaxed fit.",
     'hyrx-lab-dryfit-tee': "100% breathable polyester (mesh), lightweight fabric (4.13 oz), relaxed fit.",
-    'sled-dog-kennel-club-tee': "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit.",
     'hyrx-tour-tee': "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit.",
     'row-good-tee': "99% combed and ring-spun cotton, 1% polyester, lightweight fabric (4.2 oz), regular fit.",
     'negative-split-dry-fit-tee': "100% breathable polyester (mesh), lightweight fabric (4.13 oz), relaxed fit.",

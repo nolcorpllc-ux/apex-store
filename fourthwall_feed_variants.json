@@ -3231,67 +3231,6 @@
         }
       ]
     },
-    "APC-C161": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/sled-dog-kennel-club-tee",
-      "variants": [
-        {
-          "color": "Faded Khaki",
-          "size": "XS",
-          "variant_id": "1bc691fc-baf2-4032-97ce-cede0ccb3168",
-          "price": 34.0,
-          "currency": "USD",
-          "in_stock": true
-        },
-        {
-          "color": "Faded Khaki",
-          "size": "S",
-          "variant_id": "58cb0280-d8ba-4a14-be92-c3be81cb998a",
-          "price": 34.0,
-          "currency": "USD",
-          "in_stock": true
-        },
-        {
-          "color": "Faded Khaki",
-          "size": "M",
-          "variant_id": "6c944d8a-4c4c-482e-bc55-71c2bdcb7fe6",
-          "price": 34.0,
-          "currency": "USD",
-          "in_stock": true
-        },
-        {
-          "color": "Faded Khaki",
-          "size": "L",
-          "variant_id": "24fae2e6-732a-42af-8734-8eb0be78d8ff",
-          "price": 34.0,
-          "currency": "USD",
-          "in_stock": true
-        },
-        {
-          "color": "Faded Khaki",
-          "size": "XL",
-          "variant_id": "265222d6-41e4-41a2-b7b5-dc2c67ec99d1",
-          "price": 34.0,
-          "currency": "USD",
-          "in_stock": true
-        },
-        {
-          "color": "Faded Khaki",
-          "size": "2XL",
-          "variant_id": "b93930c4-4556-4e0f-9160-f2abf918d2f0",
-          "price": 36.0,
-          "currency": "USD",
-          "in_stock": true
-        },
-        {
-          "color": "Faded Khaki",
-          "size": "3XL",
-          "variant_id": "19e61ab0-6c7d-4161-b7ab-a18f230d599f",
-          "price": 38.0,
-          "currency": "USD",
-          "in_stock": true
-        }
-      ]
-    },
     "APC-C162": {
       "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-tour-tee",
       "variants": [
