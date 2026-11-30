@@ -9486,6 +9486,66 @@
       "model_primary": true
     },
     {
+      "id": "APC-C161",
+      "handle": "sled-dog-kennel-club-tee",
+      "title": "Sled Dog Kennel Club Tee",
+      "seo_title": "Sled Dog Kennel Club Tee",
+      "dept": "Everyday Line",
+      "category": "Everyday Tees",
+      "retail_price": 34.0,
+      "list_price": 34.0,
+      "rating": 0,
+      "reviews": 0,
+      "image": "images/streetwear/sled-dog-kennel-club-tee/fw-01.jpg?v=20261130pup",
+      "alt_image": "images/streetwear/sled-dog-kennel-club-tee/fw-02.jpg?v=20261130pup",
+      "extra_images": [
+        "images/streetwear/sled-dog-kennel-club-tee/fw-03.jpg?v=20261130pup"
+      ],
+      "badge": "New",
+      "ship_time": "Made to order. Ships from the US, UK, EU or Canada. Free US shipping.",
+      "stock_status": "Made to order",
+      "has_sizes": true,
+      "has_colorways": false,
+      "garment_color": "Faded Khaki",
+      "color": "Faded Khaki",
+      "short_desc": "Sled Dog Kennel Club on a faded khaki acid-wash tee. An everyday oversized layer for gym days and the hours after a session.",
+      "highlights": [
+        "Color: Faded Khaki. Sizes XS, S, M, L, XL, 2XL, 3XL.",
+        "Made to order  \u00b7  XS\u2013XL $34  \u00b7  2XL $36  \u00b7  3XL $38",
+        "Fulfillment: Made to order. Ships from the US, UK, EU or Canada. Free US shipping."
+      ],
+      "review_quote": "",
+      "stripe_account_id": null,
+      "stripe_product_id": null,
+      "stripe_price_id": null,
+      "fulfillment_partner": "Fourthwall",
+      "fourthwall_blank": "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit",
+      "fulfillment_method": "Ships from the US, UK, EU or Canada",
+      "checkout_provider": "Fourthwall + Stripe Express Checkout",
+      "fourthwall_status": "PUBLIC_LIVE",
+      "fourthwall_handle": "sled-dog-kennel-club-tee",
+      "fourthwall_product_url": "https://apex-hybrid-co-shop.fourthwall.com/products/sled-dog-kennel-club-tee",
+      "fourthwall_checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/sled-dog-kennel-club-tee",
+      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/sled-dog-kennel-club-tee",
+      "product_page_url": "https://www.apexhybridco.com/products/sled-dog-kennel-club-tee.html",
+      "product_url": "https://www.apexhybridco.com/products/sled-dog-kennel-club-tee.html",
+      "fourthwall_variants": {
+        "Faded Khaki": {
+          "XS": "1bc691fc-baf2-4032-97ce-cede0ccb3168",
+          "S": "58cb0280-d8ba-4a14-be92-c3be81cb998a",
+          "M": "6c944d8a-4c4c-482e-bc55-71c2bdcb7fe6",
+          "L": "24fae2e6-732a-42af-8734-8eb0be78d8ff",
+          "XL": "265222d6-41e4-41a2-b7b5-dc2c67ec99d1",
+          "2XL": "b93930c4-4556-4e0f-9160-f2abf918d2f0",
+          "3XL": "19e61ab0-6c7d-4161-b7ab-a18f230d599f"
+        }
+      },
+      "fourthwall_default_variant_id": "24fae2e6-732a-42af-8734-8eb0be78d8ff",
+      "primary_image": "images/streetwear/sled-dog-kennel-club-tee/fw-01.jpg?v=20261130pup",
+      "hover_image": "images/streetwear/sled-dog-kennel-club-tee/fw-02.jpg?v=20261130pup",
+      "model_primary": true
+    },
+    {
       "id": "APC-C162",
       "handle": "hyrx-tour-tee",
       "title": "HYRX TOUR Tee",
