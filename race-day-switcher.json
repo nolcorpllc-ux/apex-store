@@ -200,5 +200,73 @@
       "page": "products/cancun-race-day-stitched.html",
       "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/cancun-race-day-windbreaker"
     }
+  ],
+  "race-city": [
+    {
+      "city": "Chicago",
+      "slug": "chicago",
+      "title": "Apex Race City - Chicago Championship Division",
+      "label": "Apex Race City",
+      "price": 38,
+      "photo": "images/streetwear/apex-race-city-heavyweight-tee-chicago-championship-division/05.jpg?v=20261119b",
+      "page": "products/apex-race-city.html?city=chicago",
+      "perCityPage": "products/chicago-championship-division-navy-pier-hybrid-race-tee.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-race-city-heavyweight-tee-chicago-championship-division"
+    },
+    {
+      "city": "Dallas",
+      "slug": "dallas",
+      "title": "Apex Race City - Dallas Turf & Threshold",
+      "label": "Apex Race City",
+      "price": 38,
+      "photo": "images/streetwear/apex-race-city-heavyweight-tee-dallas-turf-threshold/05.jpg?v=20261119b",
+      "page": "products/apex-race-city.html?city=dallas",
+      "perCityPage": "products/dallas-lone-star-division-turf-threshold-hybrid-race-tee.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-race-city-heavyweight-tee-dallas-turf-threshold"
+    },
+    {
+      "city": "Anaheim",
+      "slug": "anaheim",
+      "title": "Apex Race City - Anaheim SoCal Open Division",
+      "label": "Apex Race City",
+      "price": 38,
+      "photo": "images/streetwear/apex-race-city-heavyweight-tee-anaheim-socal-open-division/05.jpg?v=20261119b",
+      "page": "products/apex-race-city.html?city=anaheim",
+      "perCityPage": "products/anaheim-socal-open-division-pacific-coast-race-tee.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-race-city-heavyweight-tee-anaheim-socal-open-division"
+    },
+    {
+      "city": "Miami Beach",
+      "slug": "miami-beach",
+      "title": "Apex Race City - Miami Beach Endurance Club",
+      "label": "Apex Race City",
+      "price": 38,
+      "photo": "images/streetwear/apex-race-city-heavyweight-tee-miami-beach-endurance-club/05.jpg?v=20261119b",
+      "page": "products/apex-race-city.html?city=miami-beach",
+      "perCityPage": "products/miami-beach-heat-block-south-florida-endurance-race-tee.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-race-city-heavyweight-tee-miami-beach-endurance-club"
+    },
+    {
+      "city": "Las Vegas",
+      "slug": "las-vegas",
+      "title": "Apex Race City - Las Vegas Championship Qualifier",
+      "label": "Apex Race City",
+      "price": 38,
+      "photo": "images/streetwear/apex-race-city-heavyweight-tee-las-vegas-championship-qualifier/05.jpg?v=20261119b",
+      "page": "products/apex-race-city.html?city=las-vegas",
+      "perCityPage": "products/las-vegas-championship-qualifier-sin-city-turf-club-tee.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-race-city-heavyweight-tee-las-vegas-championship-qualifier"
+    },
+    {
+      "city": "New York",
+      "slug": "new-york",
+      "title": "Apex Race City - New York Hudson Pier Division",
+      "label": "Apex Race City",
+      "price": 38,
+      "photo": "images/streetwear/apex-race-city-heavyweight-tee-new-york-hudson-pier-division/05.jpg?v=20261119b",
+      "page": "products/apex-race-city.html?city=new-york",
+      "perCityPage": "products/new-york-hudson-pier-metro-endurance-dept-race-tee.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-race-city-heavyweight-tee-new-york-hudson-pier-division"
+    }
   ]
 }

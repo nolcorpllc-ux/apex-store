@@ -2667,6 +2667,34 @@ WIND_SWITCH_SLUGS = (
 )
 FW_SHOP = "https://apex-hybrid-co-shop.fourthwall.com/products/"
 
+RACE_CITY_COMBINED_HANDLE = "apex-race-city"
+RACE_CITY_COMBINED_URL = f"{SITE_URL}/products/{RACE_CITY_COMBINED_HANDLE}.html"
+RACE_CITY_HANDLES = (
+    "chicago-championship-division-navy-pier-hybrid-race-tee",
+    "dallas-lone-star-division-turf-threshold-hybrid-race-tee",
+    "anaheim-socal-open-division-pacific-coast-race-tee",
+    "miami-beach-heat-block-south-florida-endurance-race-tee",
+    "las-vegas-championship-qualifier-sin-city-turf-club-tee",
+    "new-york-hudson-pier-metro-endurance-dept-race-tee",
+)
+RACE_CITY_SWITCH_SLUGS = (
+    "chicago",
+    "dallas",
+    "anaheim",
+    "miami-beach",
+    "las-vegas",
+    "new-york",
+)
+RACE_CITY_CANONICAL_PAGES = RACE_CITY_HANDLES + (
+    "apc-c16",
+    "apc-c17",
+    "apc-c18",
+    "apc-c18-anaheim-socal-tee",
+    "apc-c19",
+    "apc-c20",
+    "apc-c21",
+)
+
 
 def windbreaker_switch_errors(switch=None, resolve=None, pages=None):
     """The city card lists exactly Takis's 20 public windbreakers, and each Buy link resolves."""
@@ -2714,6 +2742,47 @@ def windbreaker_switch_errors(switch=None, resolve=None, pages=None):
             code = resolve(row.get("fourthwall"))
             if code != 200:
                 errors.append(f"{row.get('slug')}: Buy link returned {code}")
+    return errors
+
+
+
+def race_city_switch_errors(switch=None, pages=None):
+    """Race City tees share one site post; each city still buys its own Fourthwall product."""
+    errors = []
+    if switch is None:
+        switch = json.loads(open(os.path.join(BASE_DIR, "race-day-switcher.json"), encoding="utf-8").read())
+    rows = switch.get("race-city") or []
+    slugs = [row.get("slug") for row in rows]
+    if slugs != list(RACE_CITY_SWITCH_SLUGS):
+        errors.append("race-city switcher slugs are not the six published cities")
+    for row in rows:
+        url = (row.get("fourthwall") or "").rstrip("/")
+        if not url.startswith(FW_SHOP):
+            errors.append(f"{row.get('city')}: Buy link is not the shop product URL")
+        if row.get("label") != "Apex Race City":
+            errors.append(f"{row.get('slug')}: label is not Apex Race City")
+        if row.get("price") != 38:
+            errors.append(f"{row.get('slug')}: card price is not 38")
+        title = row.get("title") or ""
+        if "Tee" in title or "Heavyweight" in title:
+            errors.append(f"{row.get('slug')}: title includes a garment type")
+        page = row.get("page") or ""
+        if not page.startswith(f"products/{RACE_CITY_COMBINED_HANDLE}.html"):
+            errors.append(f"{row.get('slug')}: card does not link to the combined page")
+    if pages is None:
+        page_text = {}
+        for rel in ("index.html", "collections/tees.html", "products/apex-race-city.html"):
+            page_text[rel] = open(os.path.join(BASE_DIR, rel), encoding="utf-8").read()
+    else:
+        page_text = pages
+    for rel, text in page_text.items():
+        if text.count('data-switch="race-city"') != 1:
+            errors.append(f"{rel}: expected one race-city switch")
+        for handle in RACE_CITY_HANDLES:
+            if rel != "index.html" and f'href="../products/{handle}.html"' in text and 'class="WBCard"' in text and handle in text:
+                # collection grids should not keep per-city cards
+                if f'class="WBCard" href="../products/{handle}.html"' in text:
+                    errors.append(f"{rel}: per-city Race City card is still in the grid")
     return errors
 
 
@@ -3072,6 +3141,10 @@ def assert_restored_sections():
     if switch_hits:
         raise SystemExit("Windbreaker switcher gate failed: " + "; ".join(switch_hits))
     self_tests.append("one windbreaker switcher with the 20 city slugs")
+    race_hits = race_city_switch_errors()
+    if race_hits:
+        raise SystemExit("Race City switcher gate failed: " + "; ".join(race_hits))
+    self_tests.append("one race-city switcher with the six cities")
     hidden_sample = [("sample.html", "Buy https://apex-hybrid-co-shop.fourthwall.com/products/" + HIDDEN_HOODIE_SLUGS[0])]
     if not hidden_hoodie_link_errors(hidden_sample):
         raise SystemExit("Hidden-hoodie self-test missed a linked hidden slug")
@@ -5092,7 +5165,10 @@ def generate_sitemap_and_robots():
     for art in guides:
         urls.append((f"{SITE_URL}/articles/{art['slug']}.html", "0.9", "weekly"))
     for prod in products:
+        if prod.get("handle") in RACE_CITY_HANDLES:
+            continue
         urls.append((f"{SITE_URL}/products/{prod['handle']}.html", "0.8", "weekly"))
+    urls.append((RACE_CITY_COMBINED_URL, "0.8", "weekly"))
 
     url_entries = "\n".join(
         f"""  <url>
@@ -5345,6 +5421,49 @@ def inject_static_seo_into_index():
 
 
 
+
+def enforce_race_city_canonical():
+    """Keep per-city Race City pages live, but noindex them and point canonical at the combined post."""
+    import re as _re
+    combined = RACE_CITY_COMBINED_URL
+    products_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "products")
+    for handle in RACE_CITY_CANONICAL_PAGES:
+        fp = os.path.join(products_dir, f"{handle}.html")
+        if not os.path.exists(fp):
+            continue
+        text = open(fp, encoding="utf-8").read()
+        text = _re.sub(r'\s*<meta name="robots"[^>]*>', "", text)
+        text = text.replace("<head>", '<head>\n  <meta name="robots" content="noindex,follow" />', 1)
+        text = _re.sub(
+            r'<link rel="canonical" href="[^"]+" />',
+            f'<link rel="canonical" href="{combined}" />',
+            text,
+            count=1,
+        )
+        text = _re.sub(
+            r'<meta property="og:url" content="[^"]+" />',
+            f'<meta property="og:url" content="{combined}" />',
+            text,
+            count=1,
+        )
+        open(fp, "w", encoding="utf-8").write(text)
+    sm = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sitemap.xml")
+    if os.path.exists(sm):
+        x = open(sm, encoding="utf-8").read()
+        for handle in RACE_CITY_HANDLES:
+            x = _re.sub(r'\s*<url>\s*<loc>[^<]*/products/' + handle + r'\.html</loc>.*?</url>', "", x, flags=_re.S)
+        if f"/products/{RACE_CITY_COMBINED_HANDLE}.html" not in x:
+            entry = f"""  <url>
+    <loc>{combined}</loc>
+    <lastmod>{TODAY}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+"""
+            x = x.replace("</urlset>", entry + "</urlset>")
+        open(sm, "w", encoding="utf-8").write(x)
+
+
 DELISTED_NOINDEX_HANDLES = ["apc-c04", "apc-c39"]
 
 def enforce_delisted_noindex():
@@ -5550,6 +5669,7 @@ if __name__ == "__main__":
     generate_returns_page()
     generate_sitemap_and_robots()
     enforce_delisted_noindex()
+    enforce_race_city_canonical()
     scrub_published_files()
     assert_published_xml_parses()
     assert_published_csv_feeds()

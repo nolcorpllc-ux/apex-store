@@ -57,6 +57,7 @@ check('id="race-day-switch"' in sections[0], "section 1 is the Race Day Windbrea
 check('class="Hero"' in sections[1], "section 2 is the hero")
 check('id="apparel"' in sections[2], "section 3 is the Apparel & Race Gear grid")
 check("Built for the 8th Station." in main and "Shop apparel" in main and "City editions" in main, "hero keeps its headline and both buttons")
+check('data-switch="race-city"' in html and 'id="race-city-switch"' in html, "homepage has one Race City city switcher")
 for phrase in (
     "Best sellers",
     "Best seller",
@@ -503,7 +504,10 @@ switch = json.loads(Path("race-day-switcher.json").read_text())
 wind_titles = [item["title"] for item in switch["windbreakers"]]
 check(len(set(wind_titles)) == len(wind_titles), "each windbreaker city has its own title")
 check(all(item["city"] in item["title"] for item in switch["windbreakers"]), "windbreaker title includes the selected city")
-check('data-role=title' in html and "item.title" in html, "windbreaker card writes the city title")
+switch_js = Path("city-switch.js").read_text()
+check('data-role=title' in switch_js and "item.title" in switch_js, "windbreaker card writes the city title")
+check(len(switch.get("race-city") or []) == 6, "Race City switcher lists all six cities")
+check(all(item["page"].startswith("products/apex-race-city.html") for item in switch["race-city"]), "Race City cards open the combined page")
 
 def logo_offset(width, height):
     script = r'''

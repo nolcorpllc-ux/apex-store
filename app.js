@@ -395,7 +395,7 @@ function visibleProducts() {
     }
     return true;
   });
-  if (!q) list = list.filter((p) => !/race-day-stitched/.test(p.handle || ""));
+  if (!q) list = list.filter((p) => !/race-day-stitched/.test(p.handle || "") && !RACE_CITY_IDS.has(p.id));
   if (!q && onHome()) {
     list = list.filter((p) => !RACE_DAY_JACKETS.has(p.id) && !HERO_HOME.has(p.id));
     if (dept === "apparel" || dept === "all") list = list.filter((p) => !EVERYDAY_LINE.has(p.id));
@@ -415,6 +415,7 @@ function visibleProducts() {
 }
 
 const HYRX_HANDLES = new Set(["call-room","circuit-cities","course-plate","eight-marks","field-issue","hold-the-pace","hyrx-finish","outline-mark","peak-sign","sleeve-seal","stem-type","timing-gate","work-the-loop","hyrx-station-crew","hyrx-quarter-zip","hyrx-trucker","hyrx-trucker-graphic","hyrx-run-5-panel-black","hyrx-run-5-panel-light-blue-white","hyrx-surf-5-panel","hyrx-low-cap","hyrx-dad-cap","hyrx-mid-cap","hyrx-cuff-beanie-black","hyrx-cuff-beanie-heather-grey","hyrx-rib-beanie-black","hyrx-rib-beanie-light-blue","hyrx-gym-sack-black","hyrx-gym-sack-burgundy","hyrx-station-towel-black","hyrx-station-towel-deep-olive","hyrx-pool-slide-black","hyrx-pool-slide-burgundy","miami-beach-hyrx","minneapolis-hyrx","monterrey-hyrx","nashville-hyrx","paris-hyrx","phoenix-hyrx","portland-hyrx","san-diego-hyrx","vancouver-hyrx"]);
+const RACE_CITY_IDS = new Set(["APC-C16","APC-C17","APC-C18","APC-C19","APC-C20","APC-C21"]);
 const RACE_DAY_JACKETS = new Set(["APC-C46","APC-C47","APC-C48","APC-C49","APC-C50","APC-C75"]);
 const HOODIE_FROM = new Set(["APC-C09","APC-C10","APC-C11","APC-C12","APC-C32","APC-C33","APC-C34"]);
 
@@ -746,9 +747,18 @@ function homepageCards(list) {
   return cards;
 }
 
+function showRaceCitySwitch() {
+  const box = document.getElementById("race-city-switch");
+  const wrap = document.getElementById("race-city-switch-wrap");
+  const show = !query.trim() && (dept === "all" || dept === "apparel" || dept === "Race City Editions");
+  if (box) box.hidden = !show;
+  if (wrap) wrap.hidden = !show;
+}
+
 function renderProducts() {
   const grid = $("#productGrid");
   const list = visibleProducts();
+  showRaceCitySwitch();
   $("#collectionTitle").textContent = collectionName();
   const count = $("#collectionCount");
   if (count) count.textContent = "";

@@ -1,37 +1,65 @@
 (function(){
   var root = (location.pathname.indexOf("/collections/")>=0 || location.pathname.indexOf("/products/")>=0) ? "../" : "";
-  function money(n){ return "$"+Number(n); }
-  function mount(box, items){
-    if(!items || !items.length) return;
-    box.innerHTML = '<div class="Pin__grid"><div class="Pin__img"><a class="Pin__hero" data-role="page" href="#"><img data-role="photo" alt="" width="800" height="1000" decoding="async" /></a><div class="Pin__chips" data-role="chips" role="group"></div></div><div><p class="Pin__eyebrow" data-role="label"></p><h2 data-role="title">Race Day Windbreaker</h2><p class="Pin__price" data-role="price"></p><div class="Pin__cta"><a class="Btn Btn--cobalt" data-role="buy" href="#">Buy</a></div></div></div>';
-    var chips=box.querySelector("[data-role=chips]");
-    function select(item, btn){
-      var all=chips.querySelectorAll("button");
-      for(var i=0;i<all.length;i++) all[i].setAttribute("aria-pressed", all[i]===btn ? "true" : "false");
-      box.querySelector("[data-role=photo]").setAttribute("src", root+item.photo);
-      box.querySelector("[data-role=photo]").setAttribute("srcset", root+item.photo+" 2x");
-      box.querySelector("[data-role=photo]").setAttribute("alt", item.title);
-      box.querySelector("[data-role=page]").setAttribute("href", root+item.page);
-      box.querySelector("[data-role=label]").textContent=item.label;
-      box.querySelector("[data-role=title]").textContent=item.title;
-      box.querySelector("[data-role=price]").textContent="From $"+Number(item.price)+" · Black · Free US shipping";
-      var buy=box.querySelector("[data-role=buy]");
-      buy.setAttribute("href", item.fourthwall);
-      buy.textContent="Buy "+item.city;
+  function cityKey(item){
+    return String(item.slug || item.city || "").toLowerCase().replace(/ü/g, "u").replace(/\s+/g, "-");
+  }
+  function wantedIndex(items){
+    var params = new URLSearchParams(location.search);
+    var want = (params.get("city") || (location.hash || "").replace(/^#/, "")).toLowerCase();
+    var i;
+    if (want) {
+      for (i = 0; i < items.length; i++) if (cityKey(items[i]) === want) return i;
     }
+    var path = location.pathname || "";
+    for (i = 0; i < items.length; i++) {
+      var file = String(items[i].perCityPage || "").split("?")[0];
+      if (file && path.indexOf("/" + file.replace(/^(\.\.\/)+/, "")) !== -1) return i;
+    }
+    return 0;
+  }
+  function remember(item, key){
+    if (key !== "race-city") return;
+    if ((location.pathname || "").indexOf("apex-race-city") === -1) return;
+    try {
+      var url = new URL(location.href);
+      url.searchParams.set("city", cityKey(item));
+      history.replaceState(null, "", url.pathname + url.search + url.hash);
+    } catch (e) {}
+  }
+  function mount(box, items, key){
+    if (!items || !items.length) return;
+    box.innerHTML = '<div class="Pin__grid"><div class="Pin__img"><a class="Pin__hero" data-role="page" href="#"><img data-role="photo" alt="" width="800" height="1000" decoding="async" /></a><div class="Pin__chips" data-role="chips" role="group"></div></div><div><p class="Pin__eyebrow" data-role="label"></p><h2 data-role="title"></h2><p class="Pin__price" data-role="price"></p><div class="Pin__cta"><a class="Btn Btn--cobalt" data-role="buy" href="#">Buy</a></div></div></div>';
+    var chips = box.querySelector("[data-role=chips]");
+    function select(item, btn){
+      var all = chips.querySelectorAll("button");
+      for (var i = 0; i < all.length; i++) all[i].setAttribute("aria-pressed", all[i] === btn ? "true" : "false");
+      box.querySelector("[data-role=photo]").setAttribute("src", root + item.photo);
+      box.querySelector("[data-role=photo]").setAttribute("srcset", root + item.photo + " 2x");
+      box.querySelector("[data-role=photo]").setAttribute("alt", item.title);
+      box.querySelector("[data-role=page]").setAttribute("href", root + item.page);
+      box.querySelector("[data-role=label]").textContent = item.label;
+      box.querySelector("[data-role=title]").textContent = item.title;
+      box.querySelector("[data-role=price]").textContent = "From $" + Number(item.price) + " · Black · Free US shipping";
+      var buy = box.querySelector("[data-role=buy]");
+      buy.setAttribute("href", item.fourthwall);
+      buy.textContent = "Buy " + item.city;
+      remember(item, key);
+    }
+    var start = wantedIndex(items);
     items.forEach(function(item, idx){
-      var b=document.createElement("button");
-      b.type="button";
-      b.textContent=item.city;
-      b.setAttribute("aria-pressed", idx===0 ? "true" : "false");
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = item.city;
+      b.setAttribute("aria-pressed", idx === start ? "true" : "false");
       b.addEventListener("click", function(){ select(item, b); });
       chips.appendChild(b);
-      if(idx===0) select(item, b);
+      if (idx === start) select(item, b);
     });
   }
-  fetch(root+"race-day-switcher.json?v=20261119b").then(function(r){return r.json();}).then(function(data){
+  fetch(root + "race-day-switcher.json?v=20261130rc").then(function(r){ return r.json(); }).then(function(data){
     document.querySelectorAll(".CitySwitch").forEach(function(box){
-      mount(box, data[box.getAttribute("data-switch")]||[]);
+      var key = box.getAttribute("data-switch");
+      mount(box, data[key] || [], key);
     });
   }).catch(function(){});
 })();
