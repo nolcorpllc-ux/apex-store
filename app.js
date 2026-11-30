@@ -1486,7 +1486,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeAll();
   });
-  fetch("catalog.json?v=20261130om")
+  fetch("catalog.json?v=20261130om2")
     .then((res) => {
       if (!res.ok) throw new Error("catalog");
       return res.json();
