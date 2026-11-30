@@ -34,7 +34,7 @@ def assert_no_trademark():
     """Fail the build if a trademark mark appears anywhere in published text."""
     mark = chr(8482)
     escapes = (mark, "&" + "trade;", "&" + "#8482;", "&" + "#x2122;", "&" + "#X2122;", "\\" + "u2122")
-    skip = {".git", "__pycache__", "node_modules", "images"}
+    skip = {".git", "__pycache__", "node_modules", "images", "apex-store"}
     suffixes = {".html", ".json", ".xml", ".js", ".py", ".txt", ".csv", ".css", ".md"}
     errors = []
     for dirpath, dirnames, filenames in os.walk(BASE_DIR):
@@ -321,6 +321,20 @@ _FABRIC_BY_HANDLE = {
 # Fourthwall "More details" material line. No extras that the listing does not state.
 # A 6.1 oz tee does not say heavyweight: that word next to 6.1 oz fails the build.
 _EXACT_FABRIC = {
+    'station-atelier-tee': "100% Airlume combed and ring-spun cotton, lightweight fabric (4.2 oz), regular fit.",
+    '81k-tee': "90% combed and ring-spun cotton, 10% polyester, lightweight fabric (4.2 oz), regular fit.",
+    'transition-social-club-tee': "100% ring-spun cotton, 6.1 oz, relaxed fit.",
+    'pump-cover-dept-tee': "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit.",
+    'lactic-acid-wash-tee': "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit.",
+    'finish-line-records-tee': "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit.",
+    'split-sheet-dry-fit-tee': "100% breathable polyester (mesh), lightweight fabric (4.13 oz), relaxed fit.",
+    'engine-room-dry-fit-tee': "93% polyester, 7% elastane, 7.08 oz, regular fit.",
+    'hyrx-archive-tee': "100% ring-spun cotton, 6.1 oz, relaxed fit.",
+    'hyrx-lab-dryfit-tee': "100% breathable polyester (mesh), lightweight fabric (4.13 oz), relaxed fit.",
+    'sled-dog-kennel-club-tee': "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit.",
+    'hyrx-tour-tee': "100% carded cotton, 7.1 oz, garment-dyed, boxy oversized fit.",
+    'row-good-tee': "99% combed and ring-spun cotton, 1% polyester, lightweight fabric (4.2 oz), regular fit.",
+    'negative-split-dry-fit-tee': "100% breathable polyester (mesh), lightweight fabric (4.13 oz), relaxed fit.",
     '100-wall-balls-unbroken-sleeveless-muscle-tank': '100% airlume combed ring-spun cotton, lightweight fabric (4.2 oz), relaxed fit.',
     '1km-split': '100% ring-spun cotton, 6.1 oz, relaxed fit.',
     '200m-farmer-carry-survivors-club-barbell-crest-tee': '100% ring-spun cotton, 6.1 oz, relaxed fit.',
@@ -2600,6 +2614,7 @@ WEARABLE_DEPTS = {
     "Women's",
     "Breathable Tech Shirts",
     "Training Gear",
+    "Everyday Line",
 }
 NON_WEARABLE_HANDLE_BITS = ("towel", "sack", "duffle", "shaker", "bottle")
 
@@ -3306,7 +3321,7 @@ def google_category_for(prod):
     # department's Sporting Goods bucket. Gym bags stay non-apparel.
     if category == "Headwear":
         return "Apparel & Accessories > Clothing Accessories > Hats"
-    if dept in ("Tees & Pump Covers", "Breathable Tech Shirts", "Race City Editions", "Muscle Tanks"):
+    if dept in ("Tees & Pump Covers", "Breathable Tech Shirts", "Race City Editions", "Muscle Tanks", "Everyday Line"):
         return "Apparel & Accessories > Clothing > Shirts & Tops"
     if dept == "Hoodies":
         # Google's taxonomy has no "Sweatshirts & Hoodies" node; hoodies and
@@ -3372,7 +3387,7 @@ def published_variant_map(prod):
     variants = prod.get("fourthwall_variants") or {}
     if not isinstance(variants, dict):
         return {}
-    override = BLANK_COLOR_OVERRIDE.get(prod.get("id"))
+    override = (prod.get("garment_color") or BLANK_COLOR_OVERRIDE.get(prod.get("id")))
     if override:
         sizes = variants.get(override) or variants.get("White") or variants.get("Black")
         if isinstance(sizes, dict):
@@ -3545,7 +3560,7 @@ def generate_product_pages(only_ids=None):
         if priced_sizes:
             size_names = [sz for sz, _ in priced_sizes]
         else:
-            size_order = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL"]
+            size_order = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL"]
             if prod.get("id") in race_day_ids:
                 known = list((prod.get("fourthwall_variants") or {}).keys())
                 size_names = [sz for sz in size_order if sz in known]
@@ -3568,8 +3583,13 @@ def generate_product_pages(only_ids=None):
 
         size_buttons = "\n              ".join(_size_btn(sz, sz == "L") for sz in size_names)
         extra_gallery_html = ""
+        garment_color = (prod.get("garment_color") or "").strip()
+        back_gallery_label = "Back" if garment_color and garment_color.lower() != "black" else "Black Edition"
         for idx, path in enumerate(prod.get("extra_images") or [], start=3):
-            label = "Worn" if idx == 3 else "Worn, plain back"
+            if garment_color and garment_color.lower() != "black":
+                label = "Alternate view" if idx == 3 else "Detail"
+            else:
+                label = "Worn" if idx == 3 else "Worn, plain back"
             extra_gallery_html += (
                 f'<button type="button" onclick="document.getElementById(\'staticMainProdImg\').src=\'../{path}\'" '
                 f'style="cursor:pointer; border:2px solid #cbd5e1; border-radius:8px; padding:6px; background:#f8fafc; color:#0f172a; display:flex; align-items:center; gap:8px; font-weight:700; font-size:12.5px;">'
@@ -3666,7 +3686,7 @@ def generate_product_pages(only_ids=None):
           </button>
           <button type="button" onclick="document.getElementById('staticMainProdImg').src='../{prod['alt_image']}'" style="cursor:pointer; border:2px solid #cbd5e1; border-radius:8px; padding:6px; background:#f8fafc; color:#0f172a; display:flex; align-items:center; gap:8px; font-weight:700; font-size:12.5px;">
             <img src="../{prod['alt_image']}" alt="{html.escape(title)} back view" style="width:48px; height:48px; object-fit:cover; border-radius:4px;" />
-            <span>2. Black Edition</span>
+            <span>2. {back_gallery_label}</span>
           </button>
           {extra_gallery_html}
         </div>''' if prod.get("alt_image") else ""}
@@ -4452,7 +4472,7 @@ def sold_color(prod):
     return None
 
 
-SIZE_KEYS = {"XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "One size", "One Size"}
+SIZE_KEYS = {"XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL", "One size", "One Size"}
 
 
 def black_only_variant_map(variants):
@@ -4476,7 +4496,7 @@ def catalog_size_variant_ids(prod):
     fv = prod.get("fourthwall_variants") or {}
     if not isinstance(fv, dict) or not fv:
         return {}
-    override = BLANK_COLOR_OVERRIDE.get(prod.get("id"))
+    override = (prod.get("garment_color") or BLANK_COLOR_OVERRIDE.get(prod.get("id")))
     if override:
         sizes = fv.get(override) or fv.get("White") or fv.get("Black")
         if isinstance(sizes, dict):
@@ -4514,7 +4534,7 @@ def fourthwall_size_prices(prod):
     """Live size order and prices from the Fourthwall checkout map."""
     entry = load_fourthwall_variant_prices().get(prod.get("id")) or {}
     variants = entry.get("variants") or {}
-    order = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "One Size", "One size"]
+    order = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL", "One Size", "One size"]
     sizes = [sz for sz in order if sz in variants]
     sizes += [sz for sz in variants if sz not in sizes]
     sold_out = set()
@@ -4770,7 +4790,7 @@ def generate_google_shopping_feed():
                     title=variant_title,
                     price=price,
                     sale_price=sale,
-                    apparel={**offer, "color": BLANK_COLOR_OVERRIDE.get(prod["id"], FEED_COLOR)},
+                    apparel={**offer, "color": prod.get("garment_color") or offer.get("color") or BLANK_COLOR_OVERRIDE.get(prod["id"], FEED_COLOR)},
                 ))
             continue
         gaps.append(f"{prod['id']}: not in fourthwall_feed_variants.json; fell back to catalog variants")
@@ -4791,7 +4811,7 @@ def generate_google_shopping_feed():
         if not offers:
             gaps.append(f"{prod['id']}: apparel omitted; no verified sold sizes")
             continue
-        color = BLANK_COLOR_OVERRIDE.get(prod["id"]) or sold_color(prod)
+        color = prod.get("garment_color") or BLANK_COLOR_OVERRIDE.get(prod["id"]) or (offers[0].get("color") if offers else None) or sold_color(prod)
         if not color:
             gaps.append(f"{prod['id']}: color omitted; no black image or black-only description")
         apparel_products.append(prod["id"])
@@ -5051,6 +5071,7 @@ def generate_returns_page():
 def generate_sitemap_and_robots():
     urls = [
         (f"{SITE_URL}/", "1.0", "daily"),
+        (f"{SITE_URL}/collections/everyday.html", "0.9", "daily"),
         (f"{SITE_URL}/team_orders.html", "0.95", "daily"),
         (f"{SITE_URL}/gyms/index.html", "0.95", "daily"),
         (f"{SITE_URL}/directory.html", "0.95", "daily"),

@@ -706,7 +706,7 @@ section[aria-label="Featured gear checkout"] a {
 .Swatch--black { background: #12161e; }
 .Swatch--light { background: #f4efe6; }
 .Card__body { padding: 18px 2px 4px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
-.Card h3, .Card h3 button { border: 0; outline: 0; box-shadow: none; background: transparent; }
+.Card h3, .Card h3 button, .Card h3 a { border: 0; outline: 0; box-shadow: none; background: transparent; }
 .Card__cities { display: flex; flex-wrap: wrap; gap: 6px; }
 .Card__cities button {
   border: 1px solid #d5d5d5;
@@ -1663,4 +1663,9 @@ body.nav-open .SiteHead { z-index: 20040; }
   .SiteHead .BagBtn { grid-column: 3; grid-row: 1; justify-self: end; }
   .SiteHead .Search { grid-column: 1 / -1; grid-row: 2; width: 100%; }
   .SiteHead .SiteNav { grid-column: auto; grid-row: auto; }
+}
+
+#everyday-line { scroll-margin-top: 110px; }
+@media (max-width: 900px) {
+  #everyday-line { scroll-margin-top: 168px; }
 }
