@@ -3458,6 +3458,372 @@
           "in_stock": true
         }
       ]
+    },
+    "APC-C165": {
+      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/zone-5-dry-fit-tee",
+      "variants": [
+        {
+          "color": "All-Over Print",
+          "size": "XS",
+          "variant_id": "384f60ec-e5c5-4781-ba40-500de1b7dbed",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "S",
+          "variant_id": "dddce696-7966-4a42-aaf2-b978404a8492",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "M",
+          "variant_id": "8692eca2-1f58-4db5-a288-cf3761f103c4",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "L",
+          "variant_id": "45bcde4f-bd78-49fd-bdf6-5df49decc0e0",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "XL",
+          "variant_id": "6c18d3f0-43df-47d4-938c-337f3d2e357a",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "2XL",
+          "variant_id": "26eec371-4d0a-430a-b9d9-369e8f3c3461",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "3XL",
+          "variant_id": "64bdd065-5f33-4013-adf0-45902275889f",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        }
+      ]
+    },
+    "APC-C166": {
+      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/second-wind-dry-fit-tee",
+      "variants": [
+        {
+          "color": "All-Over Print",
+          "size": "XS",
+          "variant_id": "8b5ebed8-435a-4cbd-8e2e-f310c77e8bed",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "S",
+          "variant_id": "c0d7853f-0ef7-465d-844d-c742ef3faf3e",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "M",
+          "variant_id": "abd3a814-4cd9-41f9-a92a-68cf4d720f40",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "L",
+          "variant_id": "97206911-751d-4e44-a80c-824895646ac3",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "XL",
+          "variant_id": "00379150-7459-4b38-925a-f91ddd6f6f17",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "2XL",
+          "variant_id": "870b9490-75f0-4d91-9314-fd37a38792aa",
+          "price": 43.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "3XL",
+          "variant_id": "3a78f288-57f5-4c54-bb43-d8345e9b7094",
+          "price": 45.99,
+          "currency": "USD",
+          "in_stock": true
+        }
+      ]
+    },
+    "APC-C167": {
+      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/grip-tax-dry-fit-tee",
+      "variants": [
+        {
+          "color": "All-Over Print",
+          "size": "XS",
+          "variant_id": "2e55854f-a2f1-4f96-9f8a-12d7d9576db2",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "S",
+          "variant_id": "6a8f4e2d-9852-4d82-b2ef-71fa5019788b",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "M",
+          "variant_id": "d1ce63d4-f003-48eb-aa8a-af843b701790",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "L",
+          "variant_id": "9e552c6a-e8f4-4d32-b778-0e9da7b36091",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "XL",
+          "variant_id": "8ff43bc3-122f-43e7-842a-c6375de1401c",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "2XL",
+          "variant_id": "b1e6b7eb-b32c-4de8-a360-450e38ae5c62",
+          "price": 43.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "3XL",
+          "variant_id": "6c53a7be-38fd-4597-9d01-a399229c1d11",
+          "price": 45.99,
+          "currency": "USD",
+          "in_stock": true
+        }
+      ]
+    },
+    "APC-C168": {
+      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/sweat-equity-dry-fit-tee",
+      "variants": [
+        {
+          "color": "All-Over Print",
+          "size": "XS",
+          "variant_id": "c8b47831-1510-4d7f-9e85-7edcd8614aa8",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "S",
+          "variant_id": "4afafcb8-741e-4eb3-ae39-d920f3c02159",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "M",
+          "variant_id": "658e492b-9881-46f8-b93c-b2b39bcc9b8d",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "L",
+          "variant_id": "7fd1cc1d-64ac-41c0-8c07-aef49d570992",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "XL",
+          "variant_id": "7b401bab-b065-4233-86aa-b02ab730574a",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "2XL",
+          "variant_id": "763f597d-188e-4b30-a1ad-9ccd648f245b",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "3XL",
+          "variant_id": "0cdfdecf-5bb3-4560-a6fa-0f630b63685e",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        }
+      ]
+    },
+    "APC-C169": {
+      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-clock-dry-fit-tee",
+      "variants": [
+        {
+          "color": "All-Over Print",
+          "size": "XS",
+          "variant_id": "740634f2-435a-4c89-8abf-c1058c5c0d98",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "S",
+          "variant_id": "2d286f78-230b-405a-b9a1-34bb85676323",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "M",
+          "variant_id": "b0d7a632-a918-4893-962c-a8749d799c4b",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "L",
+          "variant_id": "1ca2e3dd-dca7-4cc2-9034-bfa6154784b0",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "XL",
+          "variant_id": "349c9d5e-ff85-4eb4-82d7-6e2ad358218f",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "2XL",
+          "variant_id": "ce9c568c-d893-4860-80d6-688f79d1b83c",
+          "price": 43.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "3XL",
+          "variant_id": "5a729534-b9e6-48b4-868c-f78ef2e714a2",
+          "price": 45.99,
+          "currency": "USD",
+          "in_stock": true
+        }
+      ]
+    },
+    "APC-C170": {
+      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-prep-dry-fit-tee",
+      "variants": [
+        {
+          "color": "All-Over Print",
+          "size": "XS",
+          "variant_id": "b744f6d8-e2a9-4e1f-bcf7-68d5a85c0445",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "S",
+          "variant_id": "6accb2bf-2b9f-47f1-a1a7-1310c745c236",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "M",
+          "variant_id": "34470a3a-bf14-45af-a7f5-3e75b3fdef91",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "L",
+          "variant_id": "4b5baf85-d57a-4857-a04c-4eefd1b26fd6",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "XL",
+          "variant_id": "82c564e9-ba44-4c25-994e-f8e21a276055",
+          "price": 41.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "2XL",
+          "variant_id": "a167b904-f670-4766-8644-a68908cd3ab0",
+          "price": 43.99,
+          "currency": "USD",
+          "in_stock": true
+        },
+        {
+          "color": "All-Over Print",
+          "size": "3XL",
+          "variant_id": "7f4b442c-028c-4544-953f-7193379ecf3d",
+          "price": 45.99,
+          "currency": "USD",
+          "in_stock": true
+        }
+      ]
     }
   }
 }
