@@ -3532,6 +3532,23 @@ def published_variant_map(prod):
     return black_only_variant_map(variants)
 
 
+
+def initial_checkout_color(prod, vmap=None):
+    """Color key that matches published_variant_map, so Buy Now does not fall back to L."""
+    vmap = published_variant_map(prod) if vmap is None else vmap
+    override = BLANK_COLOR_OVERRIDE.get(prod.get("id"))
+    garment = (prod.get("garment_color") or "").strip()
+    size_keys = {"XS", "S", "M", "L", "XL", "2XL", "3XL", "4XL", "5XL", "One Size", "One size"}
+    if isinstance(vmap, dict) and vmap:
+        first = next(iter(vmap.values()))
+        if isinstance(first, dict) and (size_keys & set(first.keys())):
+            for candidate in (override, garment):
+                if candidate and candidate in vmap:
+                    return candidate
+            return next(iter(vmap.keys()))
+    return override or garment or "Black"
+
+
 def strip_retired_cart_script(html):
     """Retired pages keep their note. They do not keep a cart or a fallback product."""
 
@@ -3705,6 +3722,7 @@ def generate_product_pages(only_ids=None):
             else:
                 size_names = []
         size_price_map = {sz: price for sz, price in priced_sizes}
+        init_color = initial_checkout_color(prod)
 
         def _size_btn(sz, active=False):
             border = "2px solid #0f172a" if active else "1.5px solid #cbd5e1"
@@ -3852,7 +3870,7 @@ def generate_product_pages(only_ids=None):
           </div>""" if prod.get("has_sizes") else ""}
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
             <button type="button" id="staticBuyNowBtn" data-buy="{prod['id']}" onclick="window.launchStaticCheckout(this)" class="Btn Btn--BuyNow" style="flex:1.4; min-width:220px; padding:14px 20px; font-size:14.5px; font-weight:900; text-align:center; cursor:pointer; border:none;">Buy Now - Instant Checkout · ${price} →</button>
-            <a rel="nofollow" id="staticAddBagLink" href="../index.html?add={prod['id']}&size=L&color=Black" class="Btn Btn--Cart" style="flex:1; min-width:150px; padding:14px 18px; font-size:14px; font-weight:800; text-align:center;">Add to Bag · ${price}</a>
+            <a rel="nofollow" id="staticAddBagLink" href="../index.html?add={prod['id']}&size=L&color={init_color}" class="Btn Btn--Cart" style="flex:1; min-width:150px; padding:14px 18px; font-size:14px; font-weight:800; text-align:center;">Add to Bag · ${price}</a>
           </div>
         </div>
         <p style="font-size:14.5px; color:#222; line-height:1.6; margin-bottom:14px;">{html.escape(short_desc)}</p>
@@ -3930,7 +3948,7 @@ def generate_product_pages(only_ids=None):
     var fallbackUrl = {json.dumps(buy_href)};
     var fwSlugs = {json.dumps(fw_slugs_map)};
     var state = {{
-      color: {json.dumps(BLANK_COLOR_OVERRIDE.get(prod["id"], "Black"))},
+      color: {json.dumps(init_color)},
       size: {json.dumps("L" if prod.get("has_sizes") else "One Size")},
       blank: "Black"
     }};
@@ -3975,12 +3993,14 @@ def generate_product_pages(only_ids=None):
       var price = (sizePrices && sizePrices[s] != null) ? sizePrices[s] : (picked && picked.price != null ? picked.price : null);
       if (price != null) {{
         var priced = "$" + Number(price).toFixed(2);
-        var buy = document.getElementById("staticBuyNowBtn");
-        if (buy && buy.textContent.indexOf("$") !== -1) buy.textContent = buy.textContent.replace(/\$[\d.]+/, priced);
-        var add = document.getElementById("staticAddBagLink");
-        if (add && add.textContent.indexOf("$") !== -1) add.textContent = add.textContent.replace(/\$[\d.]+/, priced);
-        var big = document.getElementById("staticPrice");
-        if (big) big.textContent = priced;
+        var nodes = document.querySelectorAll("#staticBuyNowBtn, #staticAddBagLink, #staticPrice, header a.Btn--BuyNow, a.Btn--Cart");
+        for (var i = 0; i < nodes.length; i++) {{
+          var el = nodes[i];
+          if (el.id === "staticPrice") {{ el.textContent = priced; continue; }}
+          if (el.textContent && el.textContent.indexOf("$") !== -1) {{
+            el.textContent = el.textContent.replace(/\$[\d.]+/, priced);
+          }}
+        }}
       }}
       var lbl = document.getElementById("staticSizeLabel");
       if (lbl) lbl.textContent = s;
@@ -3999,9 +4019,26 @@ def generate_product_pages(only_ids=None):
       return val;
     }}
     function getSelectedVariantId() {{
-      var map = prodVariants[state.color] || prodVariants["Black"] || prodVariants["Default"];
-      if (!map || typeof map !== "object" || map.id) map = prodVariants;
-      return variantId(map[state.size]) || variantId(map["L"]) || variantId(map["One Size"]) || variantId(map["One size"]) || defaultVid;
+      function vid(val) {{
+        if (!val) return "";
+        if (typeof val === "object") return val.id || "";
+        return val;
+      }}
+      function sizeMapFrom(obj) {{
+        if (!obj || typeof obj !== "object") return null;
+        if (vid(obj[state.size]) || vid(obj["L"]) || vid(obj["XS"]) || vid(obj["S"]) || vid(obj["One Size"]) || vid(obj["One size"])) return obj;
+        return null;
+      }}
+      var map = sizeMapFrom(prodVariants[state.color]) || sizeMapFrom(prodVariants["Black"]) || sizeMapFrom(prodVariants["Default"]);
+      if (!map && prodVariants) {{
+        var keys = Object.keys(prodVariants);
+        for (var i = 0; i < keys.length; i++) {{
+          map = sizeMapFrom(prodVariants[keys[i]]);
+          if (map) break;
+        }}
+      }}
+      if (!map) map = prodVariants || {{}};
+      return vid(map[state.size]) || vid(map["L"]) || vid(map["One Size"]) || vid(map["One size"]) || defaultVid;
     }}
     function redirectFourthwallVariant(vid, triggerEl, fbHref) {{
       try {{ hit("checkout_clicks_total"); hit("checkout_" + prodId); }} catch (e) {{}}

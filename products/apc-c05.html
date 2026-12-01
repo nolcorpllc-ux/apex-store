@@ -709,12 +709,14 @@
       var price = (sizePrices && sizePrices[s] != null) ? sizePrices[s] : (picked && picked.price != null ? picked.price : null);
       if (price != null) {
         var priced = "$" + Number(price).toFixed(2);
-        var buy = document.getElementById("staticBuyNowBtn");
-        if (buy && buy.textContent.indexOf("$") !== -1) buy.textContent = buy.textContent.replace(/\$[\d.]+/, priced);
-        var add = document.getElementById("staticAddBagLink");
-        if (add && add.textContent.indexOf("$") !== -1) add.textContent = add.textContent.replace(/\$[\d.]+/, priced);
-        var big = document.getElementById("staticPrice");
-        if (big) big.textContent = priced;
+        var nodes = document.querySelectorAll("#staticBuyNowBtn, #staticAddBagLink, #staticPrice, header a.Btn--BuyNow, a.Btn--Cart");
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          if (el.id === "staticPrice") { el.textContent = priced; continue; }
+          if (el.textContent && el.textContent.indexOf("$") !== -1) {
+            el.textContent = el.textContent.replace(/\$[\d.]+/, priced);
+          }
+        }
       }
       var lbl = document.getElementById("staticSizeLabel");
       if (lbl) lbl.textContent = s;
@@ -733,9 +735,26 @@
       return val;
     }
     function getSelectedVariantId() {
-      var map = prodVariants[state.color] || prodVariants["Black"] || prodVariants["Default"];
-      if (!map || typeof map !== "object" || map.id) map = prodVariants;
-      return variantId(map[state.size]) || variantId(map["L"]) || variantId(map["One Size"]) || variantId(map["One size"]) || defaultVid;
+      function vid(val) {
+        if (!val) return "";
+        if (typeof val === "object") return val.id || "";
+        return val;
+      }
+      function sizeMapFrom(obj) {
+        if (!obj || typeof obj !== "object") return null;
+        if (vid(obj[state.size]) || vid(obj["L"]) || vid(obj["XS"]) || vid(obj["S"]) || vid(obj["One Size"]) || vid(obj["One size"])) return obj;
+        return null;
+      }
+      var map = sizeMapFrom(prodVariants[state.color]) || sizeMapFrom(prodVariants["Black"]) || sizeMapFrom(prodVariants["Default"]);
+      if (!map && prodVariants) {
+        var keys = Object.keys(prodVariants);
+        for (var i = 0; i < keys.length; i++) {
+          map = sizeMapFrom(prodVariants[keys[i]]);
+          if (map) break;
+        }
+      }
+      if (!map) map = prodVariants || {};
+      return vid(map[state.size]) || vid(map["L"]) || vid(map["One Size"]) || vid(map["One size"]) || defaultVid;
     }
     function redirectFourthwallVariant(vid, triggerEl, fbHref) {
       try { hit("checkout_clicks_total"); hit("checkout_" + prodId); } catch (e) {}
