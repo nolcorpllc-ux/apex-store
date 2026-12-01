@@ -306,6 +306,15 @@ function colorLabel(p) {
   if (p && (p.garment_color || p.color)) return p.garment_color || p.color;
   return p.image ? "Black" : "";
 }
+
+function productImgAlt(p, view, nameOverride) {
+  const name = nameOverride || (p && (p.seo_title || p.title)) || "Apex Hybrid Co product";
+  const color = (p && (p.garment_color || p.color)) || "Black";
+  let alt = `${name} in ${color} on model`;
+  if (view === "hover") alt += ", back view";
+  return alt;
+}
+
 function hoverPhotoOf(p) {
   // Prefer the on-model back, then a distinct black alt. Never a white colorway.
   const alt = (p && (p.hover_image || p.alt_image)) || "";
@@ -573,8 +582,8 @@ function jacketCardHtml() {
     <article class="Card Card--jacket" data-jacket-card="1">
       <div class="Card__media">
         <a data-role="page" href="products/${esc(first.handle)}.html">
-          ${sharpImg(photo, JACKET_TITLE[first.id] || "Race Day Jacket", frame, 'data-role="photo"')}
-          ${sharpImg(hover, "", `${frame} Card__img--b`, 'data-role="hover"')}
+          ${sharpImg(photo, productImgAlt(first, "", JACKET_TITLE[first.id] || "Race Day Jacket"), frame, 'data-role="photo"')}
+          ${sharpImg(hover, productImgAlt(first, "hover", JACKET_TITLE[first.id] || "Race Day Jacket"), `${frame} Card__img--b`, 'data-role="hover"')}
         </a>
       </div>
       <div class="Card__body">
@@ -602,11 +611,12 @@ function bindJacketCard() {
     const frame = `Card__img Card__img--model${JACKET_CONTAIN.has(p.id) ? " Card__img--full" : ""}`;
     img.src = photo;
     img.srcset = `${photo} 2x`;
-    img.alt = title;
+    img.alt = productImgAlt(p, "", title);
     img.className = frame;
     if (hover) {
       hover.src = hoverSrc;
       hover.srcset = `${hoverSrc} 2x`;
+      hover.alt = productImgAlt(p, "hover", title);
       hover.className = `${frame} Card__img--b`;
     }
     card.querySelector("[data-role=title]").textContent = title;
@@ -638,7 +648,7 @@ function crestCardHtml() {
     <article class="Card Card--crest" data-crest-card="1">
       <div class="Card__media">
         <a data-role="page" href="products/${esc(first.handle)}.html">
-          ${sharpImg(photoOf(first), "City Crest", "Card__img Card__img--model")}
+          ${sharpImg(photoOf(first), productImgAlt(first, "", "City Crest"), "Card__img Card__img--model")}
         </a>
       </div>
       <div class="Card__body">
@@ -662,7 +672,7 @@ function bindCrestCard() {
     const photo = photoOf(p);
     img.src = photo;
     img.srcset = `${photo} 2x`;
-    img.alt = `${CREST_CITY[p.id] || ""} Crest`.trim();
+    img.alt = productImgAlt(p, "", `${CREST_CITY[p.id] || ""} Crest`.trim() || "City Crest");
     card.querySelector("[data-role=page]").href = `products/${p.handle}.html`;
     card.querySelector("[data-role=price]").textContent = money(p.retail_price);
     card.querySelector("[data-role=buy]").href = p.fourthwall_product_url || p.checkout_url || "#";
@@ -681,12 +691,12 @@ function colorCardHtml(group) {
   const chips = items.map((p, i) => `<button type="button" data-color-id="${esc(p.id)}" aria-pressed="${i === 0 ? "true" : "false"}">${esc(group.labels[i] || "Black")}</button>`).join("");
   const buy = first.fourthwall_product_url || first.checkout_url || "#";
   const hoverSrc = hoverPhotoOf(first);
-  const hover = hoverSrc ? sharpImg(hoverSrc, "", `Card__img Card__img--b${first.model_primary ? " Card__img--model" : ""}`) : "";
+  const hover = hoverSrc ? sharpImg(hoverSrc, productImgAlt(first, "hover", group.title), `Card__img Card__img--b${first.model_primary ? " Card__img--model" : ""}`) : "";
   return `
     <article class="Card Card--color" data-color-card="1">
       <div class="Card__media">
         <a data-role="page" href="products/${esc(first.handle)}.html">
-          ${sharpImg(photoOf(first), group.title, `Card__img${first.model_primary ? " Card__img--model" : ""}`)}
+          ${sharpImg(photoOf(first), productImgAlt(first, "", group.title), `Card__img${first.model_primary ? " Card__img--model" : ""}`)}
           ${hover}
         </a>
       </div>
@@ -710,12 +720,14 @@ function bindColorCards() {
       const photo = photoOf(p);
       img.src = photo;
       img.srcset = `${photo} 2x`;
-      img.alt = card.querySelector("h3").textContent;
+      const colorTitle = card.querySelector("h3").textContent;
+      img.alt = productImgAlt(p, "", colorTitle);
       const hoverImg = card.querySelector(".Card__img--b");
       const hover = hoverPhotoOf(p);
       if (hoverImg && hover) {
         hoverImg.src = hover;
         hoverImg.srcset = `${hover} 2x`;
+        hoverImg.alt = productImgAlt(p, "hover", colorTitle);
       }
       card.querySelector("[data-role=page]").href = `products/${p.handle}.html`;
       card.querySelector("[data-role=price]").textContent = money(p.retail_price);
@@ -775,13 +787,13 @@ function renderProducts() {
     const p = card.p;
     const shorts = /biker-shorts/.test(p.handle || "") ? " Card__img--shorts" : "";
     const hoverSrc = hoverPhotoOf(p);
-    const hover = hoverSrc ? sharpImg(hoverSrc, "", `Card__img Card__img--b${p.model_primary ? " Card__img--model" : ""}${shorts}`) : "";
+    const hover = hoverSrc ? sharpImg(hoverSrc, productImgAlt(p, "hover"), `Card__img Card__img--b${p.model_primary ? " Card__img--model" : ""}${shorts}`) : "";
     const photo = photoOf(p);
     return `
       <article class="Card">
         <div class="Card__media">
           <button class="Card__hit" type="button" data-quick="${p.id}" aria-label="Quick view ${esc(p.title)}">
-            ${sharpImg(photo, p.seo_title || p.title, `Card__img${p.model_primary ? " Card__img--model" : ""}${shorts}`)}
+            ${sharpImg(photo, productImgAlt(p), `Card__img${p.model_primary ? " Card__img--model" : ""}${shorts}`)}
             ${hover}
           </button>
         </div>
@@ -873,7 +885,7 @@ function renderCart() {
   } else {
     box.innerHTML = cart.map((item) => `
       <div class="Line">
-        <img src="${esc(item.image)}" alt="" />
+        <img src="${esc(item.image)}" alt="${esc(item.title)} in Black on model" />
         <div>
           <strong>${esc(item.title)}</strong>
           <div class="StripeId">${esc(item.variant)}</div>
@@ -1184,7 +1196,7 @@ function renderArticles() {
     <div class="Recs">
       ${recs.map((p) => `
         <div class="Rec">
-          <img src="${esc(p.image)}" alt="" />
+          <img src="${esc(p.image)}" alt="${esc(productImgAlt(p))}" />
           <strong>${esc(p.title)}</strong>
           <div>${money(p.retail_price)}</div>
           <div style="display:flex;gap:6px;margin-top:6px">
@@ -1381,13 +1393,13 @@ function renderEveryday() {
   list.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
   grid.innerHTML = list.map((p) => {
     const hoverSrc = hoverPhotoOf(p);
-    const hover = hoverSrc ? sharpImg(hoverSrc, "", `Card__img Card__img--b${p.model_primary ? " Card__img--model" : ""}`) : "";
+    const hover = hoverSrc ? sharpImg(hoverSrc, productImgAlt(p, "hover"), `Card__img Card__img--b${p.model_primary ? " Card__img--model" : ""}`) : "";
     const photo = photoOf(p);
     return `
       <article class="Card">
         <div class="Card__media">
           <button class="Card__hit" type="button" data-quick="${p.id}" aria-label="Quick view ${esc(p.title)}">
-            ${sharpImg(photo, p.seo_title || p.title, `Card__img${p.model_primary ? " Card__img--model" : ""}`)}
+            ${sharpImg(photo, productImgAlt(p), `Card__img${p.model_primary ? " Card__img--model" : ""}`)}
             ${hover}
           </button>
         </div>

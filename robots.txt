@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /*?add=
+Disallow: /*?buy=
+Disallow: /index.html?add=
+Disallow: /index.html?buy=
 
 # Explicitly allow AI Search & Answer Engines (ChatGPT Search, Perplexity, Grok, Claude, Google, Bing)
 User-agent: OAI-SearchBot
@@ -25,5 +29,9 @@ Allow: /
 
 User-agent: Bingbot
 Allow: /
+Disallow: /*?add=
+Disallow: /*?buy=
+Disallow: /index.html?add=
+Disallow: /index.html?buy=
 
 Sitemap: https://www.apexhybridco.com/sitemap.xml

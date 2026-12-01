@@ -4,7 +4,7 @@
  <meta charset="UTF-8" />
  <link rel="icon" href="/favicon.ico" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <title>Zone 2 Engine Lab | Apex Hybrid Co., operated by NolCorp LLC</title>
+ <title>Zone 2 Engine Lab | Apex Hybrid Co.</title>
  <meta name="description" content="Low-profile unstructured dad hat with raised 3D &quot;Zone 2 Engine Lab&quot; embroidery and an internal sweatband. Finished with an adjustable antique brass buckle for sunny track intervals and Sunday long runs." />
  <meta name="keywords" content="hyrox shirts, breathable hyrox shirt, Zone 2 Engine Lab, Headwear, Training Gear, hybrid athlete gear, functional fitness recovery." />
  <link rel="canonical" href="https://www.apexhybridco.com/products/zone-2-engine-builder-embroidered-dad-hat.html" />
@@ -195,7 +195,7 @@
  
  <div style="display:flex; gap:10px; flex-wrap:wrap;">
  <button type="button" id="staticBuyNowBtn" data-buy="APC-C13" onclick="window.launchStaticCheckout(this)" class="Btn Btn--BuyNow" style="flex:1.4; min-width:220px; padding:14px 20px; font-size:14.5px; font-weight:900; text-align:center; cursor:pointer; border:none;">Buy Now - Instant Checkout · $34.00 →</button>
- <a id="staticAddBagLink" href="../index.html?add=APC-C13&size=L&color=Black" class="Btn Btn--Cart" style="flex:1; min-width:150px; padding:14px 18px; font-size:14px; font-weight:800; text-align:center;">Add to Bag · $34.00</a>
+ <a rel="nofollow" id="staticAddBagLink" href="../index.html?add=APC-C13&size=L&color=Black" class="Btn Btn--Cart" style="flex:1; min-width:150px; padding:14px 18px; font-size:14px; font-weight:800; text-align:center;">Add to Bag · $34.00</a>
  </div>
  </div>
  <p style="font-size:14.5px; color:#222; line-height:1.6; margin-bottom:14px;">Low-profile unstructured dad hat with raised 3D &quot;Zone 2 Engine Lab&quot; embroidery and an internal sweatband. Finished with an adjustable antique brass buckle for sunny track intervals and Sunday long runs.</p>
@@ -210,7 +210,7 @@
  <div>Made to order. Free US shipping. Print errors and defects are replaced or refunded. </div>
  </div>
  <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
- <a href="../index.html?add=APC-C13" class="Btn Btn--Cart" style="padding:13px 22px; font-size:14px; text-align:center;">Add to Bag - $34.00</a>
+ <a rel="nofollow" href="../index.html?add=APC-C13" class="Btn Btn--Cart" style="padding:13px 22px; font-size:14px; text-align:center;">Add to Bag - $34.00</a>
  <a href="https://apex-hybrid-co-shop.fourthwall.com/products/zone-2-engine-lab-low-profile-cotton-twill-cap" class="Btn Btn--BuyNow" style="padding:13px 22px; font-size:14px; text-align:center;">Buy Now - Instant Checkout</a>
  </div>
  <div style="margin-top:16px;background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);color:#f8fafc;border:1.5px solid #0066ff;border-radius:10px;padding:14px 16px;">
@@ -338,6 +338,7 @@
       var addEl = document.getElementById("staticAddBagLink");
       if (addEl) {
         addEl.setAttribute("href", "../index.html?add=" + encodeURIComponent(prodId) + "&size=" + encodeURIComponent(state.size) + "&color=" + encodeURIComponent(state.color) + "&blank=" + encodeURIComponent(state.blank));
+        addEl.setAttribute("rel", "nofollow");
       }
     }
     window.selectStaticColor = function(c, imgSrc, btn) {

@@ -21,6 +21,69 @@ from datetime import datetime, timezone
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = "https://www.apexhybridco.com"
+
+TITLE_BRAND = " | Apex Hybrid Co."
+TITLE_MAX = 70
+
+def _clip_title_unique(text, max_len):
+    import re as _re
+    text = _re.sub(r"[ \t]+", " ", (text or "")).replace("  -  ", " - ").strip()
+    text = _re.sub(r"\s*\([^)]*(?:% off|TEAM15|Free US Shipping|Free Shipping)[^)]*\)", "", text, flags=_re.I).strip()
+    trail = {"&", "and", "or", "for", "of", "the", "a", "an", "to", "in", "with", "vs", "vs.", "on", "at", "by", "from", "your", "how", "as", "via"}
+    def tidy(cut):
+        cut = (cut or "").strip()
+        if "(" in cut and cut.count("(") > cut.count(")"):
+            cut = cut.rsplit("(", 1)[0].strip()
+        parts = cut.split()
+        while parts and parts[-1].lower().strip(",;:-") in trail:
+            parts.pop()
+        return " ".join(parts).rstrip(" ,;:-|/")
+    if len(text) <= max_len:
+        t = tidy(text)
+        return t if len(t) >= 20 else text
+    for sep in (": ", " - ", " — "):
+        if sep in text:
+            left = tidy(text.split(sep, 1)[0])
+            if 20 <= len(left) <= max_len:
+                return left
+            if len(left) > max_len:
+                text = left
+            break
+    trimmed = _re.sub(r"\s*\((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[^)]*\d{4}\)", "", text, flags=_re.I)
+    trimmed = _re.sub(r"\s*\(20\d{2}[^)]*\)", "", trimmed).strip()
+    if 20 <= len(trimmed) <= max_len:
+        return trimmed
+    if len(trimmed) >= 20:
+        text = trimmed
+    if len(text) <= max_len:
+        return text
+    candidates = []
+    for sep in (", ", " & ", " and ", " vs. ", " vs ", " for ", " with ", " of "):
+        start = 0
+        while True:
+            i = text.find(sep, start)
+            if i < 0:
+                break
+            prefix = tidy(text[:i])
+            if 20 <= len(prefix) <= max_len:
+                candidates.append(prefix)
+            start = i + len(sep)
+    if candidates:
+        return max(candidates, key=len)
+    cut = tidy(text[:max_len].rsplit(" ", 1)[0] if " " in text[:max_len] else text[:max_len])
+    if len(cut) >= 20:
+        return cut
+    return text[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:-|/")
+
+def branded_page_title(text):
+    unique = (text or "").strip()
+    for suf in (" | Apex Hybrid Co., operated by NolCorp LLC", " | Apex Hybrid Co."):
+        if unique.endswith(suf):
+            unique = unique[: -len(suf)].rstrip()
+    unique = _clip_title_unique(unique, TITLE_MAX - len(TITLE_BRAND))
+    return unique + TITLE_BRAND
+
+
 TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 INDEXNOW_KEY = "b7e3c9a4d2f841069c5e1a8f3b2d6e40"
 
@@ -3700,7 +3763,7 @@ def generate_product_pages(only_ids=None):
   <meta charset="UTF-8" />
   <link rel="icon" href="/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(seo_title)} | Apex Hybrid Co., operated by NolCorp LLC</title>
+  <title>{html.escape(branded_page_title(seo_title))}</title>
   <meta name="description" content="{html.escape(short_desc)} Made to order. Free US shipping from Apex Hybrid Co." />
   <meta name="keywords" content="hyrox shirts, breathable hyrox shirt, {html.escape(title)}, {html.escape(prod['category'])}, {html.escape(dept)}, hybrid athlete gear, functional fitness recovery" />
   <link rel="canonical" href="{canonical}" />
@@ -3789,7 +3852,7 @@ def generate_product_pages(only_ids=None):
           </div>""" if prod.get("has_sizes") else ""}
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
             <button type="button" id="staticBuyNowBtn" data-buy="{prod['id']}" onclick="window.launchStaticCheckout(this)" class="Btn Btn--BuyNow" style="flex:1.4; min-width:220px; padding:14px 20px; font-size:14.5px; font-weight:900; text-align:center; cursor:pointer; border:none;">Buy Now - Instant Checkout · ${price} →</button>
-            <a id="staticAddBagLink" href="../index.html?add={prod['id']}&size=L&color=Black" class="Btn Btn--Cart" style="flex:1; min-width:150px; padding:14px 18px; font-size:14px; font-weight:800; text-align:center;">Add to Bag · ${price}</a>
+            <a rel="nofollow" id="staticAddBagLink" href="../index.html?add={prod['id']}&size=L&color=Black" class="Btn Btn--Cart" style="flex:1; min-width:150px; padding:14px 18px; font-size:14px; font-weight:800; text-align:center;">Add to Bag · ${price}</a>
           </div>
         </div>
         <p style="font-size:14.5px; color:#222; line-height:1.6; margin-bottom:14px;">{html.escape(short_desc)}</p>
@@ -3802,7 +3865,7 @@ def generate_product_pages(only_ids=None):
           <div>Made to order. Free US shipping. Print errors and defects are replaced or refunded. Secure checkout and fulfillment by Fourthwall.</div>
         </div>
         <div style="display:flex; gap:10px; margin-top:16px; flex-wrap:wrap;">
-          <a href="../index.html?add={prod['id']}" class="Btn Btn--Cart" style="padding:13px 22px; font-size:14px; text-align:center;">Add to Bag  -  ${price}</a>
+          <a rel="nofollow" href="../index.html?add={prod['id']}" class="Btn Btn--Cart" style="padding:13px 22px; font-size:14px; text-align:center;">Add to Bag  -  ${price}</a>
           <a href="{buy_href}" class="Btn Btn--BuyNow" style="padding:13px 22px; font-size:14px; text-align:center;">{main_buy_label}</a>
         </div>
         <div style="margin-top:16px;background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);color:#f8fafc;border:1.5px solid #0066ff;border-radius:10px;padding:14px 16px;">
@@ -3875,6 +3938,7 @@ def generate_product_pages(only_ids=None):
       var addEl = document.getElementById("staticAddBagLink");
       if (addEl) {{
         addEl.setAttribute("href", "../index.html?add=" + encodeURIComponent(prodId) + "&size=" + encodeURIComponent(state.size) + "&color=" + encodeURIComponent(state.color) + "&blank=" + encodeURIComponent(state.blank));
+        addEl.setAttribute("rel", "nofollow");
       }}
     }}
     window.selectStaticColor = function(c, imgSrc, btn) {{
@@ -4205,8 +4269,8 @@ def generate_article_pages():
               </div>
             </div>
             <div style="display:flex;gap:6px;flex-shrink:0;align-items:center;">
-              <a href="{p.get('fourthwall_product_url') or ('../index.html?buy=' + p['id'])}" class="Btn Btn--BuyNow" style="width:auto;padding:8px 14px;font-size:12.5px;font-weight:800;background:#0066ff;color:#fff;border-radius:6px;text-decoration:none;">Buy Now  -  ${p['retail_price']:.2f} (Free US Shipping)</a>
-              <a href="../index.html?add={p['id']}" class="Btn Btn--Cart" style="width:auto;padding:8px 10px;font-size:12px;font-weight:700;background:#334155;color:#fff;border-radius:6px;text-decoration:none;">+ Add to Bag</a>
+              <a rel="nofollow" href="{p.get('fourthwall_product_url') or ('../index.html?buy=' + p['id'])}" class="Btn Btn--BuyNow" style="width:auto;padding:8px 14px;font-size:12.5px;font-weight:800;background:#0066ff;color:#fff;border-radius:6px;text-decoration:none;">Buy Now  -  ${p['retail_price']:.2f} (Free US Shipping)</a>
+              <a rel="nofollow" href="../index.html?add={p['id']}" class="Btn Btn--Cart" style="width:auto;padding:8px 10px;font-size:12px;font-weight:700;background:#334155;color:#fff;border-radius:6px;text-decoration:none;">+ Add to Bag</a>
             </div>
           </div>"""
             for p in rec_products[:4]
@@ -4232,9 +4296,9 @@ def generate_article_pages():
                 </div>
               </div>
               <div style="padding:0 14px 14px;display:flex;flex-direction:column;gap:6px;">
-                <a href="{p.get('fourthwall_product_url') or ('../index.html?buy=' + p['id'])}" class="Btn Btn--BuyNow" style="text-align:center;padding:10px 12px;font-weight:800;font-size:13px;background:#0066ff;color:#fff;border-radius:7px;text-decoration:none;">Buy Now  -  ${p['retail_price']:.2f} (Free Shipping)</a>
+                <a rel="nofollow" href="{p.get('fourthwall_product_url') or ('../index.html?buy=' + p['id'])}" class="Btn Btn--BuyNow" style="text-align:center;padding:10px 12px;font-weight:800;font-size:13px;background:#0066ff;color:#fff;border-radius:7px;text-decoration:none;">Buy Now  -  ${p['retail_price']:.2f} (Free Shipping)</a>
                 <div style="display:flex;gap:6px;">
-                  <a href="../index.html?add={p['id']}" class="Btn Btn--Cart" style="flex:1;text-align:center;padding:8px;font-size:12.5px;background:#0f172a;color:#fff;border-radius:6px;text-decoration:none;">+ Add to Bag</a>
+                  <a rel="nofollow" href="../index.html?add={p['id']}" class="Btn Btn--Cart" style="flex:1;text-align:center;padding:8px;font-size:12.5px;background:#0f172a;color:#fff;border-radius:6px;text-decoration:none;">+ Add to Bag</a>
                   <a href="../products/{p['handle']}.html" class="Btn Btn--QuickView" style="padding:8px 10px;font-size:12.5px;border:1px solid #cbd5e1;border-radius:6px;text-decoration:none;color:#0f172a;font-weight:700;">Specs</a>
                 </div>
               </div>
@@ -4255,7 +4319,7 @@ def generate_article_pages():
   <meta charset="UTF-8" />
   <link rel="icon" href="/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{html.escape(title)} | Apex Hybrid Co., operated by NolCorp LLC</title>
+  <title>{html.escape(branded_page_title(title))}</title>
   <meta name="description" content="{html.escape(summary)}" />
   <meta name="keywords" content="hyrox shirts, breathable hyrox shirt, lightweight warmup jacket, {html.escape(cat)}, hybrid athlete guide, functional race prep, cold plunge recovery" />
   <link rel="canonical" href="{canonical}" />
@@ -4284,7 +4348,7 @@ def generate_article_pages():
         <div style="margin-left:auto; display:flex; gap:14px; align-items:center; flex-wrap:wrap;">
           <a href="../index.html#articles" style="color:#fff; font-size:13px; font-weight:700;">← All Buyer Guides</a>
           <a href="tel:" style="color:#cbd5e1; font-size:12.5px; font-weight:700; text-decoration:none;">24/7 Athlete Line: </a>
-          <a href="{hero_prod.get('fourthwall_product_url') or ('../index.html?buy=' + hero_prod['id'])}" class="Btn Btn--BuyNow" style="width:auto; padding:8px 16px;">1-Click Buy Top Pick (${hero_prod['retail_price']:.2f})</a>
+          <a rel="nofollow" href="{hero_prod.get('fourthwall_product_url') or ('../index.html?buy=' + hero_prod['id'])}" class="Btn Btn--BuyNow" style="width:auto; padding:8px 16px;">1-Click Buy Top Pick (${hero_prod['retail_price']:.2f})</a>
         </div>
       </div>
     </div>
