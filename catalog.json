@@ -3969,6 +3969,7 @@
     },
     {
       "id": "APC-C44",
+      "hidden_from_browse": true,
       "handle": "pro-division-lightweight-quarter-zip-race-shell",
       "title": "Pro Division",
       "seo_title": "Pro Division",

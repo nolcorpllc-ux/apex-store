@@ -1422,8 +1422,8 @@ function renderEveryday() {
 }
 
 function boot(data) {
-  const RETIRED_SKUS = new Set([]); // retired logos, never show in grid or quick view
-  PRODUCTS = (data.products || []).filter((p) => !RETIRED_SKUS.has(p.id));
+  const RETIRED_SKUS = new Set(["APC-C44"]); // hidden from browse: Compromised Race / Pro Division windbreaker; PDP stays live
+  PRODUCTS = (data.products || []).filter((p) => !RETIRED_SKUS.has(p.id) && !p.hidden_from_browse);
   GUIDES = data.guides || [];
   renderLabCities();
   renderProducts();
