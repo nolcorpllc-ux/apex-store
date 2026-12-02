@@ -24,11 +24,11 @@ OLD_HERO = ["run-station-repeat-performance-tee", "wall-balls-bad-decisions-over
 JACKETS = ["APC-C46", "APC-C48", "APC-C49", "APC-C50", "APC-C47", "APC-C75"]
 JACKET_FILES = {
     "APC-C46": "images/streetwear/apex-dallas-race-day/fw-01.jpg",
-    "APC-C48": "images/streetwear/apex-anaheim-race-day/front.jpg",
-    "APC-C49": "images/streetwear/apex-nashville-race-day/front.jpg",
-    "APC-C50": "images/streetwear/apex-vancouver-race-day/front.jpg",
-    "APC-C47": "images/streetwear/apex-denver-race-day/hood.jpg",
-    "APC-C75": "images/streetwear/dallas-race-day-printable/hood.jpg",
+    "APC-C48": "images/streetwear/apex-anaheim-race-day/front-studio.webp?v=20261202ph",
+    "APC-C49": "images/streetwear/apex-nashville-race-day/front-studio.webp?v=20261202ph",
+    "APC-C50": "images/streetwear/apex-vancouver-race-day/front-studio.webp?v=20261202ph",
+    "APC-C47": "images/streetwear/apex-denver-race-day/hood-studio.webp?v=20261202ph",
+    "APC-C75": "images/streetwear/dallas-race-day-printable/hood-studio.webp?v=20261202ph",
 }
 CARD_MIN = 672
 HERO_MIN = 1364
