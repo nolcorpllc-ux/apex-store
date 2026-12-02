@@ -1189,10 +1189,20 @@ function renderArticles() {
   const reader = $("#articleReader");
   if (!guide || !reader) return;
   const recs = (guide.recommended_skus || []).map((sku) => findProduct(sku)).filter(Boolean);
+  const bodyHtml = String(guide.body_html || "").replace(/href="([^"]+)"/g, (_, href) => {
+    const raw = href.split("#")[0].split("?")[0];
+    if (!/\.html$/i.test(raw)) return `href="${href}"`;
+    if (/^(https?:|\/\/|\/|#|mailto:|tel:)/i.test(raw)) return `href="${href}"`;
+    if (/^(articles\/|products\/|collections\/|seo_city_pages\/|gyms\/|images\/)/i.test(raw)) return `href="${href}"`;
+    const name = raw.split("/").pop();
+    if (/^(index|about|contact|shipping|returns|privacy|terms|wristband|team_orders|gift-guide|directory)\.html$/i.test(name)) return `href="${href}"`;
+    const suffix = href.slice(raw.length);
+    return `href="/articles/${name}${suffix}"`;
+  });
   reader.innerHTML = `
     <p class="Card__dept" style="color:#00f0ff">${esc(guide.category)} · ${esc(guide.read_time)}</p>
     <h3>${esc(guide.title)}</h3>
-    <div class="Prose">${guide.body_html || ""}</div>
+    <div class="Prose">${bodyHtml}</div>
     <div class="Recs">
       ${recs.map((p) => `
         <div class="Rec">

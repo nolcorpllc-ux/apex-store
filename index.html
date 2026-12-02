@@ -392,6 +392,13 @@
   <div class="TopChrome">
   <div class="LabBar">
     <div class="Wrap LabBar__inner">
+      <!-- ANAHEIM_RW_NAV_START -->
+      <div class="arw-topcount" data-arw-count aria-live="polite">
+        <span class="arw-topcount__label">Anaheim</span>
+        <span class="arw-topcount__units"><b data-d>00</b><abbr>d</abbr> <b data-h>00</b><abbr>h</abbr> <b data-m>00</b><abbr>m</abbr> <b data-s>00</b><abbr>s</abbr></span>
+        <span class="arw-topcount__live" hidden>Race week is live</span>
+      </div>
+      <!-- ANAHEIM_RW_NAV_END -->
       <div class="LabBar__mark"><i></i> Race Lab</div>
       <div class="LabBar__pills">
         <button class="LabPill LabPill--articles" type="button" data-lab="articles">Hybrid Racing Articles</button>
@@ -412,6 +419,14 @@
       <button class="MenuBtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
       <a class="Wordmark" href="#top"><span class="Wordmark__logo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.5L21 20.5H16.6L12 11.2L7.4 20.5H3L12 2.5Z" fill="#FFFFFF"/><path d="M8.8 15.8H15.2L16.7 18.8H7.3L8.8 15.8Z" fill="#0066ff"/></svg></span><span class="Wordmark__text"><strong>Apex</strong><span>Hybrid Co.</span></span></a>
       <nav class="SiteNav" id="siteNav" aria-label="Primary">
+        <!-- ANAHEIM_RW_NAV_START -->
+        <a class="arw-nav-keep" href="collections/new.html">New</a>
+        <a class="arw-nav-keep" href="#anaheim-rw">Anaheim</a>
+        <a class="arw-nav-keep" href="collections/tees.html">Tees</a>
+        <a class="arw-nav-keep" href="#apparel" data-dept="Hoodies">Hoodies &amp; Outerwear</a>
+        <a class="arw-nav-keep" href="collections/womens.html">Women's</a>
+        <button class="arw-nav-keep" type="button" data-lab="articles">Race Lab</button>
+        <!-- ANAHEIM_RW_NAV_END -->
         <a href="#apparel" data-dept="Breathable Tech Shirts">Tech</a>
         <a href="#apparel" data-dept="Race City Editions">Cities</a>
         <a href="#apparel" data-dept="Tees &amp; Pump Covers">Street</a>
@@ -428,6 +443,20 @@
         <details class="NavMore">
           <summary>More</summary>
           <div>
+            <!-- ANAHEIM_RW_NAV_START -->
+            <div class="arw-nav-extras">
+              <a href="#apparel" data-dept="Breathable Tech Shirts">Tech</a>
+              <a href="#apparel" data-dept="Race City Editions">Cities</a>
+              <a href="#apparel" data-dept="Tees &amp; Pump Covers">Street</a>
+              <a href="#everyday-line">Everyday</a>
+              <a href="collections/tanks.html">Tanks</a>
+              <a href="#apparel" data-dept="Hoodies">Hoodies</a>
+              <a href="collections/windbreakers.html">Windbreakers</a>
+              <a href="collections/race-day-windbreakers.html">Race Day Windbreakers</a>
+              <a href="collections/hyrx.html">HYRX</a>
+              <a href="collections/tops.html">Tops</a>
+            </div>
+            <!-- ANAHEIM_RW_NAV_END -->
             <a href="collections/accessories.html">Accessories</a>
             <a href="team_orders.html">Doubles &amp; Teams</a>
             <a href="gyms/index.html">Gym Finder</a>
@@ -471,8 +500,10 @@
     .arw__h{margin:0 0 14px;font-size:clamp(32px,5vw,52px);line-height:1.02;letter-spacing:-0.04em;color:#fff;font-weight:800}
     .arw__dek{display:none;margin:0 0 18px;color:#cbd5e1;font-size:16px;line-height:1.5}
     .arw__tile{background:#111;border:1px solid #2a2a2a;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-    .arw__img{display:block;position:relative;background:#111;overflow:hidden;flex:0 0 auto;aspect-ratio:3/4}
-    .arw__img img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;background:#111}
+    .arw__img{display:block;position:relative;background:#e8e8e8;overflow:hidden;flex:0 0 auto;aspect-ratio:3/4}
+    .arw__img img{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;background:#e8e8e8}
+    .arw__img--dark{background:#111}
+    .arw__img--dark img{background:#111}
     .arw__body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1 1 auto}
     .arw__kicker{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#7dd3fc}
     .arw__tile h3{margin:0;font-size:15.5px;line-height:1.25;letter-spacing:-0.02em;color:#fff;font-weight:800}
@@ -517,6 +548,31 @@
       .arw--b .arw__quad{grid-template-columns:1fr 1fr;padding:0 0 36px}
     }
     /* ANAHEIM_RW_END */
+
+    /* ANAHEIM_RW_NAV_START — homepage-only desktop nav trim + top-bar timer. Revert after Dec 6. */
+    .arw-nav-keep,.arw-nav-extras{display:none}
+    .arw-topcount{display:flex;align-items:center;gap:8px 10px;margin-left:auto;color:#eef3f6;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;white-space:nowrap;flex:0 0 auto}
+    .arw-topcount__label{color:var(--cyan,#7dd3fc);letter-spacing:0.14em;font-weight:700}
+    .arw-topcount__units{display:inline-flex;align-items:baseline;gap:2px;font-variant-numeric:tabular-nums;letter-spacing:0;color:#fff}
+    .arw-topcount__units b{font-size:13px;line-height:1;font-weight:800;color:#fff}
+    .arw-topcount__units abbr{font-size:9px;font-weight:700;color:#9aa3ad;text-decoration:none;letter-spacing:0.08em;margin:0 5px 0 1px;text-transform:uppercase}
+    .arw-topcount__units abbr:last-child{margin-right:0}
+    .arw-topcount__live{font-weight:800;color:#fff;letter-spacing:0.1em}
+    .arw-topcount[hidden],.arw-topcount [hidden]{display:none !important}
+    @media (max-width:860px){
+      .arw-topcount{margin-left:auto;gap:6px}
+      .arw-topcount__units b{font-size:12px}
+      .arw-topcount__units abbr{margin-right:4px}
+    }
+    @media (min-width:861px){
+      .arw-nav-keep{display:inline;font-size:13px;font-weight:550;letter-spacing:-0.01em;white-space:nowrap;color:inherit;background:none;border:0;padding:0;cursor:pointer;font-family:inherit}
+      .SiteNav > a:not(.arw-nav-keep){display:none}
+      .arw-nav-extras{display:contents}
+      .LabBar__pills,.LabBar__mark,.LabOpen{display:none !important}
+      .LabBar__inner{justify-content:center}
+      .arw-topcount{margin:0}
+    }
+    /* ANAHEIM_RW_NAV_END */
     </style>
     <div class="arw arw--a" id="anaheim-rw" role="region" aria-label="Anaheim race week">
       <div class="arw__wrap">
@@ -546,7 +602,7 @@
             </div>
             <div class="arw__quad arw__showcase" id="arw-showcase">
         <article class="arw__tile ">
-          <a class="arw__img" href="products/anaheim-crest.html"><img src="images/anaheim-rw/crest-05.jpg" loading="lazy" decoding="async" alt="Anaheim Crest race day tee in black on a model"></a>
+          <a class="arw__img" href="products/anaheim-crest.html"><img src="images/anaheim-rw/crest-05.webp?v=20261202rw" decoding="async" alt="Anaheim Crest race day tee in black on a model"></a>
           <div class="arw__body">
             <div class="arw__kicker">Race Day tee</div>
             <h3>Anaheim Crest</h3>
@@ -555,7 +611,7 @@
           </div>
         </article>
         <article class="arw__tile ">
-          <a class="arw__img" href="products/anaheim-race-day-stitched.html"><img src="images/anaheim-rw/ards-05.jpg" loading="lazy" decoding="async" alt="Anaheim Race Day Windbreaker in black on a model"></a>
+          <a class="arw__img" href="products/anaheim-race-day-stitched.html"><img src="images/anaheim-rw/ards-05.webp?v=20261202rw" decoding="async" alt="Anaheim Race Day Windbreaker in black on a model"></a>
           <div class="arw__body">
             <div class="arw__kicker">Packable shell</div>
             <h3>Anaheim Race Day Windbreaker</h3>
@@ -564,7 +620,7 @@
           </div>
         </article>
         <article class="arw__tile ">
-          <a class="arw__img" href="products/sleeve-seal.html"><img src="images/anaheim-rw/sleeve-fw01.jpg" loading="lazy" decoding="async" alt="Sleeve Seal Apex logo hoodie in black on a model"></a>
+          <a class="arw__img" href="products/sleeve-seal.html"><img src="images/anaheim-rw/sleeve-fw01.webp?v=20261202rw" decoding="async" alt="Sleeve Seal Apex logo hoodie in black on a model"></a>
           <div class="arw__body">
             <div class="arw__kicker">Apex hoodie</div>
             <h3>Sleeve Seal</h3>
@@ -573,12 +629,12 @@
           </div>
         </article>
         <article class="arw__tile ">
-          <a class="arw__img" href="products/engine-sports-bra-black.html"><img src="images/anaheim-rw/bra-fw01.jpg" loading="lazy" decoding="async" alt="Engine Sports Bra in black on a model"></a>
+          <a class="arw__img" href="products/engine-sports-bra-black.html"><img src="images/anaheim-rw/bra-fw01.webp?v=20261202rw" decoding="async" alt="Engine Sports Bra in black on a model"></a>
           <div class="arw__body">
             <div class="arw__kicker">Black</div>
             <h3>Engine Sports Bra</h3>
             <p class="arw__price">$43</p>
-            <a class="arw__buy" href="https://apex-hybrid-co-shop.fourthwall.com/products/engine-sports-bra-black">Buy · $43</a>
+            <a class="arw__buy" href="products/engine-sports-bra-black.html">Buy · $43</a>
           </div>
         </article>
             </div>
@@ -590,7 +646,7 @@
             </div>
             <div class="arw__cards">
         <article class="arw__tile ">
-          <a class="arw__img" href="products/anaheim-race-day.html"><img src="images/anaheim-rw/ard-front.jpg" loading="lazy" decoding="async" alt="Anaheim Race Day packable warmup in black on a model"></a>
+          <a class="arw__img arw__img--dark" href="products/anaheim-race-day.html"><img src="images/anaheim-rw/ard-front.webp?v=20261202rw" loading="lazy" decoding="async" alt="Anaheim Race Day packable warmup in black on a model"></a>
           <div class="arw__body">
             <div class="arw__kicker">Packable warmup</div>
             <h3>Anaheim Race Day</h3>
@@ -599,7 +655,7 @@
           </div>
         </article>
         <article class="arw__tile ">
-          <a class="arw__img" href="products/anaheim-hyrx.html"><img src="images/anaheim-rw/hyrx-05.jpg" loading="lazy" decoding="async" alt="Anaheim HYRX tee in black on a model"></a>
+          <a class="arw__img" href="products/anaheim-hyrx.html"><img src="images/anaheim-rw/hyrx-05.webp?v=20261202rw" loading="lazy" decoding="async" alt="Anaheim HYRX tee in black on a model"></a>
           <div class="arw__body">
             <div class="arw__kicker">Race Day tee</div>
             <h3>Anaheim HYRX</h3>
@@ -608,7 +664,7 @@
           </div>
         </article>
         <article class="arw__tile ">
-          <a class="arw__img" href="products/anaheim-socal-open-division-pacific-coast-race-tee.html"><img src="images/anaheim-rw/socal-05.jpg" loading="lazy" decoding="async" alt="Apex Race City Anaheim SoCal Open Division tee in black on a model"></a>
+          <a class="arw__img" href="products/anaheim-socal-open-division-pacific-coast-race-tee.html"><img src="images/anaheim-rw/socal-05.webp?v=20261202rw" loading="lazy" decoding="async" alt="Apex Race City Anaheim SoCal Open Division tee in black on a model"></a>
           <div class="arw__body">
             <div class="arw__kicker">Race City tee</div>
             <h3>Anaheim SoCal Open Division</h3>
@@ -641,8 +697,8 @@
       function pad(n){return String(n).padStart(2,"0");}
       function tick(){
         var left=END-Date.now();
-        document.querySelectorAll(".arw [data-arw-count]").forEach(function(el){
-          var live=el.querySelector(".arw__live"),units=el.querySelector(".arw__units"),label=el.querySelector(".arw__clabel");
+        document.querySelectorAll("[data-arw-count]").forEach(function(el){
+          var live=el.querySelector(".arw__live, .arw-topcount__live"),units=el.querySelector(".arw__units, .arw-topcount__units"),label=el.querySelector(".arw__clabel, .arw-topcount__label");
           if(left<=0){if(units)units.hidden=true;if(label)label.hidden=true;if(live)live.hidden=false;return;}
           var s=Math.floor(left/1000);
           var v={d:Math.floor(s/86400),h:Math.floor((s%86400)/3600),m:Math.floor((s%3600)/60),s:s%60};
@@ -1259,7 +1315,7 @@
 
   <div class="Toast" id="toast" role="status"></div>
   <script src="city-switch.js?v=20261130rc"></script>
-  <script src="app.js?v=20261130df"></script>
+  <script src="app.js?v=20261202rw"></script>
   <script src="perks-bar.js?v=20261117fold"></script>
 <script src="/utm.js"></script>
 <script data-goatcounter="https://apexhybridco.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
