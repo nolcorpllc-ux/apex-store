@@ -1190,14 +1190,13 @@ function renderArticles() {
   if (!guide || !reader) return;
   const recs = (guide.recommended_skus || []).map((sku) => findProduct(sku)).filter(Boolean);
   const bodyHtml = String(guide.body_html || "").replace(/href="([^"]+)"/g, (_, href) => {
-    const raw = href.split("#")[0].split("?")[0];
-    if (!/\.html$/i.test(raw)) return `href="${href}"`;
-    if (/^(https?:|\/\/|\/|#|mailto:|tel:)/i.test(raw)) return `href="${href}"`;
-    if (/^(articles\/|products\/|collections\/|seo_city_pages\/|gyms\/|images\/)/i.test(raw)) return `href="${href}"`;
-    const name = raw.split("/").pop();
-    if (/^(index|about|contact|shipping|returns|privacy|terms|wristband|team_orders|gift-guide|directory)\.html$/i.test(name)) return `href="${href}"`;
-    const suffix = href.slice(raw.length);
-    return `href="/articles/${name}${suffix}"`;
+    if (/^(https?:|\/\/|#|mailto:|tel:)/i.test(href) || href.startsWith("/")) return `href="${href}"`;
+    try {
+      const resolved = new URL(href, "https://www.apexhybridco.com/articles/");
+      return `href="${resolved.pathname}${resolved.search}${resolved.hash}"`;
+    } catch (e) {
+      return `href="${href}"`;
+    }
   });
   reader.innerHTML = `
     <p class="Card__dept" style="color:#00f0ff">${esc(guide.category)} · ${esc(guide.read_time)}</p>
