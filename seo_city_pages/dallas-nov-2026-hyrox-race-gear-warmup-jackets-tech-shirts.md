@@ -19,7 +19,7 @@
 ## 1. Venue Course Conditions & Turf Strategy — Dallas Kay Bailey Hutchison Convention Center
 Dallas features wide, high-speed Roxzone straightaways and dense convention-hall sled carpet that rewards low hip angles on Station 2 (Sled Push) and sweat-proof forearm grip on Station 6 (200m Farmer Carry).
 
-## 2. Lightweight Warmup Jackets & Athlete Corral Layering (APC-C42..APC-C45)
+## 2. Lightweight Warmup Jackets & Athlete Corral Layering (APC-C42, APC-C43 and APC-C45)
 Keep your core and shoulder capsule warm in the air-conditioned Dallas convention hall with our Hybrid 8-Station Windbreaker Track Jacket (`APC-C43`) or 26/27 World Series Lightweight Warmup Jacket (`APC-C45`), then race in the 1km Split cotton tee (`APC-C37`) or Dallas Lone Star Classic Tee (`APC-C17`).
 
 ## 3. Frequently Asked Questions

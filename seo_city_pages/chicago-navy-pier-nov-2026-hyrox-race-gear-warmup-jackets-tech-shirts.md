@@ -19,7 +19,7 @@
 ## 1. Venue Course Conditions & Turf Strategy — Chicago Navy Pier
 Festival Hall at Chicago Navy Pier features fast multi-lap indoor running loops, high-grip championship carpet on the 50m Sled Push/Pull lanes, and brisk 38°F–45°F Lake Michigan wind chills outside the athlete check-in tunnel.
 
-## 2. Lightweight Warmup Jackets & Athlete Corral Layering (APC-C42..APC-C45)
+## 2. Lightweight Warmup Jackets & Athlete Corral Layering (APC-C42, APC-C43 and APC-C45)
 Arrive at Navy Pier wearing the Apex AeroShell Lightweight Race Warmup Jacket (`APC-C42`) or the 26/27 World Series Lightweight Warmup Jacket (`APC-C45`) over your race kit. Strip your warmup shell 8 minutes before wave call after priming your diaphragm with 30 breaths on the AeroLung Dual-Valve Lung Trainer (`APC-E17`).
 
 ## 3. Frequently Asked Questions

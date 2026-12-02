@@ -18,7 +18,7 @@
 ## 1. Venue Course Conditions & Turf Strategy — Las Vegas Championship Qualifier
 Las Vegas in February combines 45°F desert morning walks with ultra-dry 18% relative humidity inside the convention center—accelerating respiratory moisture loss and electrolyte depletion across all 8 stations.
 
-## 2. Lightweight Warmup Jackets & Athlete Corral Layering (APC-C42..APC-C45)
+## 2. Lightweight Warmup Jackets & Athlete Corral Layering (APC-C42, APC-C43 and APC-C45)
 Pack the Apex AeroShell Lightweight Race Warmup Jacket (`APC-C42`) and 8-Station Race Division Oversized Stealth Hoodie (`APC-C35`) for early-morning Strip walks, hydrate out of the 32oz HydroMetric Smart LED Thermal Flask (`APC-E11`), and race in the Las Vegas Sin City Turf Club Tee (`APC-C20`).
 
 ## 3. Frequently Asked Questions
