@@ -424,8 +424,8 @@ for sku in ("APC-C109", "APC-C110"):
 GREY_LEADS = {
     "APC-C84": "images/streetwear/engine-training-tank-black/fw-01.jpg",
     "APC-C85": "images/streetwear/engine-training-tank-mint/fw-01.jpg",
-    "APC-C111": "images/streetwear/engine-biker-shorts-black/fw-01.jpg",
-    "APC-C112": "images/streetwear/engine-biker-shorts-mint/fw-01.jpg",
+    "APC-C111": "images/streetwear/engine-biker-shorts-black/fw-01.webp?v=20261202ph2",
+    "APC-C112": "images/streetwear/engine-biker-shorts-mint/fw-01.webp?v=20261202ph2",
 }
 for sku, rel in GREY_LEADS.items():
     product = by_id[sku]
