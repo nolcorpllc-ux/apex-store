@@ -1422,7 +1422,7 @@ function renderEveryday() {
 }
 
 function boot(data) {
-  const RETIRED_SKUS = new Set(["APC-C44"]); // hidden from browse: Compromised Race / Pro Division windbreaker; PDP stays live
+  const RETIRED_SKUS = new Set(["APC-C44", "APC-C112"]); // hidden from browse: C44 Pro Division windbreaker; C112 Mint Engine Biker Shorts; PDPs stay live
   PRODUCTS = (data.products || []).filter((p) => !RETIRED_SKUS.has(p.id) && !p.hidden_from_browse);
   GUIDES = data.guides || [];
   renderLabCities();
