@@ -1766,11 +1766,4 @@ body.nav-open .SiteHead { z-index: 20040; }
   .PairRow__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .FlowChips { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; min-width: 0; padding-bottom: 4px; }
   .FlowChips button { flex: 0 0 auto; }
-  .CitySwitch, .CitySwitch .Pin__grid, .CitySwitch .Pin__img, .CitySwitch .Pin__hero, .CitySwitch .Pin__chips {
-    max-width: 100%;
-    min-width: 0;
-  }
-  .CitySwitch .Pin__hero { width: 100%; }
-  .CitySwitch .Pin__hero img { width: 100% !important; max-width: 100% !important; height: auto !important; }
-  .CitySwitch .Pin__chips { overflow-x: auto; }
 }
