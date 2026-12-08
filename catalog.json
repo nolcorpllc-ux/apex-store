@@ -5930,6 +5930,126 @@
       "model_primary": true
     },
     {
+      "id": "APC-C171",
+      "handle": "frankfurt-race-day-stitched",
+      "title": "Frankfurt Race Day Windbreaker",
+      "seo_title": "Frankfurt Race Day Windbreaker",
+      "dept": "Windbreakers",
+      "category": "Packable Windbreakers",
+      "retail_price": 60.0,
+      "list_price": 60.0,
+      "rating": 0,
+      "reviews": 0,
+      "image": "images/streetwear/frankfurt-race-day-stitched/05.jpg?v=20261119c",
+      "alt_image": "images/streetwear/frankfurt-race-day-stitched/06.jpg?v=20261119c",
+      "badge": "New",
+      "ship_time": "Ships from the US or Canada. Free US shipping.",
+      "stock_status": "Made to order",
+      "has_sizes": true,
+      "has_colorways": false,
+      "short_desc": "Black packable windbreaker. The Frankfurt crest is embroidered on the left chest. The back is plain.",
+      "highlights": [
+        "Embroidered Frankfurt crest on the left chest",
+        "Plain back",
+        "100% polyester micro poplin, regular fit",
+        "Ships from the US or Canada. Free US shipping."
+      ],
+      "review_quote": "",
+      "stripe_account_id": null,
+      "stripe_product_id": null,
+      "stripe_price_id": null,
+      "fulfillment_partner": "Fourthwall",
+      "fourthwall_blank": "100% polyester micro poplin, super lightweight, regular fit.",
+      "fulfillment_method": "Ships from the US or Canada",
+      "checkout_provider": "Fourthwall + Stripe Express Checkout",
+      "fourthwall_status": "PUBLIC_LIVE",
+      "fourthwall_handle": "frankfurt-race-day-windbreaker",
+      "fourthwall_product_url": "https://apex-hybrid-co-shop.fourthwall.com/products/frankfurt-race-day-windbreaker",
+      "fourthwall_checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/frankfurt-race-day-windbreaker",
+      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/frankfurt-race-day-windbreaker",
+      "product_page_url": "https://www.apexhybridco.com/products/frankfurt-race-day-stitched.html",
+      "fourthwall_variants": {
+        "Black": {
+          "S": "c2c8acd3-b05b-49ec-a251-210e6407c496",
+          "M": "b8fd6468-7ec2-4a7e-bad2-af452da66e87",
+          "L": "81313dc0-157d-4257-b1d3-5ae3e63c1ae9",
+          "XL": "665372c8-3f10-4603-86d9-669710e0b845",
+          "2XL": "e2bfe3f7-6602-476b-a27f-b67ef5ef00ec"
+        }
+      },
+      "fourthwall_default_variant_id": "81313dc0-157d-4257-b1d3-5ae3e63c1ae9",
+      "extra_images": [
+        "images/streetwear/frankfurt-race-day-stitched/01.jpg?v=20261119c",
+        "images/streetwear/frankfurt-race-day-stitched/02.jpg?v=20261119c",
+        "images/streetwear/frankfurt-race-day-stitched/03.jpg?v=20261119c",
+        "images/streetwear/frankfurt-race-day-stitched/04.jpg?v=20261119c"
+      ],
+      "product_url": "https://www.apexhybridco.com/products/frankfurt-race-day-stitched.html",
+      "primary_image": "images/streetwear/frankfurt-race-day-stitched/05.jpg?v=20261119c",
+      "hover_image": "images/streetwear/frankfurt-race-day-stitched/06.jpg?v=20261119c",
+      "model_primary": true
+    },
+    {
+      "id": "APC-C172",
+      "handle": "stockholm-race-day-stitched",
+      "title": "Stockholm Race Day Windbreaker",
+      "seo_title": "Stockholm Race Day Windbreaker",
+      "dept": "Windbreakers",
+      "category": "Packable Windbreakers",
+      "retail_price": 60.0,
+      "list_price": 60.0,
+      "rating": 0,
+      "reviews": 0,
+      "image": "images/streetwear/stockholm-race-day-stitched/05.jpg?v=20261119c",
+      "alt_image": "images/streetwear/stockholm-race-day-stitched/06.jpg?v=20261119c",
+      "badge": "New",
+      "ship_time": "Ships from the US or Canada. Free US shipping.",
+      "stock_status": "Made to order",
+      "has_sizes": true,
+      "has_colorways": false,
+      "short_desc": "Black packable windbreaker. The Stockholm crest is embroidered on the left chest. The back is plain.",
+      "highlights": [
+        "Embroidered Stockholm crest on the left chest",
+        "Plain back",
+        "100% polyester micro poplin, regular fit",
+        "Ships from the US or Canada. Free US shipping."
+      ],
+      "review_quote": "",
+      "stripe_account_id": null,
+      "stripe_product_id": null,
+      "stripe_price_id": null,
+      "fulfillment_partner": "Fourthwall",
+      "fourthwall_blank": "100% polyester micro poplin, super lightweight, regular fit.",
+      "fulfillment_method": "Ships from the US or Canada",
+      "checkout_provider": "Fourthwall + Stripe Express Checkout",
+      "fourthwall_status": "PUBLIC_LIVE",
+      "fourthwall_handle": "stockholm-race-day-windbreaker",
+      "fourthwall_product_url": "https://apex-hybrid-co-shop.fourthwall.com/products/stockholm-race-day-windbreaker",
+      "fourthwall_checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/stockholm-race-day-windbreaker",
+      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/stockholm-race-day-windbreaker",
+      "product_page_url": "https://www.apexhybridco.com/products/stockholm-race-day-stitched.html",
+      "fourthwall_variants": {
+        "Black": {
+          "S": "685a8cf2-d98a-4efc-a4df-af75f03f7dfb",
+          "M": "8fd5bd8e-1820-4bab-bfd1-77235ffa7c39",
+          "L": "9fcee0ee-217c-407e-86c5-eac025cf04ab",
+          "XL": "b85df34e-ff2d-4246-8184-96305d9f1e40",
+          "2XL": "855dd6a1-aaec-481f-8d63-3355c90c61c1"
+        }
+      },
+      "fourthwall_default_variant_id": "9fcee0ee-217c-407e-86c5-eac025cf04ab",
+      "extra_images": [
+        "images/streetwear/stockholm-race-day-stitched/01.jpg?v=20261119c",
+        "images/streetwear/stockholm-race-day-stitched/02.jpg?v=20261119c",
+        "images/streetwear/stockholm-race-day-stitched/03.jpg?v=20261119c",
+        "images/streetwear/stockholm-race-day-stitched/04.jpg?v=20261119c"
+      ],
+      "product_url": "https://www.apexhybridco.com/products/stockholm-race-day-stitched.html",
+      "primary_image": "images/streetwear/stockholm-race-day-stitched/05.jpg?v=20261119c",
+      "hover_image": "images/streetwear/stockholm-race-day-stitched/06.jpg?v=20261119c",
+      "model_primary": true
+    },
+    {
       "id": "APC-C99",
       "handle": "london-crest",
       "title": "London Crest",
@@ -11635,6 +11755,6 @@
     "apparel_fulfillment": "Fourthwall US On-Demand Production & Direct Athlete Fulfillment (APC-C01 through APC-C45)",
     "equipment_fulfillment": "Fourthwall US Direct Fulfillment (APC-C01 through APC-C45)",
     "fourthwall_storefront_url": "https://apex-hybrid-co-shop.fourthwall.com",
-    "product_count": 159
+    "product_count": 161
   }
 }

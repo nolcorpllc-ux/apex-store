@@ -199,6 +199,26 @@
       "photo": "images/streetwear/cancun-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/cancun-race-day-stitched.html",
       "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/cancun-race-day-windbreaker"
+    },
+    {
+      "city": "Frankfurt",
+      "slug": "frankfurt-race-day-windbreaker",
+      "title": "Frankfurt Race Day Windbreaker",
+      "label": "Race Day Windbreaker",
+      "price": 60,
+      "photo": "images/streetwear/frankfurt-race-day-stitched/05.jpg?v=20261119c",
+      "page": "products/frankfurt-race-day-stitched.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/frankfurt-race-day-windbreaker"
+    },
+    {
+      "city": "Stockholm",
+      "slug": "stockholm-race-day-windbreaker",
+      "title": "Stockholm Race Day Windbreaker",
+      "label": "Race Day Windbreaker",
+      "price": 60,
+      "photo": "images/streetwear/stockholm-race-day-stitched/05.jpg?v=20261119c",
+      "page": "products/stockholm-race-day-stitched.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/stockholm-race-day-windbreaker"
     }
   ],
   "race-city": [
