@@ -39,6 +39,8 @@
     .Pin__cta .Btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:8px;background:#0066ff;color:#fff;font-weight:900;text-decoration:none}
     @media (max-width:760px){.Pin__grid{display:flex;flex-direction:column;gap:8px}}
     @media (max-width:760px){.WBPage .Pin__grid > *,.WBPage .Pin__img{min-width:0;max-width:100%}.WBPage .Pin__chips{max-width:100%}}
+    /* Phones: let the text column's children join the toggle's flex order, so the hoodie card comes after the windbreaker photo and city chips. Desktop unchanged. */
+    @media (max-width:760px){.WBPage .CitySwitch .Pin__grid > div:last-child{display:contents}.WBPage .CitySwitch .Pin__grid{align-items:stretch}.WBPage .CitySwitch .PinHd{order:2;width:100%}}
 
     .PinHd{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:center;margin-top:26px;padding:16px;border:1px solid #1f2937;border-radius:16px;background:rgba(255,255,255,.04);max-width:520px}
     .PinHd[hidden]{display:none}
