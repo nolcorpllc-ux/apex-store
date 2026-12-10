@@ -9,6 +9,7 @@
     var i;
     if (want) {
       for (i = 0; i < items.length; i++) if (cityKey(items[i]) === want) return i;
+      for (i = 0; i < items.length; i++) if (String(items[i].city || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, "-") === want) return i;
     }
     var path = location.pathname || "";
     for (i = 0; i < items.length; i++) {
