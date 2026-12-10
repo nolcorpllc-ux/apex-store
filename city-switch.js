@@ -28,11 +28,19 @@
   }
   function mount(box, items, key){
     if (!items || !items.length) return;
-    box.innerHTML = '<div class="Pin__grid"><div class="Pin__img"><a class="Pin__hero" data-role="page" href="#"><img data-role="photo" alt="" width="800" height="1000" decoding="async" /></a><div class="Pin__chips" data-role="chips" role="group"></div></div><div><p class="Pin__eyebrow" data-role="label"></p><h2 data-role="title"></h2><p class="Pin__price" data-role="price"></p><div class="Pin__cta"><a class="Btn Btn--cobalt" data-role="buy" href="#">Buy</a></div></div></div>';
+    box.innerHTML = '<div class="Pin__grid"><div class="Pin__img"><a class="Pin__hero" data-role="page" href="#"><picture style="display:contents"><source data-role="webp" type="image/webp" sizes="(max-width: 860px) 100vw, 50vw" /><img data-role="photo" alt="" width="800" height="1000" decoding="async" /></picture></a><div class="Pin__chips" data-role="chips" role="group"></div></div><div><p class="Pin__eyebrow" data-role="label"></p><h2 data-role="title"></h2><p class="Pin__price" data-role="price"></p><div class="Pin__cta"><a class="Btn Btn--cobalt" data-role="buy" href="#">Buy</a></div></div></div>';
     var chips = box.querySelector("[data-role=chips]");
     function select(item, btn){
       var all = chips.querySelectorAll("button");
       for (var i = 0; i < all.length; i++) all[i].setAttribute("aria-pressed", all[i] === btn ? "true" : "false");
+      var webp = box.querySelector("[data-role=webp]");
+      var jpg = String(item.photo).split("?")[0], q = String(item.photo).indexOf("?") > -1 ? "?" + String(item.photo).split("?")[1] : "";
+      if (webp && key === "windbreakers" && /05\.jpg$/.test(jpg)) {
+        var base = root + jpg.replace(/05\.jpg$/, "05-");
+        webp.setAttribute("srcset", base + "780.webp" + q + " 780w, " + base + "1170.webp" + q + " 1170w");
+      } else if (webp) {
+        webp.removeAttribute("srcset");
+      }
       box.querySelector("[data-role=photo]").setAttribute("src", root + item.photo);
       box.querySelector("[data-role=photo]").setAttribute("srcset", root + item.photo + " 2x");
       box.querySelector("[data-role=photo]").setAttribute("alt", item.title);
@@ -56,7 +64,7 @@
       if (idx === start) select(item, b);
     });
   }
-  fetch(root + "race-day-switcher.json?v=20261130rc").then(function(r){ return r.json(); }).then(function(data){
+  fetch(root + "race-day-switcher.json?v=20261209wp").then(function(r){ return r.json(); }).then(function(data){
     document.querySelectorAll(".CitySwitch").forEach(function(box){
       var key = box.getAttribute("data-switch");
       mount(box, data[key] || [], key);
