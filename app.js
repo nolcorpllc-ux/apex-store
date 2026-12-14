@@ -972,8 +972,8 @@ function openProduct(sku) {
   const shipNote = raceDayShip
     ? `<p style="margin-top:8px;font-size:13.5px;font-weight:700;color:#0f172a">Made overseas. Ships in about 10–14 business days. Free US shipping.</p>`
     : ["APC-C43","APC-C51","APC-C52","APC-C53","APC-C54","APC-C55"].indexOf(p.id) !== -1
-    ? `<p style="margin-top:8px;font-size:13.5px;font-weight:700;color:#0f172a">Made to order. Ships from the US or Canada. Free US shipping.</p>`
-    : `<p style="margin-top:8px;font-size:13.5px;font-weight:700;color:#0f172a">Made to order. Ships from the US. Free US shipping.</p>`;
+    ? `<p style="margin-top:8px;font-size:13.5px;font-weight:700;color:#0f172a">Made to order. Free US shipping.</p>`
+    : `<p style="margin-top:8px;font-size:13.5px;font-weight:700;color:#0f172a">Made to order. Free US shipping.</p>`;
   const buyBtnLabel = "Buy Now - Instant Checkout";
   const withoutMade = (text) => String(text || "")
     .replace(/made to order\s*·\s*made to order\s*·?/gi, "")
