@@ -9,7 +9,6 @@
 
 | SKU | Product Name | Category | Price | Spec Page | Express Stripe Checkout |
 |---|---|---|---|---|---|
-| `APC-C18` | **Anaheim SoCal Open Division Tee — Pacific Coast Race Series** | Race City Tees | **$34.00** | [Product Page](https://www.apexhybridco.com/products/anaheim-socal-open-division-pacific-coast-race-tee.html) | [Buy Now ($34.00)](https://www.apexhybridco.com/?buy=APC-C18) |
 | `APC-C38` | **Zone 5 Engine Perforated Hybrid Training Shirt — 'Zone 4 / Zone 5 Engine'** | Breathable Tech Tees | **$38.00** | [Product Page](https://www.apexhybridco.com/products/zone-5-engine.html) | [Buy Now ($38.00)](https://www.apexhybridco.com/?buy=APC-C38) |
 | `APC-C45` | **26/27 World Series Lightweight Warmup Jacket — 'Chicago · Dallas · SoCal · NYC'** | Lightweight Jackets | **$68.00** | [Product Page](https://www.apexhybridco.com/products/26-27-world-series-lightweight-warmup-jacket.html) | [Buy Now ($68.00)](https://www.apexhybridco.com/?buy=APC-C45) |
 | `APC-C14` | **8-Station Haul** | Gym Bags | **$64.00** | [Product Page](https://www.apexhybridco.com/products/apex-8-station-race-day-tactical-duffle.html) | [Buy Now ($64.00)](https://www.apexhybridco.com/?buy=APC-C14) |

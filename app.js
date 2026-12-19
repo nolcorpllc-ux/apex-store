@@ -332,7 +332,7 @@ function matchesDept(p) {
   return p.dept === wanted;
 }
 
-const HERO_HOME = new Set(["APC-C37", "APC-C22", "APC-C06", "APC-C16"]);
+const HERO_HOME = new Set(["APC-C37", "APC-C22", "APC-C02", "APC-C01"]);
 const EVERYDAY_LINE = new Set(["APC-C151","APC-C152","APC-C153","APC-C154","APC-C155","APC-C156","APC-C157","APC-C158","APC-C159","APC-C160","APC-C161","APC-C162","APC-C163","APC-C164","APC-C165","APC-C166","APC-C167","APC-C168","APC-C169","APC-C170"]);
 const CLUB_END = ["APC-C36", "APC-C30", "APC-C11"];
 const JACKET_ORDER = ["APC-C46", "APC-C48", "APC-C49", "APC-C50", "APC-C47", "APC-C75"];
@@ -1158,10 +1158,7 @@ function updateRaceSplitCalculator() {
   }
   const calcCta = $("#calcCheckoutBar");
   if (calcCta) {
-    const cityProd = findProduct(city.sku);
-    const cityPrice = cityProd ? money(cityProd.retail_price) : "$38";
     calcCta.innerHTML = `
-      <button class="Btn Btn--cobalt" type="button" data-buy="${esc(city.sku)}" style="font-weight:800">Buy ${esc(city.name)} Race Tee (${cityPrice}) — Instant Checkout →</button>
       <button class="Btn Btn--plain" type="button" data-buy="APC-C36">Buy Built For Heavy Legs →</button>
       <a class="Btn Btn--ghost" href="team_orders.html" style="text-decoration:none">Doubles 2-Pack Bundles (15% off your entire order with code TEAM15) →</a>
     `;

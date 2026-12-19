@@ -9,7 +9,6 @@
 
 | SKU | Product Name | Category | Price | Spec Page | Express Stripe Checkout |
 |---|---|---|---|---|---|
-| `APC-C21` | **New York Hudson Pier Race Tee — NYC Metro Endurance Dept.** | Race City Tees | **$34.00** | [Product Page](https://www.apexhybridco.com/products/new-york-hudson-pier-metro-endurance-dept-race-tee.html) | [Buy Now ($34.00)](https://www.apexhybridco.com/?buy=APC-C21) |
 | `APC-C42` | **Apex AeroShell Lightweight Race Warmup Jacket — '8×1000M Start Corral'** | Lightweight Jackets | **$64.00** | [Product Page](https://www.apexhybridco.com/products/apex-aeroshell-lightweight-race-warmup-jacket.html) | [Buy Now ($64.00)](https://www.apexhybridco.com/?buy=APC-C42) |
 | `APC-C43` | **Hybrid 8-Station Windbreaker Track Jacket — '01 SkiErg to 08 Wall Balls'** | Lightweight Jackets | **$66.00** | [Product Page](https://www.apexhybridco.com/products/hybrid-8-station-windbreaker-track-jacket.html) | [Buy Now ($66.00)](https://www.apexhybridco.com/?buy=APC-C43) |
 | `APC-C45` | **26/27 World Series Lightweight Warmup Jacket — 'Chicago · Dallas · SoCal · NYC'** | Lightweight Jackets | **$68.00** | [Product Page](https://www.apexhybridco.com/products/26-27-world-series-lightweight-warmup-jacket.html) | [Buy Now ($68.00)](https://www.apexhybridco.com/?buy=APC-C45) |

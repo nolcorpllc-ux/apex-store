@@ -9,7 +9,6 @@
 
 | SKU | Product Name | Category | Price | Spec Page | Express Stripe Checkout |
 |---|---|---|---|---|---|
-| `APC-C19` | **Miami Beach Heat-Block Race Tee — South Florida Endurance Club** | Race City Tees | **$34.00** | [Product Page](https://www.apexhybridco.com/products/miami-beach-heat-block-south-florida-endurance-race-tee.html) | [Buy Now ($34.00)](https://www.apexhybridco.com/?buy=APC-C19) |
 | `APC-C40` | **Push Heavy Turf & Sled Tech Shirt — 'Push Heavy. Run Fast.'** | Breathable Tech Tees | **$38.00** | [Product Page](https://www.apexhybridco.com/products/push-heavy.html) | [Buy Now ($38.00)](https://www.apexhybridco.com/?buy=APC-C40) |
 | `APC-C31` | **100 Wall Balls Unbroken* Winged Crest Sleeveless Muscle Tank** | Sleeveless Muscle Tanks | **$32.00** | [Product Page](https://www.apexhybridco.com/products/100-wall-balls-unbroken-sleeveless-muscle-tank.html) | [Buy Now ($32.00)](https://www.apexhybridco.com/?buy=APC-C31) |
 | `APC-E03` | **CryoPod 105-Gallon Portable Ice Bath Tub Cold Plunge + Insulated Lid** | Cold Plunge & Thermal | **$149.00** | [Product Page](https://www.apexhybridco.com/products/insulated-portable-cold-plunge-ice-pod-pro.html) | [Buy Now ($149.00)](https://www.apexhybridco.com/?buy=APC-E03) |

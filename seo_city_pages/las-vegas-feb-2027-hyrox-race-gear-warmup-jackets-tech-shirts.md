@@ -9,7 +9,6 @@
 
 | SKU | Product Name | Category | Price | Spec Page | Express Stripe Checkout |
 |---|---|---|---|---|---|
-| `APC-C20` | **Las Vegas Championship Qualifier Tee — Sin City Turf Club** | Race City Tees | **$34.00** | [Product Page](https://www.apexhybridco.com/products/las-vegas-championship-qualifier-sin-city-turf-club-tee.html) | [Buy Now ($34.00)](https://www.apexhybridco.com/?buy=APC-C20) |
 | `APC-C42` | **Apex AeroShell Lightweight Race Warmup Jacket — '8×1000M Start Corral'** | Lightweight Jackets | **$64.00** | [Product Page](https://www.apexhybridco.com/products/apex-aeroshell-lightweight-race-warmup-jacket.html) | [Buy Now ($64.00)](https://www.apexhybridco.com/?buy=APC-C42) |
 | `APC-C35` | **8-Station Race Division Winged Crest Oversized Stealth Hoodie** | Warmup Hoodies | **$58.00** | [Product Page](https://www.apexhybridco.com/products/8-station-functional-race-division-oversized-stealth-hoodie.html) | [Buy Now ($58.00)](https://www.apexhybridco.com/?buy=APC-C35) |
 | `APC-E26` | **SoleVault Ventilated Carbon-Plate Race Shoe & Wet-Gear Travel Case** | Gym Bags | **$52.00** | [Product Page](https://www.apexhybridco.com/products/solevault-ventilated-carbon-race-shoe-compartment-case.html) | [Buy Now ($52.00)](https://www.apexhybridco.com/?buy=APC-E26) |

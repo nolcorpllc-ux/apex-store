@@ -72,32 +72,22 @@
     },
     {
       "bundle_id": "BUNDLE-DBL-CITY-2PK",
-      "title": "HYROX Doubles Race City & Slogan Tee 2-Pack",
-      "subtitle": "2x Race City Tees (Chicago \u00b7 Dallas \u00b7 Anaheim \u00b7 Miami \u00b7 Vegas \u00b7 NYC) or 8-Station Graphic Tees",
+      "title": "HYROX Doubles Slogan Tee 2-Pack",
+      "subtitle": "2x 8-Station Graphic Tees (Wall Balls & Bad Decisions and more)",
       "badge": "Race City Match",
       "pack_size": 2,
       "category": "Doubles 2-Pack",
       "eligible_skus": [
-        "APC-C16",
-        "APC-C17",
-        "APC-C18",
-        "APC-C19",
-        "APC-C20",
-        "APC-C21",
         "APC-C01",
         "APC-C02",
-        "APC-C03",
-        "APC-C06",
-        "APC-C08",
         "APC-C22",
-        "APC-C23",
         "APC-C24",
         "APC-C26",
         "APC-C27"
       ],
-      "default_sku": "APC-C16",
-      "image": "images/streetwear/apex-race-city-heavyweight-tee-chicago-championship-division/01.jpg?v=20261119swap",
-      "alt_image": "images/streetwear/apc-c16-white.png",
+      "default_sku": "APC-C02",
+      "image": "images/streetwear/hyrx-art/apc-c02-05.jpg?v=20261119b",
+      "alt_image": "images/streetwear/hyrx-art/apc-c02-06.jpg?v=20261119b",
       "regular_unit_price": 38.0,
       "regular_total_price": 76.0,
       "bundle_price": 68.4,
@@ -106,7 +96,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "pair_sku",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-race-city-heavyweight-tee-chicago-championship-division"
+      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-wall-balls-bad-decisions"
     },
     {
       "bundle_id": "BUNDLE-DBL-JACKET-2PK",
@@ -144,9 +134,7 @@
         "APC-C09",
         "APC-C10",
         "APC-C11",
-        "APC-C12",
         "APC-C32",
-        "APC-C33",
         "APC-C34"
       ],
       "default_sku": "APC-C09",
@@ -200,12 +188,6 @@
       "eligible_skus": [
         "APC-C36",
         "APC-C37",
-        "APC-C16",
-        "APC-C17",
-        "APC-C18",
-        "APC-C19",
-        "APC-C20",
-        "APC-C21",
         "APC-C01"
       ],
       "default_sku": "APC-C01",
@@ -231,15 +213,7 @@
       "eligible_skus": [
         "APC-C01",
         "APC-C36",
-        "APC-C37",
-        "APC-C03",
-        "APC-C08",
-        "APC-C16",
-        "APC-C17",
-        "APC-C18",
-        "APC-C19",
-        "APC-C20",
-        "APC-C21"
+        "APC-C37"
       ],
       "default_sku": "APC-C01",
       "image": "images/streetwear/apc-c01-black.png",
