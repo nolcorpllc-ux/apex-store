@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Pick Your Race City | Apex Hybrid Co.</title>
+<meta name="description" content="Pick your race city and shop the Race Day drop. Made to order. Free US shipping on the US store." />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://www.apexhybridco.com/ig/" />
+<link rel="icon" href="/favicon.ico" />
+<style>
+:root{--ink:#0f172a;--muted:#475569;--line:#e5e7eb;--blue:#0066ff;--bg:#fafaf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter Tight",Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.Wrap{width:min(560px,calc(100% - 28px));margin:0 auto}
+.Top{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.Brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:700}
+.Brand img{width:28px;height:28px;border-radius:6px}
+.Brand span{font-size:14px;line-height:1.05}
+.Brand small{display:block;font-weight:500;font-size:10px;letter-spacing:.08em;color:var(--muted)}
+.Top__right{display:flex;align-items:center}
+.Region{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.Region button{border:0;background:transparent;padding:7px 12px;font:600 12px/1 inherit;color:var(--muted);cursor:pointer}
+.Region button[aria-pressed=true]{background:var(--ink);color:#fff}
+.Hero{padding:18px 0 6px}
+.Eyebrow{margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h1{margin:0 0 6px;font-size:30px;line-height:1.02;letter-spacing:-.04em}
+.Dek{margin:0;color:var(--muted);font-size:14.5px;line-height:1.45}
+.Pick{margin:14px 0 0}
+.Pick label{display:block;font-size:12px;font-weight:700;margin:0 0 6px}
+select{width:100%;min-height:48px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;padding:0 14px;font:600 16px/1 inherit;color:var(--ink)}
+.Chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.Chips::-webkit-scrollbar{display:none}
+.Chips button{flex:none;border:1px solid #cbd5e1;background:#fff;border-radius:999px;padding:9px 14px;font:600 13px/1 inherit;cursor:pointer}
+.Chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.Card{display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:center;margin:14px 0 0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.Card img{width:128px;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:10px;background:#eee;display:block}
+.Card__label{margin:0;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.Card h2{margin:3px 0 4px;font-size:19px;line-height:1.1;letter-spacing:-.03em}
+.Card__meta{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.Btn{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:999px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:0 16px;text-align:center}
+.Btn--ghost{background:#fff;color:var(--ink);border:1px solid #cbd5e1;margin-top:8px}
+.Notes{list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px;padding:0;margin:12px 0 0;font-size:12.5px;color:var(--muted)}
+.EUNote{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#eef4ff;font-size:13.5px;line-height:1.4}
+.EUNote a{font-weight:700;color:var(--blue)}
+.Sec{padding:26px 0 0}
+.Sec h2{margin:0 0 10px;font-size:20px;letter-spacing:-.03em}
+.Grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.Tile{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;display:block}
+.Tile img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eee}
+.Tile div{padding:8px 10px 10px}
+.Tile p{margin:0;font-size:13.5px;font-weight:600}
+.Tile small{color:var(--muted);font-size:12.5px}
+.More{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--blue)}
+.DropAlert{margin:26px 0 0;padding:18px 16px;border-radius:18px;background:var(--ink);color:#fff}
+.DropAlert h2{margin:0 0 4px;font-size:20px;letter-spacing:-.03em}
+.DropAlert p{margin:0 0 12px;color:#cbd5e1;font-size:13.5px;line-height:1.45}
+.DropAlert label{display:block;font-size:12px;font-weight:700;margin:8px 0 5px}
+.DropAlert input{width:100%;min-height:48px;border:0;border-radius:12px;padding:0 14px;font:500 16px/1 inherit}
+.DropAlert button{width:100%;margin-top:12px;min-height:48px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:700 15px/1 inherit;cursor:pointer}
+.DropAlert__msg{margin:10px 0 0!important;font-size:13.5px;min-height:18px}
+.DropAlert__msg.is-error{color:#fca5a5}
+.DropAlert__msg.is-ok a{color:#fff;font-weight:700}
+.Foot{padding:26px 0 34px;font-size:12.5px;color:var(--muted);line-height:1.6}
+.Foot a{color:var(--ink)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="Wrap">
+  <header class="Top">
+    <a class="Brand" href="/"><img src="/images/apex_hybrid_logo.png" alt="" width="28" height="28" /><span>Apex<small>HYBRID CO.</small></span></a>
+    <div class="Top__right"><button type="button" class="BagBtn" aria-label="Open bag" style="border:1px solid #cbd5e1;background:#fff;border-radius:999px;padding:7px 12px;font:600 12px/1 inherit;cursor:pointer;margin-left:8px">Bag</button>
+    <div class="Region" role="group" aria-label="Store region">
+      <button type="button" data-region="us" aria-pressed="true">US</button>
+      <button type="button" data-region="eu" aria-pressed="false">EU</button>
+    </div>
+    </div>
+  </header>
+
+  <section class="Hero">
+    <p class="Eyebrow">Race Day drops</p>
+    <h1>Pick your race city.</h1>
+    <p class="Dek">City Race Day gear for hybrid athletes. Made to order.</p>
+
+    <div class="Pick">
+      <label for="citySelect">Your race city</label>
+      <select id="citySelect"></select>
+      <div class="Chips" id="cityChips" role="group" aria-label="Upcoming race cities"></div>
+    </div>
+
+    <article class="Card" id="cityCard">
+      <img id="cityImg" src="" alt="" width="128" height="170" decoding="async" />
+      <div>
+        <p class="Card__label" id="cityLabel">Race Day Windbreaker</p>
+        <h2 id="cityTitle"></h2>
+        <p class="Card__meta" id="cityMeta"></p>
+        <a class="Btn" id="cityCta" href="/">Shop this city</a>
+      </div>
+    </article>
+    <p class="EUNote" id="euNote" hidden>Racing in Europe? <a id="euLink" href="https://eu.apexhybridco.com/">Open the EU store</a> for EUR checkout.</p>
+    <ul class="Notes" id="notes"><li>Made to order</li><li>Free US shipping</li><li>Secure checkout by Fourthwall</li></ul>
+  </section>
+
+  <section class="Sec" id="picks">
+    <h2 id="picksTitle">Everyday and HYRX picks</h2>
+    <div class="Grid">
+      <a class="Tile" href="/products/station-atelier-tee.html"><img src="/images/streetwear/station-atelier-tee/fw-01.webp?v=20261202ph" alt="Station Atelier Tee on model" width="800" height="1000" loading="lazy" decoding="async" /><div><p>Station Atelier Tee</p><small>$32</small></div></a>
+      <a class="Tile" href="/products/81k-tee.html"><img src="/images/streetwear/81k-tee/fw-01.webp?v=20261202ph" alt="8x1K Tee on model" width="800" height="1000" loading="lazy" decoding="async" /><div><p>8&times;1K Tee</p><small>$32</small></div></a>
+      <a class="Tile" href="/products/hyrx-archive-tee.html"><img src="/images/streetwear/hyrx-archive-tee/fw-01.webp?v=20261202ph" alt="HYRX ARCHIVE Tee on model" width="800" height="1000" loading="lazy" decoding="async" /><div><p>HYRX ARCHIVE Tee</p><small>$32</small></div></a>
+      <a class="Tile" href="/products/transition-social-club-tee.html"><img src="/images/streetwear/transition-social-club-tee/fw-01.jpg?v=20261130om" alt="Transition Social Club Tee on model" width="800" height="1000" loading="lazy" decoding="async" /><div><p>Transition Social Club Tee</p><small>$32</small></div></a>
+    </div>
+    <a class="More" href="/">Shop the full store &rarr;</a>
+  </section>
+
+  <section class="DropAlert" id="drop-alert" aria-labelledby="dropAlertTitle">
+    <h2 id="dropAlertTitle">Get your city&#39;s drop alert</h2>
+    <p>Not racing yet? Leave your email and we&#39;ll let you know when your city&#39;s Race Day drop is featured.</p>
+    <form class="DropAlert__form" data-region="us" data-source="ig" novalidate>
+      <label for="igAlertCity">City</label>
+      <select id="igAlertCity" name="city"></select>
+      <label for="igAlertEmail">Email</label>
+      <input id="igAlertEmail" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required />
+      <button type="submit">Notify me</button>
+      <p class="DropAlert__msg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer class="Foot">
+    <a href="/">Full US store</a> &middot; <a href="https://eu.apexhybridco.com/">EU store</a> &middot; <a href="/size-guide.html">Size guide</a> &middot; <a href="/shipping.html">Shipping</a> &middot; <a href="/returns.html">Returns</a><br />
+    Secure checkout and fulfillment by Fourthwall.
+  </footer>
+</div>
+
+<script type="application/json" id="igCities">{"us":[{"key":"nashville","city":"Nashville","title":"Nashville Race Day Windbreaker","price":68,"img":"/images/streetwear/nashville-race-day-stitched/05-780.webp","page":"/products/nashville-race-day-stitched.html","region":"us"},{"key":"anaheim","city":"Anaheim","title":"Anaheim Race Day Windbreaker","price":68,"img":"/images/streetwear/anaheim-race-day-stitched/05-780.webp","page":"/products/anaheim-race-day-stitched.html","region":"us"},{"key":"denver","city":"Denver","title":"Denver Race Day Windbreaker","price":68,"img":"/images/streetwear/denver-race-day-stitched/05-780.webp","page":"/products/denver-race-day-stitched.html","region":"us"},{"key":"vancouver","city":"Vancouver","title":"Vancouver Race Day Windbreaker","price":68,"img":"/images/streetwear/vancouver-race-day-stitched/05-780.webp","page":"/products/vancouver-race-day-stitched.html","region":"us"},{"key":"dallas","city":"Dallas","title":"Dallas Race Day Windbreaker","price":68,"img":"/images/streetwear/dallas-race-day-stitched/05-780.webp","page":"/products/dallas-race-day-stitched.html","region":"us"},{"key":"phoenix","city":"Phoenix","title":"Phoenix Race Day Windbreaker","price":68,"img":"/images/streetwear/phoenix-race-day-stitched/05-780.webp","page":"/products/phoenix-race-day-stitched.html","region":"us"},{"key":"houston","city":"Houston","title":"Houston Race Day Windbreaker","price":68,"img":"/images/streetwear/houston-race-day-stitched/05-780.webp","page":"/products/houston-race-day-stitched.html","region":"us"},{"key":"las-vegas","city":"Las Vegas","title":"Las Vegas Race Day Windbreaker","price":68,"img":"/images/streetwear/las-vegas-race-day-stitched/05-780.webp","page":"/products/las-vegas-race-day-stitched.html","region":"us"},{"key":"miami-beach","city":"Miami Beach","title":"Miami Beach Race Day Windbreaker","price":68,"img":"/images/streetwear/miami-beach-race-day-stitched/05-780.webp","page":"/products/miami-beach-race-day-stitched.html","region":"us"},{"key":"atlanta","city":"Atlanta","title":"Atlanta Race Day Windbreaker","price":68,"img":"/images/streetwear/atlanta-race-day-stitched/05-780.webp","page":"/products/atlanta-race-day-stitched.html","region":"us"},{"key":"chicago","city":"Chicago","title":"Chicago Race Day Windbreaker","price":68,"img":"/images/streetwear/chicago-race-day-stitched/05-780.webp","page":"/products/chicago-race-day-stitched.html","region":"us"},{"key":"guadalajara","city":"Guadalajara","title":"Guadalajara Race Day Windbreaker","price":68,"img":"/images/streetwear/guadalajara-race-day-stitched/05-780.webp","page":"/products/guadalajara-race-day-stitched.html","region":"us"},{"key":"minneapolis","city":"Minneapolis","title":"Minneapolis Race Day Windbreaker","price":68,"img":"/images/streetwear/minneapolis-race-day-stitched/05-780.webp","page":"/products/minneapolis-race-day-stitched.html","region":"us"},{"key":"portland","city":"Portland","title":"Portland Race Day Windbreaker","price":68,"img":"/images/streetwear/portland-race-day-stitched/05-780.webp","page":"/products/portland-race-day-stitched.html","region":"us"},{"key":"monterrey","city":"Monterrey","title":"Monterrey Race Day Windbreaker","price":68,"img":"/images/streetwear/monterrey-race-day-stitched/05-780.webp","page":"/products/monterrey-race-day-stitched.html","region":"us"},{"key":"san-diego","city":"San Diego","title":"San Diego Race Day Windbreaker","price":68,"img":"/images/streetwear/san-diego-race-day-stitched/05-780.webp","page":"/products/san-diego-race-day-stitched.html","region":"us"},{"key":"london","city":"London","title":"London Race Day Windbreaker","price":68,"img":"/images/streetwear/london-race-day-stitched/05-780.webp","page":"/products/london-race-day-stitched.html","region":"us"},{"key":"paris","city":"Paris","title":"Paris Race Day Windbreaker","price":68,"img":"/images/streetwear/paris-race-day-stitched/05-780.webp","page":"/products/paris-race-day-stitched.html","region":"us"},{"key":"hong-kong","city":"Hong Kong","title":"Hong Kong Race Day Windbreaker","price":68,"img":"/images/streetwear/hong-kong-race-day-stitched/05-780.webp","page":"/products/hong-kong-race-day-stitched.html","region":"us"},{"key":"cancun","city":"Cancún","title":"Cancún Race Day Windbreaker","price":68,"img":"/images/streetwear/cancun-race-day-stitched/05-780.webp","page":"/products/cancun-race-day-stitched.html","region":"us"},{"key":"frankfurt","city":"Frankfurt","title":"Frankfurt Race Day Windbreaker","price":68,"img":"/images/streetwear/frankfurt-race-day-stitched/05-780.webp","page":"/products/frankfurt-race-day-stitched.html","region":"us"},{"key":"stockholm","city":"Stockholm","title":"Stockholm Race Day Windbreaker","price":68,"img":"/images/streetwear/stockholm-race-day-stitched/05-780.webp","page":"/products/stockholm-race-day-stitched.html","region":"us"}],"eu":[{"key":"paris-eiffel","city":"Paris Eiffel","title":"Paris Eiffel Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-paris-eiffel.webp","page":"https://eu.apexhybridco.com/?race=paris-eiffel","region":"eu","hoodie":false},{"key":"gent","city":"Gent","title":"Gent Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-gent.webp","page":"https://eu.apexhybridco.com/?race=gent","region":"eu","hoodie":true},{"key":"manchester","city":"Manchester","title":"Manchester Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-manchester.webp","page":"https://eu.apexhybridco.com/?race=manchester","region":"eu","hoodie":true},{"key":"amsterdam","city":"Amsterdam","title":"Amsterdam Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-amsterdam.webp","page":"https://eu.apexhybridco.com/?race=amsterdam","region":"eu","hoodie":true},{"key":"verona","city":"Verona","title":"Verona Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-verona.webp","page":"https://eu.apexhybridco.com/?race=verona","region":"eu","hoodie":true},{"key":"toulouse","city":"Toulouse","title":"Toulouse Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-toulouse.webp","page":"https://eu.apexhybridco.com/?race=toulouse","region":"eu","hoodie":true},{"key":"vienna","city":"Vienna","title":"Vienna Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-vienna.webp","page":"https://eu.apexhybridco.com/?race=vienna","region":"eu","hoodie":true},{"key":"mechelen","city":"Mechelen","title":"Mechelen Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-mechelen.webp","page":"https://eu.apexhybridco.com/?race=mechelen","region":"eu","hoodie":true},{"key":"glasgow","city":"Glasgow","title":"Glasgow Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-glasgow.webp","page":"https://eu.apexhybridco.com/?race=glasgow","region":"eu","hoodie":true},{"key":"madrid","city":"Madrid","title":"Madrid Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-madrid.webp","page":"https://eu.apexhybridco.com/?race=madrid","region":"eu","hoodie":true},{"key":"copenhagen","city":"Copenhagen","title":"Copenhagen Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-copenhagen.webp","page":"https://eu.apexhybridco.com/?race=copenhagen","region":"eu","hoodie":true},{"key":"rotterdam","city":"Rotterdam","title":"Rotterdam Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-rotterdam.webp","page":"https://eu.apexhybridco.com/?race=rotterdam","region":"eu","hoodie":true},{"key":"warsaw","city":"Warsaw","title":"Warsaw Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-warsaw.webp","page":"https://eu.apexhybridco.com/?race=warsaw","region":"eu","hoodie":true},{"key":"paris-grand-palais","city":"Paris Grand Palais","title":"Paris Grand Palais Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-paris-grand-palais.webp","page":"https://eu.apexhybridco.com/?race=paris-grand-palais","region":"eu","hoodie":true},{"key":"cologne","city":"Cologne","title":"Cologne Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-cologne.webp","page":"https://eu.apexhybridco.com/?race=cologne","region":"eu","hoodie":true},{"key":"malaga","city":"Málaga","title":"Málaga Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-malaga.webp","page":"https://eu.apexhybridco.com/?race=malaga","region":"eu","hoodie":true},{"key":"london-olympia","city":"London Olympia","title":"London Olympia Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-london-olympia.webp","page":"https://eu.apexhybridco.com/?race=london-olympia","region":"eu","hoodie":true},{"key":"lyon","city":"Lyon","title":"Lyon Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-lyon.webp","page":"https://eu.apexhybridco.com/?race=lyon","region":"eu","hoodie":true},{"key":"cardiff","city":"Cardiff","title":"Cardiff Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-cardiff.webp","page":"https://eu.apexhybridco.com/?race=cardiff","region":"eu","hoodie":true},{"key":"rimini","city":"Rimini","title":"Rimini Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-rimini.webp","page":"https://eu.apexhybridco.com/?race=rimini","region":"eu","hoodie":true},{"key":"stockholm","city":"Stockholm","title":"Stockholm Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-stockholm.webp","page":"https://eu.apexhybridco.com/?race=stockholm","region":"eu","hoodie":false},{"key":"frankfurt","city":"Frankfurt","title":"Frankfurt Race Day Windbreaker","img":"https://eu.apexhybridco.com/images/wb-frankfurt.webp","page":"https://eu.apexhybridco.com/?race=frankfurt","region":"eu","hoodie":false}]}</script>
+<script>
+(function(){
+  var D = JSON.parse(document.getElementById('igCities').textContent);
+  var FEATURED = { us: ['cancun','phoenix','portland','hong-kong','las-vegas','miami-beach'], eu: ['manchester','amsterdam','verona','gent','toulouse','madrid'] };
+  var EU_KEYS = {}; D.eu.forEach(function(c){ EU_KEYS[c.key] = c; });
+  var ALIAS = { 'hongkong':'hong-kong', 'hk':'hong-kong', 'cancún':'cancun', 'malaga':'malaga', 'vegas':'las-vegas', 'lasvegas':'las-vegas', 'miami':'miami-beach', 'london-olympia':'london-olympia', 'paris-eiffel':'paris-eiffel', 'ny':'new-york', 'nyc':'new-york' };
+  var sel = document.getElementById('citySelect'), chips = document.getElementById('cityChips');
+  var alertSel = document.getElementById('igAlertCity');
+  var region = 'us', current = null;
+
+  function norm(s){ s = String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); return ALIAS[s] || s; }
+  function list(){ return region === 'eu' ? D.eu : D.us; }
+  function find(key){ var L = list(); for (var i=0;i<L.length;i++) if (L[i].key === key) return L[i]; return null; }
+
+  function fillSelects(){
+    sel.innerHTML = ''; alertSel.innerHTML = '';
+    var any = document.createElement('option'); any.value = 'any'; any.textContent = 'Any city'; alertSel.appendChild(any);
+    list().forEach(function(c){
+      var o = document.createElement('option'); o.value = c.key; o.textContent = c.city; sel.appendChild(o);
+      var o2 = document.createElement('option'); o2.value = c.key; o2.textContent = c.city; alertSel.appendChild(o2);
+    });
+    chips.innerHTML = '';
+    FEATURED[region].forEach(function(k){
+      var c = find(k); if (!c) return;
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = c.city; b.setAttribute('data-key', k); b.setAttribute('aria-pressed','false');
+      b.addEventListener('click', function(){ show(k, true); });
+      chips.appendChild(b);
+    });
+  }
+
+  function show(key, push){
+    var c = find(key) || list()[0];
+    current = c.key;
+    sel.value = c.key;
+    document.getElementById('cityImg').src = c.img;
+    document.getElementById('cityImg').alt = c.title + ' on model';
+    document.getElementById('cityTitle').textContent = c.title;
+    var meta = document.getElementById('cityMeta'), cta = document.getElementById('cityCta'), note = document.getElementById('euNote');
+    if (region === 'eu') {
+      meta.textContent = (c.hoodie ? 'Windbreaker and hoodie on the EU store' : 'EU store') + ' \u00b7 charged in your local currency at checkout';
+      cta.href = c.page + '&utm_source=instagram&utm_medium=bio&utm_campaign=ig-landing';
+      cta.textContent = 'Shop ' + c.city + ' on the EU store';
+      note.hidden = true;
+    } else {
+      meta.textContent = 'From $' + c.price + ' \u00b7 Made to order \u00b7 Free US shipping';
+      cta.href = c.page + '?utm_source=instagram&utm_medium=bio&utm_campaign=ig-landing';
+      cta.textContent = 'Shop ' + c.city;
+      var euMatch = EU_KEYS[c.key] || (c.key === 'paris' && EU_KEYS['paris-eiffel']) || (c.key === 'london' && EU_KEYS['london-olympia']);
+      note.hidden = false;
+      document.getElementById('euLink').href = 'https://eu.apexhybridco.com/' + (euMatch ? '?race=' + euMatch.key : '') ;
+    }
+    Array.prototype.forEach.call(chips.children, function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-key') === c.key ? 'true' : 'false'); });
+    if (alertSel.querySelector('option[value="' + c.key + '"]')) alertSel.value = c.key;
+    if (push) { try { var u = new URL(location.href); u.searchParams.set('city', c.key); u.searchParams.delete('race'); history.replaceState(null, '', u.pathname + u.search); } catch(_){} }
+  }
+
+  function setRegion(r, key){
+    region = r;
+    Array.prototype.forEach.call(document.querySelectorAll('.Region button'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-region') === r ? 'true' : 'false'); });
+    document.querySelector('.DropAlert__form').setAttribute('data-region', r);
+    document.getElementById('notes').innerHTML = r === 'eu' ? '<li>Made to order</li><li>Charged in your local currency at checkout</li><li>Secure checkout by Fourthwall</li>' : '<li>Made to order</li><li>Free US shipping</li><li>Secure checkout by Fourthwall</li>';
+    fillSelects();
+    show(key || FEATURED[r][0], false);
+  }
+
+  sel.addEventListener('change', function(){ show(sel.value, true); });
+  Array.prototype.forEach.call(document.querySelectorAll('.Region button'), function(b){
+    b.addEventListener('click', function(){ setRegion(b.getAttribute('data-region')); });
+  });
+
+  var q = new URLSearchParams(location.search);
+  var want = norm(q.get('city') || q.get('race') || '');
+  var drop = norm(q.get('drop') || '');
+  var startRegion = 'us', startKey = '';
+  var inUS = D.us.some(function(c){ return c.key === want; });
+  var inEU = D.eu.some(function(c){ return c.key === want; });
+  if (want === 'paris' && q.get('race')) { want = 'paris-eiffel'; inEU = true; inUS = false; }
+  if (want && inEU && (!inUS || q.get('race') || (q.get('region')||'').toLowerCase() === 'eu')) { startRegion = 'eu'; startKey = want; }
+  else if (want && inUS) { startKey = want; }
+  else if (want === 'europe' || want === 'eu' || (q.get('region')||'').toLowerCase() === 'eu') { startRegion = 'eu'; }
+  setRegion(startRegion, startKey);
+
+  if (drop === 'hyrx' || drop === 'kit' || drop === 'apex' || drop === 'gear' || drop === 'minimalist') {
+    var p = document.getElementById('picks');
+    if (drop === 'hyrx') document.getElementById('picksTitle').textContent = 'HYRX picks';
+    setTimeout(function(){ p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 150);
+  }
+})();
+</script>
+<script src="/utm.js" defer></script>
+<script src="/drop-alert.js" defer></script>
+<script data-goatcounter="https://apexhybridco.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/native-cart.js?v=20261220cart" defer></script>
+</body>
+</html>
