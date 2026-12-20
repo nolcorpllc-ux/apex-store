@@ -162,7 +162,9 @@
     if (colCache[key]) return Promise.resolve(colCache[key]);
     return api("/collections/" + encodeURIComponent(slug) + "/products", { query: "size=" + size })
       .then(function (d) {
-        var list = (d && d.results) || [];
+        // City Race Day Hoodies live only in the single consolidated hoodie card with the city selector,
+        // never as separate product cards in auto-synced grids or in-bag cross-sells.
+        var list = ((d && d.results) || []).filter(function (p) { return !(p && /-race-day-hoodie(-eu)?$/.test(String(p.slug || ""))); });
         colCache[key] = list;
         return list;
       });
@@ -288,7 +290,7 @@
   }
 
   function loadUpsells() {
-    loadCollection("all", 12).then(function (list) {
+    loadCollection("all", 100).then(function (list) {
       upsellList = list;
       if (root && root.classList.contains("is-open") && mode === "cart") render();
     }).catch(function () {});
@@ -456,7 +458,7 @@
     els.forEach(function (el) {
       var slug = el.getAttribute("data-fw-collection") || "all";
       var limit = Number(el.getAttribute("data-fw-limit")) || 8;
-      loadCollection(slug, limit).then(function (list) {
+      loadCollection(slug, 100).then(function (list) {
         var avail = list.filter(function (p) { return !p.state || p.state.type === "AVAILABLE"; }).slice(0, limit);
         if (!avail.length) return;
         el.innerHTML = '<div class="ApexFwGrid">' + avail.map(function (p) {
