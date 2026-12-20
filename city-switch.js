@@ -16,7 +16,18 @@
       var file = String(items[i].perCityPage || "").split("?")[0];
       if (file && path.indexOf("/" + file.replace(/^(\.\.\/)+/, "")) !== -1) return i;
     }
-    return 0;
+    // Auto-rotate to the next upcoming race whose end date is today or later.
+    var now = new Date();
+    var today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+    var bestIdx = -1, bestEnd = "";
+    for (i = 0; i < items.length; i++) {
+      var end = items[i].raceEnd;
+      if (end && end >= today && (!bestEnd || end < bestEnd)) {
+        bestEnd = end;
+        bestIdx = i;
+      }
+    }
+    return bestIdx >= 0 ? bestIdx : 0;
   }
   function remember(item, key){
     if (key !== "race-city") return;
@@ -97,10 +108,40 @@
       if (idx === start) select(item, b);
     });
   }
-  fetch(root + "race-day-switcher.json?v=20261220chi").then(function(r){ return r.json(); }).then(function(data){
+  function mountCalendarStrip(items){
+    var strip = document.getElementById("raceCalendarStrip");
+    if (!strip || !items || !items.length) return;
+    var now = new Date();
+    var today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+    var upcoming = items.filter(function(it){ return it.raceEnd && it.raceEnd >= today; });
+    upcoming.sort(function(a, b){ return String(a.raceStart || a.raceEnd).localeCompare(String(b.raceStart || b.raceEnd)); });
+    var top = upcoming.slice(0, 6);
+    if (!top.length) return;
+    var html = '<div class="CalStrip__head"><span class="CalStrip__label">Upcoming 2027 North America Races</span><a class="CalStrip__all" href="calendar.html">Full 2027 Calendar &rarr;</a></div><div class="CalStrip__rail">';
+    top.forEach(function(it, idx){
+      var slug = String(it.city || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, "-");
+      html += '<button type="button" class="CalStrip__pill' + (idx === 0 ? ' is-next' : '') + '" data-cal-city="' + slug + '"><strong>' + it.city + '</strong><span>' + (it.raceDates || "") + '</span></button>';
+    });
+    html += '</div>';
+    strip.innerHTML = html;
+    strip.querySelectorAll("[data-cal-city]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var target = btn.getAttribute("data-cal-city");
+        var chips = document.querySelectorAll("#race-day-switch [data-role=chips] button");
+        for (var j = 0; j < chips.length; j++) {
+          var c = chips[j].textContent.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, "-");
+          if (c === target) { chips[j].click(); break; }
+        }
+        var sec = document.getElementById("race-day-switch");
+        if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+  fetch(root + "race-day-switcher.json?v=20261220cal").then(function(r){ return r.json(); }).then(function(data){
     document.querySelectorAll(".CitySwitch").forEach(function(box){
       var key = box.getAttribute("data-switch");
       mount(box, data[key] || [], key);
     });
+    mountCalendarStrip(data.windbreakers || []);
   }).catch(function(){});
 })();

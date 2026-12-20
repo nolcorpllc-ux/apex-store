@@ -346,6 +346,7 @@
         <details class="NavMore">
           <summary>More</summary>
           <div>
+            <a href="calendar.html">2027 Race Calendar</a>
             <a href="collections/accessories.html">Accessories</a>
             <a href="team_orders.html">Doubles &amp; Teams</a>
             <a href="gyms/index.html">Gym Finder</a>
@@ -411,10 +412,23 @@
         .Pin__cta{flex-wrap:nowrap}
       }
       @media (max-width:860px){#race-day-switch .Pin__grid > div:last-child{order:0 !important}}
+      .CalStrip{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.10)}
+      .CalStrip__head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
+      .CalStrip__all{color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+      .CalStrip__all:hover{text-decoration:underline}
+      .CalStrip__rail{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+      .CalStrip__rail::-webkit-scrollbar{display:none}
+      .CalStrip__pill{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:#fff;cursor:pointer;text-align:left;font:inherit;transition:border-color .15s,background .15s}
+      .CalStrip__pill strong{font-size:13px;font-weight:700;line-height:1.2}
+      .CalStrip__pill span{font-size:11px;color:#94a3b8;line-height:1.2}
+      .CalStrip__pill.is-next{border-color:#0066ff;background:rgba(0,102,255,.14)}
+      .CalStrip__pill:hover{border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.09)}
+
     </style>
 <section class="Pin" id="race-day-switch" aria-label="Race Day Windbreaker and Race Day Jacket">
 <div class="Wrap">
 <div class="CitySwitch" data-switch="windbreakers"></div>
+<div class="CalStrip" id="raceCalendarStrip" aria-label="Upcoming 2027 North America Races"></div>
 </div>
 </section>
 <section class="Hero">
@@ -851,7 +865,7 @@
       <div>
         <h4>Race Lab</h4>
         <a href="#journal" data-lab="calculator">8-station split calculator</a>
-        <a href="#journal" data-lab="calendar">2026/2027 city calendar</a>
+        <a href="calendar.html">2027 North America race calendar</a>
         <a href="team_orders.html">Doubles 2-packs &amp; coach program</a>
         <a href="#journal" data-lab="articles">All technical guides</a>
         <a href="returns.html">Returns &amp; exchanges</a>
@@ -973,7 +987,7 @@
   </div>
 
   <div class="Toast" id="toast" role="status"></div>
-  <script src="city-switch.js?v=20261220chi"></script>
+  <script src="city-switch.js?v=20261220cal"></script>
   <script src="app.js?v=20261220bag"></script>
   <script src="perks-bar.js?v=20261117fold"></script>
 <script src="/utm.js"></script>

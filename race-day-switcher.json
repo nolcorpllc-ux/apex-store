@@ -8,7 +8,11 @@
       "price": 68,
       "photo": "images/streetwear/chicago-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/chicago-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/chicago-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/chicago-race-day-windbreaker",
+      "raceStart": "2027-02-11",
+      "raceEnd": "2027-02-15",
+      "raceDates": "Feb 11–15, 2027",
+      "country": "USA"
     },
     {
       "city": "Cancún",
@@ -18,7 +22,11 @@
       "price": 68,
       "photo": "images/streetwear/cancun-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/cancun-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/cancun-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/cancun-race-day-windbreaker",
+      "raceStart": "2027-02-17",
+      "raceEnd": "2027-02-21",
+      "raceDates": "Feb 17–21, 2027",
+      "country": "Mexico"
     },
     {
       "city": "Phoenix",
@@ -28,7 +36,11 @@
       "price": 68,
       "photo": "images/streetwear/phoenix-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/phoenix-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/phoenix-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/phoenix-race-day-windbreaker",
+      "raceStart": "2027-02-25",
+      "raceEnd": "2027-02-28",
+      "raceDates": "Feb 25–28, 2027",
+      "country": "USA"
     },
     {
       "city": "Las Vegas",
@@ -38,7 +50,11 @@
       "price": 68,
       "photo": "images/streetwear/las-vegas-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/las-vegas-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/las-vegas-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/las-vegas-race-day-windbreaker",
+      "raceStart": "2027-03-12",
+      "raceEnd": "2027-03-14",
+      "raceDates": "Mar 12–14, 2027",
+      "country": "USA"
     },
     {
       "city": "Guadalajara",
@@ -48,7 +64,11 @@
       "price": 68,
       "photo": "images/streetwear/guadalajara-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/guadalajara-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/guadalajara-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/guadalajara-race-day-windbreaker",
+      "raceStart": "2027-03-19",
+      "raceEnd": "2027-03-21",
+      "raceDates": "Mar 19–21, 2027",
+      "country": "Mexico"
     },
     {
       "city": "Miami Beach",
@@ -58,7 +78,11 @@
       "price": 68,
       "photo": "images/streetwear/miami-beach-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/miami-beach-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/miami-beach-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/miami-beach-race-day-windbreaker",
+      "raceStart": "2027-03-26",
+      "raceEnd": "2027-03-28",
+      "raceDates": "Mar 26–28, 2027",
+      "country": "USA"
     },
     {
       "city": "Houston",
@@ -68,7 +92,11 @@
       "price": 68,
       "photo": "images/streetwear/houston-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/houston-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/houston-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/houston-race-day-windbreaker",
+      "raceStart": "2027-04-01",
+      "raceEnd": "2027-04-04",
+      "raceDates": "Apr 1–4, 2027",
+      "country": "USA"
     },
     {
       "city": "Monterrey",
@@ -78,7 +106,11 @@
       "price": 68,
       "photo": "images/streetwear/monterrey-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/monterrey-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/monterrey-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/monterrey-race-day-windbreaker",
+      "raceStart": "2027-04-16",
+      "raceEnd": "2027-04-18",
+      "raceDates": "Apr 16–18, 2027",
+      "country": "Mexico"
     },
     {
       "city": "Atlanta",
@@ -88,7 +120,11 @@
       "price": 68,
       "photo": "images/streetwear/atlanta-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/atlanta-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/atlanta-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/atlanta-race-day-windbreaker",
+      "raceStart": "2027-04-23",
+      "raceEnd": "2027-04-25",
+      "raceDates": "Apr 23–25, 2027",
+      "country": "USA"
     },
     {
       "city": "San Diego",
@@ -98,7 +134,11 @@
       "price": 68,
       "photo": "images/streetwear/san-diego-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/san-diego-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/san-diego-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/san-diego-race-day-windbreaker",
+      "raceStart": "2027-05-13",
+      "raceEnd": "2027-05-16",
+      "raceDates": "May 13–16, 2027",
+      "country": "USA"
     },
     {
       "city": "Portland",
@@ -108,7 +148,11 @@
       "price": 68,
       "photo": "images/streetwear/portland-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/portland-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/portland-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/portland-race-day-windbreaker",
+      "raceStart": "2027-05-21",
+      "raceEnd": "2027-05-23",
+      "raceDates": "May 21–23, 2027",
+      "country": "USA"
     },
     {
       "city": "Minneapolis",
@@ -118,7 +162,11 @@
       "price": 68,
       "photo": "images/streetwear/minneapolis-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/minneapolis-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/minneapolis-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/minneapolis-race-day-windbreaker",
+      "raceStart": "2027-05-07",
+      "raceEnd": "2027-05-09",
+      "raceDates": "May 7–9, 2027",
+      "country": "USA"
     },
     {
       "city": "Hong Kong",
@@ -230,7 +278,11 @@
       "price": 68,
       "photo": "images/streetwear/chicago-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/chicago-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/chicago-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/chicago-race-day-windbreaker",
+      "raceStart": "2027-02-11",
+      "raceEnd": "2027-02-15",
+      "raceDates": "Feb 11–15, 2027",
+      "country": "USA"
     },
     {
       "city": "Cancún",
@@ -240,7 +292,11 @@
       "price": 68,
       "photo": "images/streetwear/cancun-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/cancun-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/cancun-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/cancun-race-day-windbreaker",
+      "raceStart": "2027-02-17",
+      "raceEnd": "2027-02-21",
+      "raceDates": "Feb 17–21, 2027",
+      "country": "Mexico"
     },
     {
       "city": "Phoenix",
@@ -250,7 +306,11 @@
       "price": 68,
       "photo": "images/streetwear/phoenix-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/phoenix-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/phoenix-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/phoenix-race-day-windbreaker",
+      "raceStart": "2027-02-25",
+      "raceEnd": "2027-02-28",
+      "raceDates": "Feb 25–28, 2027",
+      "country": "USA"
     },
     {
       "city": "Las Vegas",
@@ -260,7 +320,11 @@
       "price": 68,
       "photo": "images/streetwear/las-vegas-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/las-vegas-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/las-vegas-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/las-vegas-race-day-windbreaker",
+      "raceStart": "2027-03-12",
+      "raceEnd": "2027-03-14",
+      "raceDates": "Mar 12–14, 2027",
+      "country": "USA"
     },
     {
       "city": "Guadalajara",
@@ -270,7 +334,11 @@
       "price": 68,
       "photo": "images/streetwear/guadalajara-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/guadalajara-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/guadalajara-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/guadalajara-race-day-windbreaker",
+      "raceStart": "2027-03-19",
+      "raceEnd": "2027-03-21",
+      "raceDates": "Mar 19–21, 2027",
+      "country": "Mexico"
     },
     {
       "city": "Miami Beach",
@@ -280,7 +348,11 @@
       "price": 68,
       "photo": "images/streetwear/miami-beach-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/miami-beach-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/miami-beach-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/miami-beach-race-day-windbreaker",
+      "raceStart": "2027-03-26",
+      "raceEnd": "2027-03-28",
+      "raceDates": "Mar 26–28, 2027",
+      "country": "USA"
     },
     {
       "city": "Houston",
@@ -290,7 +362,11 @@
       "price": 68,
       "photo": "images/streetwear/houston-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/houston-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/houston-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/houston-race-day-windbreaker",
+      "raceStart": "2027-04-01",
+      "raceEnd": "2027-04-04",
+      "raceDates": "Apr 1–4, 2027",
+      "country": "USA"
     },
     {
       "city": "Monterrey",
@@ -300,7 +376,11 @@
       "price": 68,
       "photo": "images/streetwear/monterrey-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/monterrey-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/monterrey-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/monterrey-race-day-windbreaker",
+      "raceStart": "2027-04-16",
+      "raceEnd": "2027-04-18",
+      "raceDates": "Apr 16–18, 2027",
+      "country": "Mexico"
     },
     {
       "city": "Atlanta",
@@ -310,7 +390,11 @@
       "price": 68,
       "photo": "images/streetwear/atlanta-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/atlanta-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/atlanta-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/atlanta-race-day-windbreaker",
+      "raceStart": "2027-04-23",
+      "raceEnd": "2027-04-25",
+      "raceDates": "Apr 23–25, 2027",
+      "country": "USA"
     },
     {
       "city": "San Diego",
@@ -320,7 +404,11 @@
       "price": 68,
       "photo": "images/streetwear/san-diego-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/san-diego-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/san-diego-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/san-diego-race-day-windbreaker",
+      "raceStart": "2027-05-13",
+      "raceEnd": "2027-05-16",
+      "raceDates": "May 13–16, 2027",
+      "country": "USA"
     },
     {
       "city": "Portland",
@@ -330,7 +418,11 @@
       "price": 68,
       "photo": "images/streetwear/portland-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/portland-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/portland-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/portland-race-day-windbreaker",
+      "raceStart": "2027-05-21",
+      "raceEnd": "2027-05-23",
+      "raceDates": "May 21–23, 2027",
+      "country": "USA"
     },
     {
       "city": "Minneapolis",
@@ -340,7 +432,11 @@
       "price": 68,
       "photo": "images/streetwear/minneapolis-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/minneapolis-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/minneapolis-race-day-windbreaker"
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/minneapolis-race-day-windbreaker",
+      "raceStart": "2027-05-07",
+      "raceEnd": "2027-05-09",
+      "raceDates": "May 7–9, 2027",
+      "country": "USA"
     },
     {
       "city": "Hong Kong",
