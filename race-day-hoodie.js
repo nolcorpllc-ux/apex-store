@@ -42,8 +42,10 @@
     dates.textContent = it.dates + " \u00b7 " + it.country;
     add.setAttribute("data-fw-quick", it.slug);
     add.setAttribute("aria-label", "Add " + it.name + " to bag");
-    buy.setAttribute("href", utm(it.buy));
-    buy.setAttribute("aria-label", "Buy " + it.name + " on Fourthwall");
+    if (buy) {
+      buy.setAttribute("href", utm(it.buy));
+      buy.setAttribute("aria-label", "Buy " + it.name);
+    }
     card.setAttribute("data-city", it.key);
   }
   ITEMS.forEach(function (it) {
