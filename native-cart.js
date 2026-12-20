@@ -155,18 +155,34 @@
     if (cache[key]) return Promise.resolve(cache[key]);
     return api("/products/" + encodeURIComponent(slug)).then(function (p) { cache[key] = p; return p; });
   }
+  function keepInFeed(p) {
+    if (!p || !p.slug) return false;
+    var s = String(p.slug);
+    // City Race Day Hoodies live only in the single consolidated hoodie card with the city selector.
+    if (/-race-day-hoodie(-eu)?$/.test(s)) return false;
+    // On the US/NA site, keep EU-only items and EU city windbreakers out of Live Drops and in-bag upsells.
+    if (REGION !== "eu" && (/-eu$/.test(s) || /-race-day-windbreaker$/.test(s))) return false;
+    return true;
+  }
   function loadCollection(slug, size) {
     slug = slug || "all";
     size = Number(size) || 12;
     var key = CURRENCY + ":" + slug + ":" + size;
     if (colCache[key]) return Promise.resolve(colCache[key]);
-    return api("/collections/" + encodeURIComponent(slug) + "/products", { query: "size=" + size })
+    var reqSize = Math.max(size, 100);
+    return api("/collections/" + encodeURIComponent(slug) + "/products", { query: "size=" + reqSize + "&page=0" })
       .then(function (d) {
-        // City Race Day Hoodies live only in the single consolidated hoodie card with the city selector,
-        // never as separate product cards in auto-synced grids or in-bag cross-sells.
-        var list = ((d && d.results) || []).filter(function (p) { return !(p && /-race-day-hoodie(-eu)?$/.test(String(p.slug || ""))); });
-        colCache[key] = list;
-        return list;
+        var list = ((d && d.results) || []).filter(keepInFeed);
+        if (list.length >= size || !(d && d.paging && d.paging.hasNextPage)) {
+          colCache[key] = list;
+          return list;
+        }
+        return api("/collections/" + encodeURIComponent(slug) + "/products", { query: "size=" + reqSize + "&page=1" })
+          .then(function (d2) {
+            var merged = list.concat(((d2 && d2.results) || []).filter(keepInFeed));
+            colCache[key] = merged;
+            return merged;
+          });
       });
   }
   function vSize(v) { return v && v.attributes && v.attributes.size && v.attributes.size.name ? String(v.attributes.size.name) : ""; }
