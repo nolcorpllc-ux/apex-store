@@ -37,7 +37,8 @@
     front.setAttribute("alt", it.name + " in Black on model");
     if (back.getAttribute("src") !== it.back) back.setAttribute("src", it.back);
     back.setAttribute("alt", it.name + " in Black on model, back view");
-    photo.setAttribute("href", utm(it.buy));
+    photo.setAttribute("href", utm(it.buy.replace("https://apex-hybrid-co-shop.fourthwall.com/", "https://checkout.apexhybridco.com/")));
+    photo.setAttribute("data-fw-quick", it.slug);
     title.textContent = it.name;
     dates.textContent = it.dates + " \u00b7 " + it.country;
     add.setAttribute("data-fw-quick", it.slug);
