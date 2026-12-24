@@ -219,36 +219,6 @@
       "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/stockholm-race-day-windbreaker"
     },
     {
-      "city": "Nashville",
-      "slug": "nashville-race-day-stitched",
-      "title": "Nashville Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/nashville-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/nashville-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/nashville-race-day-stitched"
-    },
-    {
-      "city": "Anaheim",
-      "slug": "anaheim-race-day-stitched",
-      "title": "Anaheim Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/anaheim-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/anaheim-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/anaheim-race-day-stitched"
-    },
-    {
-      "city": "Denver",
-      "slug": "denver-race-day-stitched",
-      "title": "Denver Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/denver-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/denver-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/denver-race-day-stitched"
-    },
-    {
       "city": "Vancouver",
       "slug": "vancouver-race-day-stitched",
       "title": "Vancouver Race Day Windbreaker",
@@ -257,16 +227,6 @@
       "photo": "images/streetwear/vancouver-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/vancouver-race-day-stitched.html",
       "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/vancouver-race-day-stitched"
-    },
-    {
-      "city": "Dallas",
-      "slug": "dallas-race-day-stitched",
-      "title": "Dallas Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/dallas-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/dallas-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/dallas-race-day-stitched"
     }
   ],
   "windbreakers-plus": [
@@ -489,36 +449,6 @@
       "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/stockholm-race-day-windbreaker"
     },
     {
-      "city": "Nashville",
-      "slug": "nashville-race-day-stitched",
-      "title": "Nashville Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/nashville-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/nashville-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/nashville-race-day-stitched"
-    },
-    {
-      "city": "Anaheim",
-      "slug": "anaheim-race-day-stitched",
-      "title": "Anaheim Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/anaheim-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/anaheim-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/anaheim-race-day-stitched"
-    },
-    {
-      "city": "Denver",
-      "slug": "denver-race-day-stitched",
-      "title": "Denver Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/denver-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/denver-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/denver-race-day-stitched"
-    },
-    {
       "city": "Vancouver",
       "slug": "vancouver-race-day-stitched",
       "title": "Vancouver Race Day Windbreaker",
@@ -527,16 +457,6 @@
       "photo": "images/streetwear/vancouver-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/vancouver-race-day-stitched.html",
       "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/vancouver-race-day-stitched"
-    },
-    {
-      "city": "Dallas",
-      "slug": "dallas-race-day-stitched",
-      "title": "Dallas Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/dallas-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/dallas-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/dallas-race-day-stitched"
     },
     {
       "city": "Lyon",
