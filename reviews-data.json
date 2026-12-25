@@ -1,0 +1,14 @@
+{
+  "brand": "Apex Hybrid Co.",
+  "url": "https://www.apexhybridco.com",
+  "policy": "Verified buyer reviews only. Never populate fabricated ratings, counts, or testimonials. AggregateRating and Review JSON-LD are emitted dynamically by reviews-schema.js only when reviews.length > 0.",
+  "updated": "2026-12-24",
+  "schemaExample": {
+    "author": "Verified Buyer Name",
+    "ratingValue": 5,
+    "datePublished": "2027-01-15",
+    "reviewBody": "Actual verified customer review text.",
+    "productSlug": "optional-product-slug"
+  },
+  "reviews": []
+}
