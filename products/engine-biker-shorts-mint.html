@@ -317,7 +317,7 @@ img#staticMainProdImg{background-color:#e6e6e6 !important;object-position:top;}
     var prodVariants = {"XS": "311f25c4-c56a-490f-810a-ed3fb3c05c2c", "S": "3604b744-fb8f-4880-818a-a6a54886888f", "M": "7f9d8f1f-3366-413a-be35-57c681f5250e", "L": "1d38b106-f77e-408d-a18d-21367a927db4", "XL": "dbe600b3-7903-4cd7-b12b-f2dd383bd669", "2XL": "d666bfd0-b5b0-4fe5-9baa-fb6c3668a16b", "3XL": "2e6aa59e-fa2f-4ea0-bae8-4eb233ce8ea8"};
     var sizePrices = {"XS": 38.0, "S": 38.0, "M": 38.0, "L": 38.0, "XL": 38.0, "2XL": 38.0, "3XL": 38.0};
     var defaultVid = "1d38b106-f77e-408d-a18d-21367a927db4";
-    var fallbackUrl = "https://apex-hybrid-co-shop.fourthwall.com/products/engine-biker-shorts-mint";
+    var fallbackUrl = "https://checkout.apexhybridco.com/products/engine-biker-shorts-mint";
     var state = {size: "L"};
     function sync(){
       var price = sizePrices[state.size];
@@ -346,7 +346,7 @@ img#staticMainProdImg{background-color:#e6e6e6 !important;object-position:top;}
       if (!vid){ clearTimeout(watchdog); go(dest); return; }
       var ctrl = new AbortController();
       var timer = setTimeout(function(){ ctrl.abort(); }, 4000);
-      fetch("https://apex-hybrid-co-shop.fourthwall.com/cart/add.js", {
+      fetch("https://checkout.apexhybridco.com/cart/add.js", {
         method:"POST", headers:{"Content-Type":"application/json"},
         body: JSON.stringify({items:[{id:vid, quantity:1}]}), signal: ctrl.signal
       }).then(function(r){ clearTimeout(timer); return r.json(); }).then(function(d){
@@ -354,7 +354,7 @@ img#staticMainProdImg{background-color:#e6e6e6 !important;object-position:top;}
         if (!cid) throw new Error("no_cart");
         var c2 = new AbortController();
         var t2 = setTimeout(function(){ c2.abort(); }, 4000);
-        return fetch("https://apex-hybrid-co-shop.fourthwall.com/api/v2/checkout/cart", {
+        return fetch("https://checkout.apexhybridco.com/api/v2/checkout/cart", {
           method:"POST", headers:{"Content-Type":"application/json"},
           body: JSON.stringify({cartId: cid, cartCurrency:"USD"}), signal: c2.signal
         }).finally(function(){ clearTimeout(t2); });

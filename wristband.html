@@ -221,7 +221,7 @@
               <span style="font-size:16.5px;font-weight:900;color:#4ade80;">$36.00</span>
               <span style="font-size:10.5px;color:#94a3b8;">10% Off: DALLAS10</span>
             </div>
-            <a href="https://apex-hybrid-co-shop.fourthwall.com/products/compromised-running-tech-shirt" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
+            <a href="https://checkout.apexhybridco.com/products/compromised-running-tech-shirt" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
           </div>
         </div>
         <div class="NoPrint" style="background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;color:#f8fafc;">
@@ -237,7 +237,7 @@
               <span style="font-size:16.5px;font-weight:900;color:#4ade80;">$30.00</span>
               <span style="font-size:10.5px;color:#94a3b8;">10% Off: DALLAS10</span>
             </div>
-            <a href="https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-burpee-broad-jumps" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
+            <a href="https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-burpee-broad-jumps" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
           </div>
         </div>
         <div class="NoPrint" style="background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;color:#f8fafc;">
@@ -253,7 +253,7 @@
               <span style="font-size:16.5px;font-weight:900;color:#4ade80;">$30.00</span>
               <span style="font-size:10.5px;color:#94a3b8;">10% Off: DALLAS10</span>
             </div>
-            <a href="https://apex-hybrid-co-shop.fourthwall.com/products/run-station-repeat-winged-crest-sleeveless-race-day-muscle-tank" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
+            <a href="https://checkout.apexhybridco.com/products/run-station-repeat-winged-crest-sleeveless-race-day-muscle-tank" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
           </div>
         </div>
         <div class="NoPrint" style="background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;color:#f8fafc;">
@@ -269,7 +269,7 @@
               <span style="font-size:16.5px;font-weight:900;color:#4ade80;">$64.00</span>
               <span style="font-size:10.5px;color:#94a3b8;">10% Off: DALLAS10</span>
             </div>
-            <a href="https://apex-hybrid-co-shop.fourthwall.com/products/apex-lightweight-race-warmup-jacket-hybrid-division" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
+            <a href="https://checkout.apexhybridco.com/products/apex-lightweight-race-warmup-jacket-hybrid-division" style="display:block;text-align:center;background:#0066ff;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:800;font-size:12px;">1-Click Buy Now →</a>
           </div>
         </div>
         <div class="NoPrint" style="background:#0f172a;border:1px solid #334155;border-radius:10px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;color:#f8fafc;">
@@ -446,7 +446,7 @@
         if (!link) return;
         var href = link.getAttribute("href") || "";
         var vid = null;
-        if (href.indexOf("apex-hybrid-co-shop.fourthwall.com/products/") !== -1) {
+        if (href.indexOf("checkout.apexhybridco.com/products/") !== -1) {
           var slug = href.split("/products/")[1].split("?")[0].split("#")[0].replace(/\/+$/, "");
           vid = fwSlugs[slug];
         } else if (href.indexOf("buy=") !== -1) {
@@ -458,14 +458,14 @@
         link.style.opacity = "0.75";
         var prevText = link.textContent;
         link.textContent = "Opening Secure Checkout…";
-        fetch("https://apex-hybrid-co-shop.fourthwall.com/cart/add.js", {
+        fetch("https://checkout.apexhybridco.com/cart/add.js", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ items: [{ id: vid, quantity: 1 }] })
         }).then(function(r){ return r.json(); }).then(function(d){
           var cid = d && d.cart && d.cart.id;
           if (!cid) throw new Error("no_cart");
-          return fetch("https://apex-hybrid-co-shop.fourthwall.com/api/v2/checkout/cart", {
+          return fetch("https://checkout.apexhybridco.com/api/v2/checkout/cart", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ cartId: cid, cartCurrency: "USD" })
