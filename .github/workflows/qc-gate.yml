@@ -1,0 +1,18 @@
+name: Apex Site QC Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  qc-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run automated HTML & catalog.json QC gate
+        run: python3 scripts/qc_gate.py
