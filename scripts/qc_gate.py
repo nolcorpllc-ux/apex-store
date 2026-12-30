@@ -90,6 +90,43 @@ if idx_path.exists():
             if sm and sm.group(1) != qslug:
                 fail("index.html", f"Hero card data-fw-quick='{qslug}' mismatches img dir '{sm.group(1)}'")
 
+
+# 2b. Card caption name + price must match the linked product page (h1 + schema price)
+def _words(s):
+    return set(re.findall(r"[a-z0-9]+", s.lower())) - {"apex", "the", "ua"}
+
+for hf in [ROOT / "index.html"] + sorted((ROOT / "collections").glob("*.html")):
+    if not hf.exists():
+        continue
+    page = hf.read_text(errors="ignore")
+    rel = str(hf.relative_to(ROOT))
+    for cm in re.finditer(r'<a[^>]*class="Shot"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', page, re.DOTALL):
+        href, body = cm.group(1), cm.group(2)
+        if not href.endswith(".html") or "products/" not in href:
+            continue
+        pdp = (hf.parent / href).resolve()
+        if not pdp.exists():
+            fail(rel, f"card links to missing PDP {href}")
+            continue
+        ptxt = pdp.read_text(errors="ignore")
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", ptxt, re.DOTALL)
+        pr = re.search(r'"price":\s*"?([0-9]+(?:\.[0-9]+)?)', ptxt)
+        name = re.search(r"<strong>(.*?)</strong>", body, re.DOTALL)
+        price = re.search(r"\$([0-9]+(?:\.[0-9]+)?)", re.sub(r"<[^>]+>", " ", body))
+        if name and h1:
+            cap_w = _words(re.sub(r"<[^>]+>", "", name.group(1)))
+            h1_w = _words(re.sub(r"<[^>]+>", "", h1.group(1)))
+            if not cap_w or not cap_w.issubset(h1_w):
+                fail(rel, f"card caption '{name.group(1).strip()}' does not match product '{h1.group(1).strip()}' ({href})")
+        if price and pr and abs(float(price.group(1)) - float(pr.group(1))) > 0.01:
+            fail(rel, f"card price ${price.group(1)} does not match product price ${pr.group(1)} ({href})")
+        alt = re.search(r'alt="([^"]*)"', body)
+        if alt and h1:
+            alt_w = _words(alt.group(1))
+            key = _words(re.sub(r"<[^>]+>", "", h1.group(1))) - {"tee", "hoodie", "black", "on", "model"}
+            if key and not (key & alt_w):
+                fail(rel, f"card image alt '{alt.group(1)}' does not describe product '{h1.group(1).strip()}' ({href})")
+
 # 3. Scan catalog.json
 cat_path = ROOT / "catalog.json"
 if cat_path.exists():
