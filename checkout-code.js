@@ -59,7 +59,7 @@
   window.apexFinishCheckout = finish;
 
   document.addEventListener("click", function (ev) {
-    var link = ev.target && ev.target.closest && ev.target.closest('a[href*="fourthwall.com"]');
+    var link = ev.target && ev.target.closest && ev.target.closest('a[href*="fourthwall.com"], a[href*="checkout.apexhybridco.com"]');
     if (!link) return;
     var href = link.getAttribute("href") || "";
     var next = withPromo(href);

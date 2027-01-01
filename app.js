@@ -335,7 +335,7 @@ function matchesDept(p) {
 const HERO_HOME = new Set(["APC-C37", "APC-C22", "APC-C02", "APC-C01"]);
 const EVERYDAY_LINE = new Set(["APC-C151","APC-C152","APC-C153","APC-C154","APC-C155","APC-C156","APC-C157","APC-C158","APC-C159","APC-C160","APC-C161","APC-C162","APC-C163","APC-C164","APC-C165","APC-C166","APC-C167","APC-C168","APC-C169","APC-C170"]);
 const CLUB_END = ["APC-C36", "APC-C30", "APC-C11"];
-const JACKET_ORDER = ["APC-C46", "APC-C48", "APC-C49", "APC-C50", "APC-C47", "APC-C75"];
+const JACKET_ORDER = ["APC-C48", "APC-C49", "APC-C50", "APC-C47"];
 const JACKET_CITY = {
   "APC-C46": "Dallas",
   "APC-C48": "Anaheim",
@@ -353,7 +353,7 @@ const JACKET_TITLE = {
   "APC-C75": "Dallas Race Day Jacket",
 };
 const JACKET_CONTAIN = new Set(["APC-C46", "APC-C48", "APC-C50", "APC-C49", "APC-C47", "APC-C75"]);
-const HOME_HIDE = new Set(["APC-C09", "APC-C10", "APC-C32", "APC-C33", "APC-C85", "APC-C112"]);
+const HOME_HIDE = new Set(["APC-C09", "APC-C10", "APC-C32", "APC-C33", "APC-C85", "APC-C112", "APC-C104", "apex-2027-world-tour-hoodie-manchester", "apex-2027-world-tour-hoodie-amsterdam-2", "cancun-hyrx-2027-tour-hoodie", "apex-2027-world-tour-hoodie-las-vegas", "apex-2027-world-tour-hoodie-phoenix", "apex-box-logo-heavyweight-hoodie", "apex-warmup-windbreaker-matte-black", "apex-2027-world-tour-tee-manchester", "apex-2027-world-tour-tee-amsterdam", "apex-2027-world-tour-tee-cancun", "apex-2027-world-tour-tee-las-vegas", "apex-2027-world-tour-tee-phoenix", "apex-2027-world-tour-tee-san-diego", "apex-2027-world-tour-tee-portland", "apex-2027-world-tour-tee-london", "apex-2027-world-tour-tee-chicago", "apex-2027-world-tour-tee-miami-beach", "apex-2027-world-tour-tee-atlanta", "apex-2027-world-tour-tee-houston", "apex-2027-world-tour-tee-minneapolis", "apex-prism-washed-hero-tee", "apex-box-logo-performance-tee", "apex-warmup-tee-unbranded"]);
 const COLOR_GROUPS = [
   { title: "HYRX Run 5-Panel", ids: ["APC-C126", "APC-C127"], labels: ["Black", "Light Blue/White"] },
   { title: "HYRX Cuff Beanie", ids: ["APC-C132", "APC-C133"], labels: ["Black", "Heather Grey"] },
@@ -364,7 +364,7 @@ const COLOR_GROUPS = [
 ];
 const COLOR_DEFAULT = new Set(COLOR_GROUPS.map((group) => group.ids[0]));
 const COLOR_EXTRA = new Set(COLOR_GROUPS.flatMap((group) => group.ids.slice(1)));
-const CREST_ORDER = ["APC-C99", "APC-C100", "APC-C101", "APC-C102", "APC-C103", "APC-C104", "APC-C105", "APC-C106", "APC-C107", "APC-C108", "APC-C71", "APC-C72", "APC-C73", "APC-C77", "APC-C78", "APC-C79", "APC-C80", "APC-C81", "APC-C82", "APC-C83"];
+const CREST_ORDER = ["APC-C102", "APC-C103", "APC-C71", "APC-C72", "APC-C73", "APC-C77", "APC-C78", "APC-C79", "APC-C80", "APC-C99", "APC-C81", "APC-C82", "APC-C83", "APC-C100", "APC-C101", "APC-C105", "APC-C106", "APC-C107", "APC-C108"];
 const CREST_IDS = new Set(CREST_ORDER);
 const CREST_CITY = {
   "APC-C99": "London",

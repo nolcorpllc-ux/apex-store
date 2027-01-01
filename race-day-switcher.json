@@ -127,6 +127,20 @@
       "country": "USA"
     },
     {
+      "city": "Minneapolis",
+      "slug": "minneapolis-race-day-windbreaker",
+      "title": "Minneapolis Race Day Windbreaker",
+      "label": "Race Day Windbreaker",
+      "price": 68,
+      "photo": "images/streetwear/minneapolis-race-day-stitched/05.jpg?v=20261119c",
+      "page": "products/minneapolis-race-day-stitched.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/minneapolis-race-day-windbreaker",
+      "raceStart": "2027-05-07",
+      "raceEnd": "2027-05-09",
+      "raceDates": "May 7–9, 2027",
+      "country": "USA"
+    },
+    {
       "city": "San Diego",
       "slug": "san-diego-race-day-windbreaker",
       "title": "San Diego Race Day Windbreaker",
@@ -155,18 +169,14 @@
       "country": "USA"
     },
     {
-      "city": "Minneapolis",
-      "slug": "minneapolis-race-day-windbreaker",
-      "title": "Minneapolis Race Day Windbreaker",
+      "city": "Vancouver",
+      "slug": "vancouver-race-day-stitched",
+      "title": "Vancouver Race Day Windbreaker",
       "label": "Race Day Windbreaker",
       "price": 68,
-      "photo": "images/streetwear/minneapolis-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/minneapolis-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/minneapolis-race-day-windbreaker",
-      "raceStart": "2027-05-07",
-      "raceEnd": "2027-05-09",
-      "raceDates": "May 7–9, 2027",
-      "country": "USA"
+      "photo": "images/streetwear/vancouver-race-day-stitched/05.jpg?v=20261119c",
+      "page": "products/vancouver-race-day-stitched.html",
+      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/vancouver-race-day-stitched"
     },
     {
       "city": "Hong Kong",
@@ -207,16 +217,6 @@
       "photo": "images/streetwear/stockholm-race-day-stitched/05.jpg?v=20261119c",
       "page": "products/stockholm-race-day-stitched.html",
       "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/stockholm-race-day-windbreaker"
-    },
-    {
-      "city": "Vancouver",
-      "slug": "vancouver-race-day-stitched",
-      "title": "Vancouver Race Day Windbreaker",
-      "label": "Race Day Windbreaker",
-      "price": 68,
-      "photo": "images/streetwear/vancouver-race-day-stitched/05.jpg?v=20261119c",
-      "page": "products/vancouver-race-day-stitched.html",
-      "fourthwall": "https://apex-hybrid-co-shop.fourthwall.com/products/vancouver-race-day-stitched"
     }
   ],
   "windbreakers-plus": [

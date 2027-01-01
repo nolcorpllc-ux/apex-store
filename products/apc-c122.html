@@ -749,12 +749,24 @@
       btn.addEventListener("click", function(){
         state.color = btn.getAttribute("data-color");
         if (sizes[state.color].indexOf(state.size) < 0) state.size = sizes[state.color][0];
-        var shots = document.querySelectorAll(".ShotBtn");
         var mi = document.getElementById("staticMainProdImg");
-        if (mi && shots.length > 1) {
-          var targetShot = shots[cIdx % shots.length];
-          var ns = targetShot && targetShot.getAttribute("data-src");
-          if (ns) { mi.removeAttribute("srcset"); mi.src = ns; }
+        var colorShots = {"Pigment Black": ["../images/streetwear/hyrx-station-crew/05.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-station-crew/02.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-station-crew/03.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-station-crew/04.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-station-crew/05.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-station-crew/06.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-station-crew/07.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-station-crew/08.jpg?v=20261119hyrxacc"], "Pigment Slate Blue": ["../images/streetwear/hyrx-station-crew/color/01.jpg?v=20261231c", "../images/streetwear/hyrx-station-crew/color/02.jpg?v=20261231c", "../images/streetwear/hyrx-station-crew/color/03.jpg?v=20261231c", "../images/streetwear/hyrx-station-crew/color/04.jpg?v=20261231c", "../images/streetwear/hyrx-station-crew/color/05.jpg?v=20261231c", "../images/streetwear/hyrx-station-crew/color/06.jpg?v=20261231c", "../images/streetwear/hyrx-station-crew/color/07.jpg?v=20261231c", "../images/streetwear/hyrx-station-crew/color/08.jpg?v=20261231c"]};
+        var list = colorShots[state.color];
+        if (mi && list && list.length) {
+          mi.removeAttribute("srcset");
+          mi.src = list[0];
+          var shotBtns = document.querySelectorAll(".ShotBtn");
+          for (var si = 0; si < shotBtns.length; si++) {
+            var src = list[si % list.length];
+            if (si < list.length) {
+              shotBtns[si].style.display = "";
+              shotBtns[si].setAttribute("data-src", src);
+              var im = shotBtns[si].querySelector("img");
+              if (im) { im.removeAttribute("srcset"); im.src = src; }
+            } else {
+              shotBtns[si].style.display = "none";
+            }
+          }
         }
         sync();
       });

@@ -213,7 +213,7 @@
 
   /* ---------- product & collection lookup ---------- */
   function slugFromUrl(u) {
-    var m = String(u || "").match(/fourthwall\.com\/(?:[a-z]{2}-[a-z]+\/)?products\/([a-z0-9][a-z0-9-]*)/i);
+    var m = String(u || "").match(/(?:fourthwall\.com|checkout\.apexhybridco\.com)\/(?:[a-z]{2}-[a-z]+\/)?products\/([a-z0-9][a-z0-9-]*)/i);
     return m ? m[1].toLowerCase() : null;
   }
   function getProduct(slug) {
@@ -584,11 +584,11 @@
     return b ? (b.getAttribute("data-color") || b.getAttribute("data-colour") || b.textContent || "").trim() : null;
   }
   function pdpSlug() {
-    var a = document.querySelector('a[href*="fourthwall.com/products/"], a[href*="fourthwall.com/en-eur/products/"]');
+    var a = document.querySelector('a[href*="fourthwall.com/products/"], a[href*="fourthwall.com/en-eur/products/"], a[href*="checkout.apexhybridco.com/products/"], a[href*="checkout.apexhybridco.com/en-eur/products/"]');
     return a ? slugFromUrl(a.getAttribute("href")) : null;
   }
   function pdpFallback() {
-    var a = document.querySelector('a[href*="fourthwall.com/products/"], a[href*="fourthwall.com/en-eur/products/"]');
+    var a = document.querySelector('a[href*="fourthwall.com/products/"], a[href*="fourthwall.com/en-eur/products/"], a[href*="checkout.apexhybridco.com/products/"], a[href*="checkout.apexhybridco.com/en-eur/products/"]');
     return a ? a.href : null;
   }
   function addFromPdp(link) {
@@ -662,7 +662,7 @@
       addFromPdp(add);
       return;
     }
-    var fwLink = t.closest('a[href*="fourthwall.com"]');
+    var fwLink = t.closest('a[href*="fourthwall.com"], a[href*="checkout.apexhybridco.com"]');
     if (fwLink && !fwLink.closest(".ApexCart") && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey && ev.button === 0) {
       var fwSlug = slugFromUrl(fwLink.getAttribute("href"));
       if (fwSlug) {

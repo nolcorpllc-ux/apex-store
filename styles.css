@@ -1767,3 +1767,19 @@ body.nav-open .SiteHead { z-index: 20040; }
   .FlowChips { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; min-width: 0; padding-bottom: 4px; }
   .FlowChips button { flex: 0 0 auto; }
 }
+
+/* Team-orders ticker: show every pill in full on phones instead of clipping the row. */
+@media (max-width: 860px) {
+  body.TeamDark .LabBar__pills {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    scroll-snap-type: none;
+    mask-image: none;
+    -webkit-mask-image: none;
+    row-gap: 6px;
+  }
+  body.TeamDark .LabBar__pills .LabPill {
+    white-space: normal;
+    max-width: 100%;
+  }
+}

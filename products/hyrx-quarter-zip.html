@@ -661,12 +661,24 @@
       btn.addEventListener("click", function(){
         state.color = btn.getAttribute("data-color");
         if (sizes[state.color].indexOf(state.size) < 0) state.size = sizes[state.color][0];
-        var shots = document.querySelectorAll(".ShotBtn");
         var mi = document.getElementById("staticMainProdImg");
-        if (mi && shots.length > 1) {
-          var targetShot = shots[cIdx % shots.length];
-          var ns = targetShot && targetShot.getAttribute("data-src");
-          if (ns) { mi.removeAttribute("srcset"); mi.src = ns; }
+        var colorShots = {"Black": ["../images/streetwear/hyrx-quarter-zip/fw-01.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-quarter-zip/fw-02.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-quarter-zip/03.jpg?v=20261119hyrxacc", "../images/streetwear/hyrx-quarter-zip/04.jpg?v=20261119hyrxacc"], "Smoke": ["../images/streetwear/hyrx-quarter-zip/color/01.jpg?v=20261231c", "../images/streetwear/hyrx-quarter-zip/color/02.jpg?v=20261231c", "../images/streetwear/hyrx-quarter-zip/color/03.jpg?v=20261231c", "../images/streetwear/hyrx-quarter-zip/color/04.jpg?v=20261231c"]};
+        var list = colorShots[state.color];
+        if (mi && list && list.length) {
+          mi.removeAttribute("srcset");
+          mi.src = list[0];
+          var shotBtns = document.querySelectorAll(".ShotBtn");
+          for (var si = 0; si < shotBtns.length; si++) {
+            var src = list[si % list.length];
+            if (si < list.length) {
+              shotBtns[si].style.display = "";
+              shotBtns[si].setAttribute("data-src", src);
+              var im = shotBtns[si].querySelector("img");
+              if (im) { im.removeAttribute("srcset"); im.src = src; }
+            } else {
+              shotBtns[si].style.display = "none";
+            }
+          }
         }
         sync();
       });
