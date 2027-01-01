@@ -68,7 +68,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "pair_sku",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/compromised-running-tech-shirt"
+      "checkout_url": "https://checkout.apexhybridco.com/products/compromised-running-tech-shirt"
     },
     {
       "bundle_id": "BUNDLE-DBL-CITY-2PK",
@@ -96,7 +96,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "pair_sku",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-wall-balls-bad-decisions"
+      "checkout_url": "https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-wall-balls-bad-decisions"
     },
     {
       "bundle_id": "BUNDLE-DBL-JACKET-2PK",
@@ -121,7 +121,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "pair_sku",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-lightweight-race-warmup-jacket-hybrid-division"
+      "checkout_url": "https://checkout.apexhybridco.com/products/apex-lightweight-race-warmup-jacket-hybrid-division"
     },
     {
       "bundle_id": "BUNDLE-DBL-HOODIE-2PK",
@@ -148,7 +148,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "pair_sku",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/run-station-repeat"
+      "checkout_url": "https://checkout.apexhybridco.com/products/run-station-repeat"
     },
     {
       "bundle_id": "BUNDLE-DBL-PRO-KIT",
@@ -176,7 +176,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "doubles_pro_kit",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-lightweight-race-warmup-jacket-hybrid-division"
+      "checkout_url": "https://checkout.apexhybridco.com/products/apex-lightweight-race-warmup-jacket-hybrid-division"
     },
     {
       "bundle_id": "BUNDLE-CLUB-5PK",
@@ -201,7 +201,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "bulk_5pk",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-run-station-repeat"
+      "checkout_url": "https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-run-station-repeat"
     },
     {
       "bundle_id": "BUNDLE-GYM-10PK",
@@ -226,7 +226,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "bulk_10pk",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-run-station-repeat"
+      "checkout_url": "https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-run-station-repeat"
     },
     {
       "bundle_id": "BUNDLE-RACE-TRAVEL-KIT",
@@ -251,7 +251,7 @@
       "savings_pct": 10.0,
       "recommended_promo": "COACHSU10",
       "checkout_mode": "travel_kit_3pc",
-      "checkout_url": "https://apex-hybrid-co-shop.fourthwall.com/products/8-station-race-day-50l-all-weather-gym-shoe-bag"
+      "checkout_url": "https://checkout.apexhybridco.com/products/8-station-race-day-50l-all-weather-gym-shoe-bag"
     }
   ],
   "affiliate_program": {

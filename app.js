@@ -1026,7 +1026,7 @@ function openCheckout(lines) {
   bag.forEach((item) => { if (item && item.id) trackHit(`checkout_${item.id}`); });
   const fwBag = bag.filter((item) => item.is_fourthwall);
   if (fwBag.length) {
-    const fallback = fwBag[0] ? fwBag[0].fourthwall_product_url : "https://apex-hybrid-co-shop.fourthwall.com";
+    const fallback = fwBag[0] ? fwBag[0].fourthwall_product_url : "https://checkout.apexhybridco.com";
     checkoutViaFourthwallApi(fwBag, fallback);
     return;
   }
@@ -1293,7 +1293,7 @@ function onClick(event) {
     openProduct(quick.dataset.quick);
     return;
   }
-  const fwLink = event.target.closest('a[href*="apex-hybrid-co-shop.fourthwall.com/products/"]');
+  const fwLink = event.target.closest('a[href*="apex-hybrid-co-shop.fourthwall.com/products/"], .CitySwitch a[href*="checkout.apexhybridco.com/products/"]');
   if (fwLink) {
     const href = fwLink.getAttribute("href") || "";
     const slug = href.split("?")[0].replace(/\/+$/, "").split("/").pop();

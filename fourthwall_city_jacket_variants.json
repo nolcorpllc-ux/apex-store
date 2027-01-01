@@ -15,7 +15,7 @@
   "products": {
     "APC-C47": {
       "city": "Denver",
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-denver-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-denver-race-day",
       "product_id": "9a79017e-dcca-4326-ae11-3a3615aad893",
       "variants": {
         "XS": "d18be3b5-e1c0-41db-9c6e-4af872a0656e",
@@ -29,7 +29,7 @@
     },
     "APC-C48": {
       "city": "Anaheim",
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-anaheim-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-anaheim-race-day",
       "product_id": "557755d0-1893-401e-a335-b0328b63252d",
       "variants": {
         "XS": "09b2e4e6-3b63-418f-9669-085406f68b76",
@@ -43,7 +43,7 @@
     },
     "APC-C49": {
       "city": "Nashville",
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-nashville-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-nashville-race-day",
       "product_id": "3e3e391e-287f-4d3c-96b7-8ac2cecc6494",
       "variants": {
         "XS": "3b359a10-5903-41aa-a561-6f25116ecc0b",
@@ -57,7 +57,7 @@
     },
     "APC-C50": {
       "city": "Vancouver",
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-vancouver-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-vancouver-race-day",
       "product_id": "005256ff-7622-4e7c-b3cf-48949baa6aa6",
       "variants": {
         "XS": "55bb3750-8434-4166-b1dd-414a77a343b7",

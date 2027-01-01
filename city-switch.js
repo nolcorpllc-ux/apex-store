@@ -137,7 +137,7 @@
       });
     });
   }
-  fetch(root + "race-day-switcher.json?v=20261220cal").then(function(r){ return r.json(); }).then(function(data){
+  fetch(root + "race-day-switcher.json?v=20261231checkout").then(function(r){ return r.json(); }).then(function(data){
     document.querySelectorAll(".CitySwitch").forEach(function(box){
       var key = box.getAttribute("data-switch");
       mount(box, data[key] || [], key);

@@ -3,7 +3,7 @@
   "source": "Fourthwall product page schema.org offers",
   "products": {
     "APC-C46": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-dallas-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-dallas-race-day",
       "variants": [
         {
           "color": "Black",
@@ -64,7 +64,7 @@
       ]
     },
     "APC-C47": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-denver-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-denver-race-day",
       "variants": [
         {
           "color": "Black",
@@ -125,7 +125,7 @@
       ]
     },
     "APC-C48": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-anaheim-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-anaheim-race-day",
       "variants": [
         {
           "color": "Black",
@@ -186,7 +186,7 @@
       ]
     },
     "APC-C49": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-nashville-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-nashville-race-day",
       "variants": [
         {
           "color": "Black",
@@ -247,7 +247,7 @@
       ]
     },
     "APC-C50": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-vancouver-race-day",
+      "url": "https://checkout.apexhybridco.com/products/apex-vancouver-race-day",
       "variants": [
         {
           "color": "Black",
@@ -308,7 +308,7 @@
       ]
     },
     "APC-C01": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-run-station-repeat",
+      "url": "https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-run-station-repeat",
       "variants": [
         {
           "color": "Black",
@@ -369,7 +369,7 @@
       ]
     },
     "APC-C02": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-wall-balls-bad-decisions",
+      "url": "https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-wall-balls-bad-decisions",
       "variants": [
         {
           "color": "Black",
@@ -430,7 +430,7 @@
       ]
     },
     "APC-C05": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-burpee-broad-jumps",
+      "url": "https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-burpee-broad-jumps",
       "variants": [
         {
           "color": "Black",
@@ -491,7 +491,7 @@
       ]
     },
     "APC-C22": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-heavyweight-hybrid-tee-8-runs-8-stations-zero-excuses",
+      "url": "https://checkout.apexhybridco.com/products/apex-heavyweight-hybrid-tee-8-runs-8-stations-zero-excuses",
       "variants": [
         {
           "color": "Black",
@@ -552,7 +552,7 @@
       ]
     },
     "APC-C24": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/200m-farmer-carry-survivors-club-barbell-insignia-race-tee",
+      "url": "https://checkout.apexhybridco.com/products/200m-farmer-carry-survivors-club-barbell-insignia-race-tee",
       "variants": [
         {
           "color": "Black",
@@ -613,7 +613,7 @@
       ]
     },
     "APC-C26": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/zone-2-all-week-redline-weekend-185-bpm-tachometer-race-tee",
+      "url": "https://checkout.apexhybridco.com/products/zone-2-all-week-redline-weekend-185-bpm-tachometer-race-tee",
       "variants": [
         {
           "color": "Black",
@@ -674,7 +674,7 @@
       ]
     },
     "APC-C27": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/sub-65-club-pace-pull-push-winged-crest-elite-division-tee",
+      "url": "https://checkout.apexhybridco.com/products/sub-65-club-pace-pull-push-winged-crest-elite-division-tee",
       "variants": [
         {
           "color": "Black",
@@ -735,7 +735,7 @@
       ]
     },
     "APC-C36": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/compromised-running-tech-shirt",
+      "url": "https://checkout.apexhybridco.com/products/compromised-running-tech-shirt",
       "variants": [
         {
           "color": "Black",
@@ -796,7 +796,7 @@
       ]
     },
     "APC-C28": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/run-station-repeat-winged-crest-sleeveless-race-day-muscle-tank",
+      "url": "https://checkout.apexhybridco.com/products/run-station-repeat-winged-crest-sleeveless-race-day-muscle-tank",
       "variants": [
         {
           "color": "Black",
@@ -841,7 +841,7 @@
       ]
     },
     "APC-C42": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/apex-lightweight-race-warmup-jacket-hybrid-division",
+      "url": "https://checkout.apexhybridco.com/products/apex-lightweight-race-warmup-jacket-hybrid-division",
       "variants": [
         {
           "color": "Black",
@@ -886,7 +886,7 @@
       ]
     },
     "APC-C34": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/world-series-prep",
+      "url": "https://checkout.apexhybridco.com/products/world-series-prep",
       "variants": [
         {
           "color": "Pigment Black",
@@ -947,7 +947,7 @@
       ]
     },
     "APC-C37": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/1km-split-station-repeat-tech-tee",
+      "url": "https://checkout.apexhybridco.com/products/1km-split-station-repeat-tech-tee",
       "variants": [
         {
           "color": "Black",
@@ -1008,7 +1008,7 @@
       ]
     },
     "APC-C38": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/zone-4-zone-5-engine-shirt",
+      "url": "https://checkout.apexhybridco.com/products/zone-4-zone-5-engine-shirt",
       "variants": [
         {
           "color": "Black",
@@ -1069,7 +1069,7 @@
       ]
     },
     "APC-C29": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/sled-push-dept-barbell-crest-conditioning-muscle-tank",
+      "url": "https://checkout.apexhybridco.com/products/sled-push-dept-barbell-crest-conditioning-muscle-tank",
       "variants": [
         {
           "color": "Black",
@@ -1114,7 +1114,7 @@
       ]
     },
     "APC-C40": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/push-heavy-run-fast-tech-shirt",
+      "url": "https://checkout.apexhybridco.com/products/push-heavy-run-fast-tech-shirt",
       "variants": [
         {
           "color": "Black",
@@ -1175,7 +1175,7 @@
       ]
     },
     "APC-C41": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/roxzone-speed-dept-tee",
+      "url": "https://checkout.apexhybridco.com/products/roxzone-speed-dept-tee",
       "variants": [
         {
           "color": "Black",
@@ -1236,7 +1236,7 @@
       ]
     },
     "APC-C30": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/compromised-running-club-1000m-stopwatch-breathable-race-tank",
+      "url": "https://checkout.apexhybridco.com/products/compromised-running-club-1000m-stopwatch-breathable-race-tank",
       "variants": [
         {
           "color": "Black",
@@ -1281,7 +1281,7 @@
       ]
     },
     "APC-C31": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/100-wall-balls-unbroken-winged-crest-sleeveless-muscle-tank",
+      "url": "https://checkout.apexhybridco.com/products/100-wall-balls-unbroken-winged-crest-sleeveless-muscle-tank",
       "variants": [
         {
           "color": "Black",
@@ -1326,7 +1326,7 @@
       ]
     },
     "APC-C32": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/build-character",
+      "url": "https://checkout.apexhybridco.com/products/build-character",
       "variants": [
         {
           "color": "Pigment Black",
@@ -1387,7 +1387,7 @@
       ]
     },
     "APC-C09": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/run-station-repeat",
+      "url": "https://checkout.apexhybridco.com/products/run-station-repeat",
       "variants": [
         {
           "color": "Pigment Black",
@@ -1448,7 +1448,7 @@
       ]
     },
     "APC-C10": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/wall-balls-bad-decisions",
+      "url": "https://checkout.apexhybridco.com/products/wall-balls-bad-decisions",
       "variants": [
         {
           "color": "Pigment Black",
@@ -1509,7 +1509,7 @@
       ]
     },
     "APC-C11": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/heavy-legs-run-club-km",
+      "url": "https://checkout.apexhybridco.com/products/heavy-legs-run-club-km",
       "variants": [
         {
           "color": "Pigment Black",
@@ -1570,7 +1570,7 @@
       ]
     },
     "APC-C43": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hybrid-8-station-windbreaker-track-jacket-01-skierg-to-08-wall-balls",
+      "url": "https://checkout.apexhybridco.com/products/hybrid-8-station-windbreaker-track-jacket-01-skierg-to-08-wall-balls",
       "variants": [
         {
           "color": "Black",
@@ -1615,7 +1615,7 @@
       ]
     },
     "APC-C44": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/pro-division-lightweight-quarter-zip-shell-sub-65-warmup-track-top",
+      "url": "https://checkout.apexhybridco.com/products/pro-division-lightweight-quarter-zip-shell-sub-65-warmup-track-top",
       "variants": [
         {
           "color": "Black",
@@ -1660,7 +1660,7 @@
       ]
     },
     "APC-C45": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/26-27-world-series-lightweight-warmup-jacket-chicago-dallas-socal-nyc",
+      "url": "https://checkout.apexhybridco.com/products/26-27-world-series-lightweight-warmup-jacket-chicago-dallas-socal-nyc",
       "variants": [
         {
           "color": "Black",
@@ -1705,7 +1705,7 @@
       ]
     },
     "APC-C13": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/zone-2-engine-lab-low-profile-cotton-twill-cap",
+      "url": "https://checkout.apexhybridco.com/products/zone-2-engine-lab-low-profile-cotton-twill-cap",
       "variants": [
         {
           "color": "Black",
@@ -1718,7 +1718,7 @@
       ]
     },
     "APC-C14": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/8-station-race-day-50l-all-weather-gym-shoe-bag",
+      "url": "https://checkout.apexhybridco.com/products/8-station-race-day-50l-all-weather-gym-shoe-bag",
       "variants": [
         {
           "color": "Black",
@@ -1731,7 +1731,7 @@
       ]
     },
     "APC-C56": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-finish",
+      "url": "https://checkout.apexhybridco.com/products/hyrx-finish",
       "variants": [
         {
           "color": "Black",
@@ -1792,7 +1792,7 @@
       ]
     },
     "APC-C151": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/station-atelier-tee",
+      "url": "https://checkout.apexhybridco.com/products/station-atelier-tee",
       "variants": [
         {
           "color": "Soft Cream",
@@ -1861,7 +1861,7 @@
       ]
     },
     "APC-C152": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/81k-tee",
+      "url": "https://checkout.apexhybridco.com/products/81k-tee",
       "variants": [
         {
           "color": "Athletic Heather",
@@ -1938,7 +1938,7 @@
       ]
     },
     "APC-C153": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/transition-social-club-tee",
+      "url": "https://checkout.apexhybridco.com/products/transition-social-club-tee",
       "variants": [
         {
           "color": "True Navy",
@@ -1999,7 +1999,7 @@
       ]
     },
     "APC-C154": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/pump-cover-dept-tee",
+      "url": "https://checkout.apexhybridco.com/products/pump-cover-dept-tee",
       "variants": [
         {
           "color": "Faded Black",
@@ -2060,7 +2060,7 @@
       ]
     },
     "APC-C155": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/lactic-acid-wash-tee",
+      "url": "https://checkout.apexhybridco.com/products/lactic-acid-wash-tee",
       "variants": [
         {
           "color": "Faded Indigo",
@@ -2113,7 +2113,7 @@
       ]
     },
     "APC-C156": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/finish-line-records-tee",
+      "url": "https://checkout.apexhybridco.com/products/finish-line-records-tee",
       "variants": [
         {
           "color": "Faded Khaki",
@@ -2174,7 +2174,7 @@
       ]
     },
     "APC-C157": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/split-sheet-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/split-sheet-dry-fit-tee",
       "variants": [
         {
           "color": "Black",
@@ -2219,7 +2219,7 @@
       ]
     },
     "APC-C158": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/engine-room-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/engine-room-dry-fit-tee",
       "variants": [
         {
           "color": "All-Over Print",
@@ -2272,7 +2272,7 @@
       ]
     },
     "APC-C159": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-archive-tee",
+      "url": "https://checkout.apexhybridco.com/products/hyrx-archive-tee",
       "variants": [
         {
           "color": "Berry",
@@ -2333,7 +2333,7 @@
       ]
     },
     "APC-C160": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-lab-dryfit-tee",
+      "url": "https://checkout.apexhybridco.com/products/hyrx-lab-dryfit-tee",
       "variants": [
         {
           "color": "White",
@@ -2378,7 +2378,7 @@
       ]
     },
     "APC-C162": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-tour-tee",
+      "url": "https://checkout.apexhybridco.com/products/hyrx-tour-tee",
       "variants": [
         {
           "color": "Faded Grey",
@@ -2431,7 +2431,7 @@
       ]
     },
     "APC-C163": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/row-good-tee",
+      "url": "https://checkout.apexhybridco.com/products/row-good-tee",
       "variants": [
         {
           "color": "Heather Prism Dusty Blue",
@@ -2500,7 +2500,7 @@
       ]
     },
     "APC-C164": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/negative-split-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/negative-split-dry-fit-tee",
       "variants": [
         {
           "color": "Royal Blue",
@@ -2545,7 +2545,7 @@
       ]
     },
     "APC-C165": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/zone-5-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/zone-5-dry-fit-tee",
       "variants": [
         {
           "color": "All-Over Print",
@@ -2606,7 +2606,7 @@
       ]
     },
     "APC-C166": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/second-wind-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/second-wind-dry-fit-tee",
       "variants": [
         {
           "color": "All-Over Print",
@@ -2667,7 +2667,7 @@
       ]
     },
     "APC-C167": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/grip-tax-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/grip-tax-dry-fit-tee",
       "variants": [
         {
           "color": "All-Over Print",
@@ -2728,7 +2728,7 @@
       ]
     },
     "APC-C168": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/sweat-equity-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/sweat-equity-dry-fit-tee",
       "variants": [
         {
           "color": "All-Over Print",
@@ -2789,7 +2789,7 @@
       ]
     },
     "APC-C169": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-clock-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/hyrx-clock-dry-fit-tee",
       "variants": [
         {
           "color": "All-Over Print",
@@ -2850,7 +2850,7 @@
       ]
     },
     "APC-C170": {
-      "url": "https://apex-hybrid-co-shop.fourthwall.com/products/hyrx-prep-dry-fit-tee",
+      "url": "https://checkout.apexhybridco.com/products/hyrx-prep-dry-fit-tee",
       "variants": [
         {
           "color": "All-Over Print",

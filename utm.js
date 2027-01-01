@@ -30,7 +30,7 @@
   }
   /* append UTMs to any Fourthwall link clicked */
   document.addEventListener("click",function(ev){
-    var a=ev.target&&ev.target.closest?ev.target.closest('a[href*="fourthwall.com"]'):null;
+    var a=ev.target&&ev.target.closest?ev.target.closest('a[href*="fourthwall.com"], a[href*="checkout.apexhybridco.com"]'):null;
     if(a) a.href=window.apexUtmUrl(a.href);
   },true);
 })();
